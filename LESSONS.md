@@ -26,6 +26,7 @@
 | 003 | 21.11.2026 | Warum Menschen, die nie um Hilfe bitten, sich so oft irren (https://www.youtube.com/watch?v=aBJTAT7Wwac) | 10:30 | ~37 | geplant: öffentlich 22.11.2026, 17:00 |
 | 004 | 24.11.2026 | Der Halo-Effekt: Warum wir schönen Menschen mehr zutrauen (https://www.youtube.com/watch?v=87ZQLKN6svo) | 11:43 | ~39 | öffentlich seit 25.11.2026 (Laurins Ja) |
 | 005 | 27.11.2026 | Aufschieben ist keine Faulheit: Was wirklich in deinem Kopf passiert (https://www.youtube.com/watch?v=MCDKRh0UzFA) | 12:51 | ~38 | eingeplant: öffentlich So 29.11.2026, 17:00 |
+| 006 | 30.11.2026 | Warum dir ein Lied erst beim dritten Hören gefällt (https://www.youtube.com/watch?v=wZeIjl4yyjw) | 13:16 | ~30 | eingeplant: öffentlich Mi 02.12.2026, 17:00 |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -86,3 +87,13 @@ Grundlage: Auswertung erfolgreicher Ausreißer-Videos in allen 5 Nischen (vidIQ)
 - Motion-Clips: Karten im `stack` immer mit echten Autoren/Jahren, keine Platzhalter wie „Studie 2008“; Balkenwerte nur echte Zahlen (z. B. r-Werte), nicht „schematisch“.
 - Ein Render (13 Min. Video, 13 Motion-Clips) dauert ~20 Min. + ~1–1,5 Min. je neuem Clip → Faktencheck-Endkontrolle möglichst vor dem ersten Render abschließen.
 - earshot: HF-Download über xet scheiterte → `HF_HUB_DISABLE_XET=1` setzen.
+
+## Video 006 (30.11.2026)
+- Thema aus dem Ideen-Speicher (Denkfehler/Alltag): Mere-Exposure. Titel-Score: „Warum dir ein Lied erst beim dritten Hören gefällt“ 79 > „Vertraut = gut? …“ 77 > „Warum wir mögen, was wir kennen: Der Mere-Exposure-Effekt“ 76. Thumbnail-Zeile 1 nennt das Titel-Thema („ERST BEIM 3. HÖREN?“).
+- Faktencheck fand: Zajonc-1968-Wortliste enthält mit „lokanta“ ein echtes türkisches Wort → nie „alles Fantasiewörter“; Beispielwörter nur aus dem Volltext (Afworbu, Zabulon …). Montoya 2017 (nicht „Montoy“): umgekehrtes U vor allem bei Bildern.
+- Motion `grid`: `hot` heißt „jede n-te Figur rot“ – für Anteile wie 21 von 33 neu `hotN` (die ersten n rot), in engine/motion/src/comps.tsx.
+- Motion `flow` mit `branch.after` = letzter Knoten legt den Abzweig aus dem Bild → `after` höchstens vorletzter Knoten.
+- Endmaster: alimiter nur bei 48 kHz ließ nach AAC True Peak +0,8 dBTP durch → Limiter bei 192 kHz, soxr-Resampling auf 48 kHz, zweiter Limiter, AAC 256k → −3,2 dBTP.
+- earshot critique und Parakeet-ASR nicht gleichzeitig starten (earshot wurde bei 8 GB RAM gekillt).
+- ASR am fertigen Video meldet an Chunk-Grenzen fehlende Wörter → verdächtige Stellen einzeln (8-s-Ausschnitt mit 1 s Stille) nachprüfen, bevor neu eingesprochen wird.
+- Higgsfield-Kontostand sank während des Laufs um 66 Credits; erwartet für 10 × Helena + 2 Motive ≈ 30 – vermutlich liefen andere Kanäle parallel (transactions-Tool lieferte einen Schemafehler).

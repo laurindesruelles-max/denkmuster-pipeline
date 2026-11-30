@@ -7,7 +7,7 @@ Look (engine/motion/src/theme.tsx): weißes Whiteboard, schwarzer Marker mit lei
 Blau sparsam, Handschrift Caveat, Zahlen werden rot eingekreist. KEINE Zeichen-/Marker-Sounds (Laurin).
 
 Bausteine (Deutsch): flow (Ursache -> Gefühl -> Reaktion, Abzweig z. B. „Grübeln“), flip (Mythos -> Wahrheit), counter (Zahl rot
-eingekreist), grid (z. B. „1 von 3“ mit Personen, "hot": 3), bars (Erwartet vs. Tatsächlich), stack (Studien stapeln sich + Frage),
+eingekreist), grid (z. B. „1 von 3“ mit Personen, "hot": 3 = jede 3. rot; "hotN": 21 = die ersten 21 rot), bars (Erwartet vs. Tatsächlich), stack (Studien stapeln sich + Frage),
 map (weltweit), phone (gezeichnetes Handy mit Chat + Zitat). props wie bei Goldsmith; Icons auch brain, heart, clock, person.
 Studien immer mit Autor + Jahr (Quelle im Skript).
 

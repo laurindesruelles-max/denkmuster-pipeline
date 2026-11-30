@@ -1,0 +1,44 @@
+[
+ {
+  "comp": "grid",
+  "props": {
+   "label": "MITA U. A. 1977",
+   "n": 33,
+   "icon": "happy",
+   "hot": 0,
+   "hotN": 21,
+   "value": 21,
+   "suffix": " von 33",
+   "caption": "WÄHLTEN DAS SPIEGELBILD"
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/006-mere-exposure/motion/fde47f293710.mp4"
+ },
+ {
+  "comp": "flow",
+  "props": {
+   "label": "VERARBEITUNGSFLÜSSIGKEIT",
+   "nodes": [
+    {
+     "icon": "eye",
+     "label": "schon gesehen"
+    },
+    {
+     "icon": "brain",
+     "label": "leicht"
+    },
+    {
+     "icon": "happy",
+     "label": "fühlt sich gut an"
+    }
+   ],
+   "packet": "doc",
+   "branch": {
+    "after": 1,
+    "label": "„mag ich“"
+   }
+  },
+  "len": 4.8,
+  "out": "/home/claude/denkmuster-pipeline/videos/006-mere-exposure/motion/61ffe439b700.mp4"
+ }
+]

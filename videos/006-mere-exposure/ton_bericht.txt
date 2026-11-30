@@ -1,0 +1,66 @@
+SOUNDS  Sounds: 102 geplant -> 79 behalten (~6.0/Min.). Entfernt: verboten 0, defekt 0, Wiederholung 22, gestapelt 0, zu dicht 1, Schleife 0, Datei fehlt 0.
+
+MUSIK   Spannungskurve denkmuster: 32 Beats, 22 Musikabschnitte, längster Abschnitt 51 s
+  0:11.2  frage        ██
+  0:46.3  kapitel      ██
+  1:28.2  frage        ██
+  2:08.6  frage        ██
+  2:12.5  kapitel      ██
+  2:32.7  enthuellung  ██
+  2:45.9  frage        ██
+  2:58.5  enthuellung  ██
+  3:30.9  kapitel      ██
+  3:54.7  frage        ██
+  4:38.6  enthuellung  ██
+  5:02.1  frage        ██
+  5:02.9  kapitel      ██
+  5:24.9  enthuellung  ██
+  6:13.7  enthuellung  ██
+  6:19.8  enthuellung  ██
+  6:38.1  frage        ██
+  6:38.8  kapitel      ██
+  7:43.7  enthuellung  ██
+  8:04.5  kapitel      ██
+  8:52.2  frage        ██
+  9:18.3  frage        ██
+  9:25.2  enthuellung  ███
+  9:37.2  enthuellung  ██
+  9:49.8  frage        ██
+  9:54.2  kapitel      ██
+  10:21.0  frage        ██
+  11:21.1  frage        ██
+  11:22.3  kapitel      ██
+  12:02.5  frage        ██
+  12:39.4  frage        ██
+  12:59.8  frage        ██
+Musik:
+  0:08.0–0:46.3  dm_music_1.mp3 ab 70 s
+  0:51.1–1:29.4  dm_music_2.mp3 ab 43 s
+  1:29.4–2:12.5  dm_music_4.mp3 ab 58 s
+  2:17.3–2:47.1  dm_music_3.mp3 ab 81 s
+  2:47.1–3:30.9  dm_music_1.mp3 ab 65 s
+  3:35.7–4:26.7  dm_music_4.mp3 ab 58 s
+  4:26.7–4:39.8  dm_music_2.mp3 ab 64 s
+  4:39.8–5:02.9  dm_music_4.mp3 ab 72 s
+  5:07.7–5:58.7  dm_music_2.mp3 ab 32 s
+  5:58.7–6:14.9  dm_music_4.mp3 ab 79 s
+  6:14.9–6:38.8  dm_music_2.mp3 ab 53 s
+  6:43.6–7:34.6  dm_music_3.mp3 ab 25 s
+  7:34.6–7:44.9  dm_music_1.mp3 ab 70 s
+  7:44.9–8:04.5  dm_music_3.mp3 ab 91 s
+  8:09.3–8:53.4  dm_music_1.mp3 ab 64 s
+  8:53.4–9:19.5  dm_music_3.mp3 ab 81 s
+  9:19.5–9:54.2  dm_music_1.mp3 ab 15 s
+  9:59.0–10:50.0  dm_music_4.mp3 ab 58 s
+  10:50.0–11:22.3  dm_music_2.mp3 ab 44 s
+  11:27.1–12:03.7  dm_music_2.mp3 ab 42 s
+  12:03.7–12:36.8  dm_music_4.mp3 ab 41 s
+  12:36.8–13:16.0  dm_music_5.mp3 ab 77 s
+Lücken ohne neuen Reiz > 22 s: 0
+
+ENDKONTROLLE
+OK  Lautheit -15.5 LUFS (Ziel −14…−16)
+FEHLER Spitze 2.4 dBTP (Ziel ≤ −1)
+OK  Stille-Löcher > 2,5 s: 0
+OK  Musik unter Stimme: 15.5 dB (Ziel 12–24)
+OK  Musik ohne Bewegung > 75 s: keine

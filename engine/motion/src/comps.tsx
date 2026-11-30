@@ -187,7 +187,7 @@ export const CounterC: React.FC<any> = ({label, value, prefix, suffix, dec, capt
 };
 
 /* ======================= GRID ======================= */
-export const GridC: React.FC<any> = ({label, n = 60, icon = "person", value, suffix = "", caption, hot = 9}) => {
+export const GridC: React.FC<any> = ({label, n = 60, icon = "person", value, suffix = "", caption, hot = 9, hotN}) => {
   const f = useCurrentFrame();
   return (
     <T.Bg>
@@ -196,7 +196,7 @@ export const GridC: React.FC<any> = ({label, n = 60, icon = "person", value, suf
         <div style={{display: "grid", gridTemplateColumns: "repeat(10, 66px)", gap: 14}}>
           {Array.from({length: n}).map((_, i) => {
             const at = s(T.gridRows ? 0.15 + Math.floor(i / 10) * 0.22 + (i % 10) * 0.025 : 0.15 + random(`o${i}`) * 1.3);
-            const p = interpolate(f, [at, at + 7], [0, 1], {...clamp, easing: ease}); const h = hot > 0 && i % hot === Math.min(3, hot - 1);
+            const p = interpolate(f, [at, at + 7], [0, 1], {...clamp, easing: ease}); const h = hotN != null ? i < hotN : (hot > 0 && i % hot === Math.min(3, hot - 1));
             return <div key={i} style={{width: 66, height: 66, transform: `scale(${p}) rotate(${(random(`q${i}`) - 0.5) * T.tileJitter}deg)`, opacity: p,
               display: "flex", alignItems: "center", justifyContent: "center", ...((T as any).Tile ? {} : (h ? T.tileHot : T.tile))}}>{(T as any).Tile ? React.createElement((T as any).Tile, {hot: h, icon, i}) : <Icon name={icon} size={50} color={h ? T.c.hot : T.c.tileInk} />}</div>;
           })}
