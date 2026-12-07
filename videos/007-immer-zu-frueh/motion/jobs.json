@@ -1,0 +1,233 @@
+[
+ {
+  "comp": "phone",
+  "props": {
+   "label": "KENNST DU DAS?",
+   "app": "14:40",
+   "messages": [
+    [
+     "Bin schon da.",
+     true
+    ],
+    [
+     "Wir sind doch erst um 15 Uhr verabredet?",
+     false
+    ],
+    [
+     "Ich weiß …",
+     true
+    ]
+   ]
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/e89fcd76f85d.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "VAN EERDE & AZAR 2020",
+   "title": "Verspätung noch okay (Minuten)",
+   "unit": " Min.",
+   "bars": [
+    [
+     "Niederlande",
+     9.3,
+     false
+    ],
+    [
+     "Südafrika",
+     10.8,
+     false
+    ],
+    [
+     "Pakistan",
+     19.0,
+     true
+    ]
+   ]
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/7ca9c8787520.mp4"
+ },
+ {
+  "comp": "counter",
+  "props": {
+   "label": "LEVINE & NORENZAYAN 1999",
+   "value": 19,
+   "suffix": " Sek.",
+   "caption": "SO WEIT LAGEN SCHWEIZER BANKUHREN IM SCHNITT DANEBEN"
+  },
+  "len": 4.2,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/92012701fcdd.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Klug wäre …",
+   "front": {
+    "icon": "idea",
+    "title": "den hinteren Eimer nehmen"
+   },
+   "back": {
+    "title": "die meisten nahmen den vorderen",
+    "sub": "und trugen ihn den ganzen Weg"
+   },
+   "at": 1.8
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/9b00cad973c0.mp4"
+ },
+ {
+  "comp": "counter",
+  "props": {
+   "label": "ROSENBAUM, GONG & POTTS 2014",
+   "value": 257,
+   "suffix": " Studierende",
+   "caption": "IN 9 EXPERIMENTEN – DAS MUSTER IN VIELEN VARIANTEN"
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/837f2b3e1efa.mp4"
+ },
+ {
+  "comp": "flow",
+  "props": {
+   "label": "VERMUTUNG",
+   "nodes": [
+    {
+     "icon": "clock",
+     "label": "Termin offen"
+    },
+    {
+     "icon": "brain",
+     "label": "Schleife im Kopf"
+    },
+    {
+     "icon": "happy",
+     "label": "angekommen = Kopf frei"
+    }
+   ],
+   "packet": "doc"
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/44d2d0929ece.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "ELLIS & JENKINS 2015",
+   "title": "Minuten zu früh (im Schnitt)",
+   "unit": " Min.",
+   "bars": [
+    [
+     "mit Uhr",
+     4.1,
+     true
+    ],
+    [
+     "ohne Uhr",
+     0.9,
+     false
+    ]
+   ]
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/9d1e37ca822e.mp4"
+ },
+ {
+  "comp": "stack",
+  "props": {
+   "label": "FORSCHUNGSLAGE",
+   "cards": [
+    [
+     "Back u. a.",
+     "2006"
+    ],
+    [
+     "Ellis & Jenkins",
+     "2015"
+    ],
+    [
+     "Werner u. a.",
+     "2015"
+    ]
+   ],
+   "symbol": "?",
+   "question": "Wer kommt früh?"
+  },
+  "len": 4.2,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/5a9fe48cc376.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Unruhe ist …",
+   "front": {
+    "icon": "sad",
+    "title": "nur eine Schwäche?"
+   },
+   "back": {
+    "title": "manchmal ein Antrieb",
+    "sub": "Bok u. a. 2024 (Zusammenhang)"
+   },
+   "at": 1.8
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/7642f1b1d8a0.mp4"
+ },
+ {
+  "comp": "counter",
+  "props": {
+   "label": "WERNER, GEISLER & RANDLER 2015",
+   "value": 267,
+   "suffix": " Studierende",
+   "caption": "MORGENMENSCH ODER ABENDMENSCH?"
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/bac393f44415.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "BUEHLER, GRIFFIN & ROSS 1994",
+   "title": "Abschlussarbeit: Tage bis fertig",
+   "unit": " Tage",
+   "bars": [
+    [
+     "geschätzt",
+     33.9,
+     false
+    ],
+    [
+     "tatsächlich",
+     55.5,
+     true
+    ]
+   ]
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/e3752601ad73.mp4"
+ },
+ {
+  "comp": "flow",
+  "props": {
+   "label": "TIPP 1",
+   "nodes": [
+    {
+     "icon": "clock",
+     "label": "Puffer"
+    },
+    {
+     "icon": "idea",
+     "label": "etwas tun, das du willst"
+    },
+    {
+     "icon": "happy",
+     "label": "geschenkte Zeit"
+    }
+   ],
+   "packet": "doc"
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/007-immer-zu-frueh/motion/6a1e03893ff8.mp4"
+ }
+]

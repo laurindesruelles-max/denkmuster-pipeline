@@ -5,6 +5,7 @@ import fs from "fs"; import path from "path"; import {fileURLToPath} from "url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const jobs = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
 const chrome = process.env.CHROME || "/usr/bin/google-chrome";
+// Fix 07.12.2026: mit GPU-Standard (concurrency 2) kamen gekachelte 3x3-Frames heraus -> Software-GL (swangle), concurrency 1
 const serveUrl = await bundle({entryPoint: path.join(here, "src/index.ts")});
 for (const j of jobs) {
   const inputProps = {comp: j.comp, props: j.props, len: j.len};
@@ -12,7 +13,7 @@ for (const j of jobs) {
   if (j.still !== undefined) {
     await renderStill({serveUrl, composition: comp, inputProps, frame: Math.round(j.still * 30), output: j.out, browserExecutable: chrome, scale: j.scale || 1});
   } else {
-    await renderMedia({serveUrl, composition: comp, inputProps, codec: "h264", crf: 16, muted: true, outputLocation: j.out, browserExecutable: chrome, concurrency: 2});
+    await renderMedia({serveUrl, composition: comp, inputProps, codec: "h264", crf: 16, muted: true, outputLocation: j.out, browserExecutable: chrome, concurrency: 1, chromiumOptions: {gl: "swangle"}});
   }
   console.log("ok", j.out);
 }

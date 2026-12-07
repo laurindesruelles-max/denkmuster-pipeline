@@ -27,6 +27,7 @@
 | 004 | 24.11.2026 | Der Halo-Effekt: Warum wir schönen Menschen mehr zutrauen (https://www.youtube.com/watch?v=87ZQLKN6svo) | 11:43 | ~39 | öffentlich seit 25.11.2026 (Laurins Ja) |
 | 005 | 27.11.2026 | Aufschieben ist keine Faulheit: Was wirklich in deinem Kopf passiert (https://www.youtube.com/watch?v=MCDKRh0UzFA) | 12:51 | ~38 | eingeplant: öffentlich So 29.11.2026, 17:00 |
 | 006 | 30.11.2026 | Warum dir ein Lied erst beim dritten Hören gefällt (https://www.youtube.com/watch?v=wZeIjl4yyjw) | 13:16 | ~30 | eingeplant: öffentlich Mi 02.12.2026, 17:00 |
+| 007 | 07.12.2026 | Immer zu früh da? Das steckt wirklich dahinter (https://www.youtube.com/watch?v=zy08vIIqUtY) | 13:12 | ~37 | eingeplant: öffentlich Mi 09.12.2026, 17:00 |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -97,3 +98,12 @@ Grundlage: Auswertung erfolgreicher Ausreißer-Videos in allen 5 Nischen (vidIQ)
 - earshot critique und Parakeet-ASR nicht gleichzeitig starten (earshot wurde bei 8 GB RAM gekillt).
 - ASR am fertigen Video meldet an Chunk-Grenzen fehlende Wörter → verdächtige Stellen einzeln (8-s-Ausschnitt mit 1 s Stille) nachprüfen, bevor neu eingesprochen wird.
 - Higgsfield-Kontostand sank während des Laufs um 66 Credits; erwartet für 10 × Helena + 2 Motive ≈ 30 – vermutlich liefen andere Kanäle parallel (transactions-Tool lieferte einen Schemafehler).
+
+## Video 007 (07.12.2026)
+- Thema aus dem Ideen-Speicher („Menschen, die …“-Format): immer zu früh. Titel-Score: „Immer zu früh da? Das steckt wirklich dahinter“ 78 > „Die Psychologie von Menschen, die immer zu früh kommen“ 77 > „Warum manche Menschen immer zu früh kommen“ 75.
+- **Remotion-Kachelfehler:** Fast alle Motion-Clips enthielten gekachelte 3×3-Bilder (Chromium-GPU, concurrency 2). `ffmpeg -ss` und cv2 zeigten es gleich, also im Clip selbst. Fix in `engine/motion/render.mjs`: `chromiumOptions: {gl: "swangle"}`, concurrency 1 (Build ~1,2 Min. pro Clip). **Clips immer Bild für Bild ansehen** (Kontaktabzug mit 5 Zeitpunkten je Clip) – ältere Videos könnten betroffen sein.
+- Helena verschluckt „du“ in „fragst du dich“ (zweimal) → Formulierung meiden („stellst du dir die Frage“, „beschäftigt dich“). Auch „Frühkommer“ und „die perfekte Fahrt“ kamen undeutlich.
+- Faktencheck: Begriff „Planungsfehlschluss“ stammt von Kahneman & Tversky 1979, nicht von Buehler 1994; bei Klassikern immer nach dem Urheber eines Begriffs fragen.
+- earshot: erster Endmix 1 major (Höhepunkt nur +2,7 LU), weil der Limiter den master.py-Swell plattdrückte → Swell erst im Endmaster vor dem Limiter setzen (+~5 dB, 3,5 s) → +4,7 LU, 0 major.
+- Gemini 3-flash-preview/3.8/3.5 gaben 503 (überlastet) → `gemini-3.6-flash` lief. Gemini-Urteile widersprechen sich (Pops zu laut / gar keine SFX) – nur Fundstellen nutzen.
+- „Ortsmarke“ steht in keiner Katalog-Tabelle → im Bild-Drehbuch als „Live-Strich“ führen (oder in ANIMATION.md aufnehmen lassen).

@@ -1,0 +1,2699 @@
+[
+ {
+  "satz": "Dein Termin ist um drei Uhr. [15:00 Uhr]",
+  "sek": 2.16,
+  "zeigt": "Große gezeichnete Uhr, Zeiger auf 3, darunter TERMIN: 15:00 UHR; daneben ein Gebäude mit Eingangstür",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Es ist zwanzig vor drei. [14:40 Uhr]",
+  "sek": 2.08,
+  "zeigt": "Der Zeiger springt zurück auf 14:40, rot: JETZT 14:40",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und du bist schon da.",
+  "sek": 1.76,
+  "zeigt": "Die Hauptfigur steht schon vor der Tür des Gebäudes",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Wieder mal viel zu früh.",
+  "sek": 2.0,
+  "zeigt": "Über dem Gebäude groß in Rot: VIEL ZU FRÜH!",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:mir",
+  "kapitel": 0
+ },
+ {
+  "satz": "Du sitzt im Auto vor dem Gebäude,",
+  "sek": 2.0,
+  "zeigt": "Kamera fährt: ein Auto vor dem Gebäude, am Steuer die Hauptfigur",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "schaust auf die Uhr, dann aufs Handy, dann wieder auf die Uhr.",
+  "sek": 4.16,
+  "zeigt": "Über dem Auto erscheinen nacheinander: Uhr, Handy, wieder Uhr – mit Pfeilen hin und her",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Reingehen? Viel zu peinlich.",
+  "sek": 2.81,
+  "zeigt": "Kamera fährt: links eine Tür mit REINGEHEN? – rot PEINLICH",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Wegfahren? Auf keinen Fall.",
+  "sek": 2.48,
+  "zeigt": "Rechts ein Weg, auf dem das Auto wegfährt – rot durchgekreuzt: AUF KEINEN FALL",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Kennst du das? [14:40 Uhr]",
+  "sek": 1.12,
+  "zeigt": "Gezeichnetes Handy: BIN SCHON DA. – WIR SIND DOCH ERST UM 15 UHR VERABREDET? – ICH WEISS …",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Dann stellst du dir vielleicht die Frage: Stimmt etwas nicht mit mir?",
+  "sek": 4.4,
+  "zeigt": "Kamera fährt in einen Kopf: Gedankenblase STIMMT ETWAS NICHT MIT MIR?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Die Antwort ist überraschender, als du denkst.",
+  "sek": 2.8,
+  "zeigt": "Darunter eine abgedeckte Karte: DIE ANTWORT: ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Ich zeige dir sieben Gründe, warum manche Menschen immer zu früh kommen. [7 Gründe]",
+  "sek": 4.32,
+  "zeigt": "Kamera fährt: ein Weg mit sieben leeren Stationen, Überschrift 7 GRÜNDE",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:gruende",
+  "kapitel": 0
+ },
+ {
+  "satz": "Einer davon hat mit zwei Eimern zu tun.",
+  "sek": 2.8,
+  "zeigt": "Unter dem Weg zwei Eimer mit rotem Fragezeichen",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:eimer",
+  "kapitel": 0
+ },
+ {
+  "satz": "Zähl mit, wie viele auf dich zutreffen.",
+  "sek": 3.39,
+  "zeigt": "Die Hauptfigur läuft klein an den Start des Weges: ZÄHL MIT!",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "(Kapitelkarte) Was ist zu früh?",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 1: Nummer im Kreis, Titel „Was ist zu früh?“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Bevor wir in deinen Kopf schauen, eine Frage: Ab wann ist man eigentlich zu spät? ...",
+  "sek": 5.6,
+  "zeigt": "Groß in Handschrift: AB WANN IST MAN ZU SPÄT?",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:spaet",
+  "kapitel": 1
+ },
+ {
+  "satz": "Das hängt davon ab, wo du lebst.",
+  "sek": 2.24,
+  "zeigt": "Kamera fährt: ein gezeichneter Globus, drei rote Pins NIEDERLANDE, SÜDAFRIKA, PAKISTAN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Ein Forschungsteam um Wendelien van Eerde von der Universität Amsterdam [2020]",
+  "sek": 4.64,
+  "zeigt": "Rechts Karteikarte: 2020 · van Eerde & Azar · Uni Amsterdam · 3 Länder",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "person",
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "hat Berufstätige in drei Ländern gefragt: [3 Länder]",
+  "sek": 2.6,
+  "zeigt": "Auf dem Globus erscheinen die drei Pins: Niederlande, Südafrika, Pakistan",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Wie viele Minuten Verspätung sind bei einem Termin noch in Ordnung?",
+  "sek": 4.4,
+  "zeigt": "Unter der Karte eine Sprechblase: WIE VIELE MINUTEN SPÄT SIND OKAY?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "In den Niederlanden lag die Antwort im Schnitt bei gut neun Minuten. [9 Minuten]",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt: Achse MINUTEN OKAY, erster Balken NIEDERLANDE wächst auf 9",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "In Südafrika bei knapp elf. [11 Minuten]",
+  "sek": 2.32,
+  "zeigt": "Zweiter Balken SÜDAFRIKA wächst auf 11",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:spaet",
+  "kapitel": 1
+ },
+ {
+  "satz": "Und in Pakistan bei rund neunzehn Minuten. [19 Minuten]",
+  "sek": 2.88,
+  "zeigt": "Dritter Balken PAKISTAN wächst rot auf 19, die Zahl wird rot eingekreist",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Doppelt so viel wie in den Niederlanden. [9 Minuten, 19 Minuten]",
+  "sek": 2.4,
+  "zeigt": "Schraffur-Balken: Niederlande 9,3 / Südafrika 10,8 / Pakistan 19,0 Minuten – Pakistan rot, doppelt so viel",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Die Gruppen waren klein, aber das Muster ist deutlich. [80]",
+  "sek": 3.55,
+  "zeigt": "Unter dem Diagramm grau: KLEINE GRUPPEN, JE RUND 80 – ABER DEUTLICHES MUSTER",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Der amerikanische Psychologe Robert Levine ging noch weiter. [1999]",
+  "sek": 3.92,
+  "zeigt": "Kamera fährt: Karteikarte 1999 · Robert Levine · 31 Länder, Ortsmarke USA",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "person",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "In den Neunzigerjahren ließ er in einunddreißig Ländern messen, [31 Länder, 1992-1995]",
+  "sek": 3.92,
+  "zeigt": "Rechts wird 31 LÄNDER geschrieben und eingekreist",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "wie schnell Menschen in der Innenstadt gehen,",
+  "sek": 2.56,
+  "zeigt": "Unten läuft eine Figur über den Bürgersteig, eine Stoppuhr misst",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "wie lange ein Postbeamter für eine Briefmarke braucht",
+  "sek": 3.28,
+  "zeigt": "Kamera fährt: ein Postschalter, eine Figur reicht eine Briefmarke durch",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "und wie genau fünfzehn Uhren in Banken gehen. [15 Uhren]",
+  "sek": 3.22,
+  "zeigt": "Rechts entstehen fünf Bankuhren in einer Reihe, darüber 15 UHREN IN BANKEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Die genauesten Uhren hatte die Schweiz.",
+  "sek": 2.72,
+  "zeigt": "Kamera fährt: Ortsmarke SCHWEIZ, eine Uhr mit fast passendem Zeiger",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Dort lagen sie im Schnitt nur neunzehn Sekunden daneben. [19 Sekunden]",
+  "sek": 3.6,
+  "zeigt": "Zahl rot eingekreist: 19 SEK. – so weit lagen Schweizer Bankuhren im Schnitt daneben",
+  "animation": "Zahl rot eingekreist (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Beim Lebenstempo insgesamt landete Deutschland auf Platz drei, gemessen in Frankfurt. [Platz 3]",
+  "sek": 5.6,
+  "zeigt": "Ein Siegertreppchen: 1 Schweiz, 2 Irland, 3 Deutschland (rot), Ortsmarke Frankfurt",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl",
+   "ort",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Und das ist Grund Nummer eins: [Grund 1]",
+  "sek": 2.14,
+  "zeigt": "Rückkehr zum Hook: Grund Nr. 1 KULTUR wird auf dem Weg rot abgehakt",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Was als pünktlich gilt, lernen wir von unserer Umgebung.",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt: die Hauptfigur in der Mitte, ringsum Menschen mit Uhren, Linien verbinden sie: GELERNT",
+  "animation": "Netz der Menschen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Und vermutlich wird dort, wo jede Minute zählt, auch der Puffer schneller zur Gewohnheit. ...",
+  "sek": 5.82,
+  "zeigt": "Ein Zeitbalken TERMIN mit einem vorgelagerten roten Block PUFFER, darunter grau: VERMUTUNG",
+  "animation": "Zeitstrahl Leben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Aber das erklärt nicht alles.",
+  "sek": 1.92,
+  "zeigt": "Kamera fährt: KULTUR ERKLÄRT ALLES wird geschrieben und rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Denn auch in Frankfurt gibt es Menschen, die immer zu spät kommen.",
+  "sek": 3.68,
+  "zeigt": "Links rennt eine Figur zu spät (rot), eine Uhr zeigt 15:10",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Und andere, die eine halbe Stunde vorher vor der Tür stehen. [30 Minuten]",
+  "sek": 3.76,
+  "zeigt": "Rechts steht die Hauptfigur vor einer Tür: 30 MIN. VORHER",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Was unterscheidet die beiden?",
+  "sek": 2.24,
+  "zeigt": "Zwischen beiden ein großes rotes Fragezeichen",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:unterschied",
+  "kapitel": 1
+ },
+ {
+  "satz": "Die erste Spur führt zu einem ganz einfachen Experiment.",
+  "sek": 4.59,
+  "zeigt": "Darunter: EXPERIMENT? und zwei kleine Eimer",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "teaser:eimer",
+  "kapitel": 1
+ },
+ {
+  "satz": "(Kapitelkarte) Das Eimer-Experiment",
+  "sek": 4.78,
+  "zeigt": "Kapitelkarte 2: Nummer im Kreis, Titel „Das Eimer-Experiment“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Pennsylvania State University. [2014]",
+  "sek": 2.32,
+  "zeigt": "Ortsmarke Pennsylvania, Karteikarte 2014 · David Rosenbaum · Penn State",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "ort",
+   "person",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Der Psychologe David Rosenbaum stellt Studierende an den Anfang eines langen Gangs.",
+  "sek": 5.6,
+  "zeigt": "Kamera fährt: ein langer Gang von oben, START links, ZIEL rechts, die Hauptfigur am Start",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Links und rechts steht je ein Eimer, einer näher, einer weiter weg.",
+  "sek": 4.89,
+  "zeigt": "Zwei Eimer im Gang: einer nah am Start (NAH), einer weit hinten (WEIT)",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:eimer",
+  "kapitel": 2
+ },
+ {
+  "satz": "Die Aufgabe: Nimm einen der beiden Eimer und trag ihn bis ans Ende des Gangs.",
+  "sek": 5.6,
+  "zeigt": "Über dem Gang: AUFGABE: EINEN EIMER ANS ZIEL TRAGEN, Pfeil zum Ziel",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Mach es so, wie es dir leichter fällt.",
+  "sek": 2.56,
+  "zeigt": "Unter dem Pfeil grau: SO, WIE ES LEICHTER FÄLLT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Was wäre klug?",
+  "sek": 1.6,
+  "zeigt": "Kamera fährt: WAS WÄRE KLUG? Countdown 3-2-1 in Rot",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:klug",
+  "kapitel": 2
+ },
+ {
+  "satz": "Natürlich den hinteren Eimer nehmen. Dann musst du ihn nur ein kurzes Stück tragen. ...",
+  "sek": 5.68,
+  "zeigt": "Der hintere Eimer wird rot eingekreist, kurzer Pfeil zum Ziel: NUR EIN KURZES STÜCK",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Doch die meisten machten genau das Gegenteil.",
+  "sek": 3.28,
+  "zeigt": "Mythos dreht sich um: KLUG WÄRE: DEN HINTEREN EIMER NEHMEN – dreht sich: DIE MEISTEN NAHMEN DEN VORDEREN",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:klug",
+  "kapitel": 2
+ },
+ {
+  "satz": "Sie griffen zum vorderen Eimer und trugen ihn den ganzen Weg.",
+  "sek": 4.42,
+  "zeigt": "Kamera fährt: eine Figur trägt den vorderen Eimer den ganzen Gang entlang, rote Klammer GANZER WEG",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Mehr Anstrengung, kein Vorteil.",
+  "sek": 2.72,
+  "zeigt": "Über dem Gang: MEHR ANSTRENGUNG, KEIN VORTEIL – ein Gewicht wächst auf einer Figur",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Warum?",
+  "sek": 1.36,
+  "zeigt": "Kamera fährt: großes rotes WARUM?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:warum",
+  "kapitel": 2
+ },
+ {
+  "satz": "Die Studierenden sagten fast alle dasselbe:",
+  "sek": 2.96,
+  "zeigt": "Drei Studierende mit Sprechblasen, in allen derselbe Satz",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Ich wollte die Aufgabe so schnell wie möglich erledigt haben.",
+  "sek": 3.76,
+  "zeigt": "In der großen Blase: SO SCHNELL WIE MÖGLICH ERLEDIGT! mit rotem Haken",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:warum",
+  "kapitel": 2
+ },
+ {
+  "satz": "Rosenbaum machte dafür zweitausendvierzehn einen Begriff bekannt: Präkrastination. [2014]",
+  "sek": 6.31,
+  "zeigt": "Kamera fährt: PRÄKRASTINATION wird groß geschrieben und rot unterstrichen, daneben 2014",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Das Gegenteil von Aufschieben.",
+  "sek": 2.24,
+  "zeigt": "Darunter: AUFSCHIEBEN wird rot durchgestrichen, Pfeil: SOFORT",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Dinge sofort erledigen, auch wenn es mehr kostet.",
+  "sek": 3.92,
+  "zeigt": "Eine To-do-Liste, drei Punkte werden in schneller Folge abgehakt",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "In neun Experimenten mit zweihundertsiebenundfünfzig Studierenden [257 Studierende, 9 Experimente]",
+  "sek": 4.24,
+  "zeigt": "Zahl rot eingekreist: 257 STUDIERENDE – in 9 Experimenten",
+  "animation": "Zahl rot eingekreist (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "zeigte sich dieses Muster in vielen Varianten. [9 Experimente]",
+  "sek": 3.09,
+  "zeigt": "Auf dem Board unter dem Haken-Raster: 9 EXPERIMENTE – VIELE VARIANTEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Und es betrifft nicht nur Menschen.",
+  "sek": 2.16,
+  "zeigt": "Kamera fährt: NICHT NUR MENSCHEN – eine gezeichnete Taube entsteht",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Ein Team an der Universität von Iowa fand ein ähnliches Muster sogar bei Tauben. [2015]",
+  "sek": 5.9,
+  "zeigt": "Ortsmarke IOWA, USA und Karteikarte 2015 · Wasserman & Brzykcy · Tauben",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Grund Nummer zwei: [Grund 2]",
+  "sek": 1.76,
+  "zeigt": "Rückkehr zum Hook: Grund Nr. 2 ABHAKEN wird rot abgehakt",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Manche Menschen wollen Dinge einfach abhaken.",
+  "sek": 3.12,
+  "zeigt": "Großes Kästchen, ein roter Haken wird gesetzt",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:unterschied",
+  "kapitel": 2
+ },
+ {
+  "satz": "Und übertragen auf einen Termin heißt das:",
+  "sek": 2.96,
+  "zeigt": "Kamera fährt: Kalender mit dem Eintrag TERMIN, daneben ein leeres Kästchen",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Die Aufgabe ist erst erledigt, wenn du angekommen bist.",
+  "sek": 3.84,
+  "zeigt": "Die Hauptfigur läuft zu einer Tür und kommt an",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Je früher du da bist, desto früher ist der Haken gesetzt. ...",
+  "sek": 4.22,
+  "zeigt": "Im Kästchen beim Kalender erscheint ein großer roter Haken: FRÜHER ABGEHAKT",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Aber warum ist dieser Drang so stark, dass wir dafür sogar den schwereren Weg in Kauf nehmen?",
+  "sek": 6.42,
+  "zeigt": "Kamera fährt in einen Kopf: Gedankenblase mit Haken und Fragezeichen – WARUM SO STARK?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:drang",
+  "kapitel": 2
+ },
+ {
+  "satz": "(Kapitelkarte) Der volle Kopf",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 3: Nummer im Kreis, Titel „Der volle Kopf“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Rosenbaums Erklärung: Jede offene Aufgabe belegt Platz in deinem Arbeitsgedächtnis.",
+  "sek": 5.84,
+  "zeigt": "Groß: ARBEITSGEDÄCHTNIS, rot unterstrichen, darunter ein Kopf",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:drang",
+  "kapitel": 3
+ },
+ {
+  "satz": "Das ist so etwas wie der Notizblock in deinem Kopf.",
+  "sek": 2.64,
+  "zeigt": "Kamera fährt: im Kopf wird ein Notizblock gezeichnet",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Er ist klein.",
+  "sek": 1.04,
+  "zeigt": "Neben dem Block: KLEIN!",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Nur wenige Dinge passen gleichzeitig darauf.",
+  "sek": 2.88,
+  "zeigt": "Im Block erscheinen drei Einträge: EIMER, TERMIN, E-MAIL",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Den Eimer sofort zu nehmen heißt: Ein Punkt ist",
+  "sek": 3.04,
+  "zeigt": "EIMER wird im Block rot durchgestrichen, ein Platz wird frei",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "erledigt, der Notizblock wird frei.",
+  "sek": 2.54,
+  "zeigt": "Großer roter Haken und ERLEDIGT.",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Zweitausendneunzehn testete ein Team um Lori Fournier, mit Rosenbaum als Koautor, das weiter. [2019]",
+  "sek": 6.64,
+  "zeigt": "Kamera fährt: Karteikarte 2019 · Fournier u. a. (mit Rosenbaum) · Eimer + Ziffern",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Diesmal mussten sich einige Teilnehmende nebenbei eine Reihe von Ziffern merken.",
+  "sek": 4.96,
+  "zeigt": "Rechts eine Figur mit Gedankenblase voller Ziffern: 7 3 9 1 5 8",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Ihr Kopf war also schon voll.",
+  "sek": 1.81,
+  "zeigt": "Über der Figur wächst ein Gewicht: KOPF VOLL",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Und diese Gruppe griff noch eher zuerst zum nahen Eimer.",
+  "sek": 3.92,
+  "zeigt": "Kamera fährt: die Figur greift sofort zum nahen Eimer, der nahe Eimer wird rot eingekreist",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Je voller der Kopf, desto stärker der Drang, sofort etwas abzuhaken.",
+  "sek": 4.72,
+  "zeigt": "Achsen KOPF VOLL / DRANG ABZUHAKEN, eine rote Linie steigt",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Jetzt denk an einen Termin.",
+  "sek": 2.0,
+  "zeigt": "Kamera fährt: die Hauptfigur sitzt, über ihr ein Kalender TERMIN",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Solange du nicht da bist, läuft im Hintergrund eine Schleife:",
+  "sek": 3.44,
+  "zeigt": "Um den Kopf der Hauptfigur kreist eine rote Schleife, immer schneller",
+  "animation": "Gedankenschleife",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Wann muss ich los?",
+  "sek": 1.2,
+  "zeigt": "Neben der Schleife schreibt sich: WANN MUSS ICH LOS?",
+  "animation": "Gedankenschleife",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Wie ist der Verkehr?",
+  "sek": 1.44,
+  "zeigt": "Neben der Schleife schreibt sich: WIE IST DER VERKEHR?",
+  "animation": "Gedankenschleife",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Finde ich einen Parkplatz?",
+  "sek": 1.76,
+  "zeigt": "Neben der Schleife schreibt sich: PARKPLATZ?",
+  "animation": "Gedankenschleife",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Habe ich alles dabei?",
+  "sek": 1.84,
+  "zeigt": "Neben der Schleife schreibt sich: ALLES DABEI?",
+  "animation": "Gedankenschleife",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "In dem Moment, in dem du vor der Tür stehst, ist die ganze Schleife weg. Erledigt.",
+  "sek": 5.71,
+  "zeigt": "Kamera fährt: die Hauptfigur steht vor der Tür, die Schleife ist weg, sie atmet aus",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen",
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Grund Nummer drei, und das ist eine Vermutung: [Grund 3]",
+  "sek": 3.36,
+  "zeigt": "Rückkehr zum Hook: Grund Nr. 3 KOPF FREI wird rot abgehakt, darunter (VERMUTUNG)",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Zu früh zu kommen macht den Kopf frei.",
+  "sek": 2.88,
+  "zeigt": "Gedankenwolken-Ablauf: TERMIN OFFEN → SCHLEIFE IM KOPF → ANGEKOMMEN = KOPF FREI",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Vielleicht kennst du den Satz: Erst wenn ich da bin, kann ich mich entspannen. ...",
+  "sek": 4.8,
+  "zeigt": "Kamera fährt: die Hauptfigur mit Sprechblase ERST WENN ICH DA BIN …",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Doch bei manchen Menschen steckt noch etwas anderes dahinter.",
+  "sek": 3.44,
+  "zeigt": "Kamera fährt: eine abgedeckte Karte ??? und ein angedeuteter Arm",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Und man erkennt sie manchmal an ihrem Handgelenk.",
+  "sek": 3.67,
+  "zeigt": "Ein Unterarm mit Armbanduhr wird gezeichnet, rotes Fragezeichen",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:handgelenk",
+  "kapitel": 3
+ },
+ {
+  "satz": "(Kapitelkarte) Die Uhr am Handgelenk",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 4: Nummer im Kreis, Titel „Die Uhr am Handgelenk“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Zweitausendfünfzehn, Großbritannien. [2015]",
+  "sek": 3.12,
+  "zeigt": "Karteikarte 2015 · Ellis & Jenkins · Großbritannien, Ortsmarke UK",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Die Psychologen David Ellis und Rob Jenkins wollen wissen:",
+  "sek": 3.84,
+  "zeigt": "Unter der Karte zwei Forscher-Figuren mit Klemmbrett",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "person"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Sind Menschen, die eine Armbanduhr tragen, anders?",
+  "sek": 3.37,
+  "zeigt": "Kamera fährt: das Board teilt sich: links MIT UHR (Arm mit Uhr), rechts OHNE UHR",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:handgelenk",
+  "kapitel": 4
+ },
+ {
+  "satz": "In ersten Umfragen beschrieben sich Uhrträger im Schnitt als etwas gewissenhafter.",
+  "sek": 4.8,
+  "zeigt": "Links unter dem Arm: Fragebogen, rot: ETWAS GEWISSENHAFTER",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "In einer weiteren Studie wurden fünfundachtzig Menschen zu einem Termin bestellt, [85 Menschen]",
+  "sek": 4.72,
+  "zeigt": "Kamera fährt: 85 kleine Figuren erscheinen im Raster, 85 wird eingekreist",
+  "animation": "100 Figuren",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "und die Forscher notierten, wann sie ankamen.",
+  "sek": 3.04,
+  "zeigt": "Rechts eine Uhr und ein Klemmbrett: ANKUNFT NOTIERT",
+  "animation": "Studie im Zeitraffer",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Ergebnis: Wer eine Uhr trug, kam im Schnitt gut vier Minuten zu früh. [4 Minuten]",
+  "sek": 5.08,
+  "zeigt": "Schraffur-Balken: MIT UHR 4,1 Min. zu früh (rot), OHNE UHR 0,9 Min.",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Wer keine trug, nicht mal eine Minute. ... [4 Minuten, 1 Minute]",
+  "sek": 3.28,
+  "zeigt": "Kamera fährt: 4 MIN. links eingekreist, rechts UNTER 1 MIN.",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Ob die Uhr pünktlich macht oder ob pünktliche Menschen eher Uhren tragen, kann die Studie nicht sagen.",
+  "sek": 6.48,
+  "zeigt": "Darunter: UHR und PÜNKTLICH, zwei Pfeile in beide Richtungen mit Fragezeichen",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Aber sie passt zu einer Studie aus Deutschland.",
+  "sek": 2.94,
+  "zeigt": "Studien-Stapel: BACK U. A. 2006, ELLIS & JENKINS 2015, WERNER U. A. 2015 – Frage: WER KOMMT FRÜH?",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Zweitausendsechs untersuchte ein Team um Mitja Back zweiundneunzig Studierende. [2006, 92 Studierende]",
+  "sek": 5.12,
+  "zeigt": "Kamera fährt: Karteikarte 2006 · Back u. a. · Deutschland · 92 Studierende",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Erst ein Persönlichkeitstest, Tage später ein Experiment.",
+  "sek": 4.4,
+  "zeigt": "Zeitstrahl: FRAGEBOGEN → TAGE SPÄTER → EXPERIMENT, Uhr misst die Ankunft",
+  "animation": "Studie im Zeitraffer",
+  "inhalt": [
+   "zeit",
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Und dabei wurde genau gemessen, wann jeder ankam.",
+  "sek": 3.63,
+  "zeigt": "Eine Stoppuhr erscheint neben der ankommenden Figur: ANKUNFT GEMESSEN",
+  "animation": "Studie im Zeitraffer",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Am deutlichsten hing Pünktlichkeit mit Gewissenhaftigkeit zusammen.",
+  "sek": 4.16,
+  "zeigt": "Kamera fährt: Balken GEWISSENHAFTIGKEIT wächst am höchsten (rot), daneben zwei abgedeckte Balken",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Grund Nummer vier: [Grund 4]",
+  "sek": 1.6,
+  "zeigt": "Rückkehr zum Hook: Grund Nr. 4 GEWISSENHAFT wird rot abgehakt",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Gewissenhafte Menschen planen voraus und wollen Zusagen einhalten.",
+  "sek": 4.56,
+  "zeigt": "Die Hauptfigur mit Plan-Liste, ein Versprechen wird abgehakt",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Für sie ist der Puffer einfach Teil des Plans.",
+  "sek": 3.28,
+  "zeigt": "Kamera fährt: Planbalken WEG | PUFFER (rot) | TERMIN – der Puffer gehört zum Plan",
+  "animation": "Zeitstrahl Leben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Doch die Studie fand noch etwas.",
+  "sek": 2.4,
+  "zeigt": "Darunter eine abgedeckte Karte: NOCH ETWAS …",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Wer früh kam, war im Schnitt auch verträglicher.",
+  "sek": 3.48,
+  "zeigt": "Kamera fährt: VERTRÄGLICH wird groß geschrieben, zwei Figuren mit Herz",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Das sind Menschen, denen ein gutes Miteinander wichtig ist.",
+  "sek": 3.92,
+  "zeigt": "Rund um die zwei Figuren verbinden sich weitere Figuren mit Linien",
+  "animation": "Netz der Menschen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Grund Nummer fünf: Rücksicht. [Grund 5]",
+  "sek": 2.88,
+  "zeigt": "Rückkehr zum Hook: Grund Nr. 5 RÜCKSICHT wird rot abgehakt",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Vielleicht kommst du früh, weil du niemanden warten lassen willst. ...",
+  "sek": 3.93,
+  "zeigt": "Kamera fährt: die Hauptfigur ist schon da, eine Freundin kommt an – NIEMAND MUSS WARTEN",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen",
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Und dann gab es noch einen dritten Zusammenhang.",
+  "sek": 3.12,
+  "zeigt": "Kamera fährt: abgedeckte Karte 3. ZUSAMMENHANG: ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:dritter",
+  "kapitel": 4
+ },
+ {
+  "satz": "Einen, über den Frühkommer nicht so gern reden.",
+  "sek": 3.69,
+  "zeigt": "Darunter die Hauptfigur mit verlegenem Gesicht, Finger vor dem Mund",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "(Kapitelkarte) Die Sorge als Puffer",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 5: Nummer im Kreis, Titel „Die Sorge als Puffer“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "In derselben Studie kamen auch Menschen früher, die eher zu Sorgen neigen.",
+  "sek": 4.4,
+  "zeigt": "Kopf mit Gedankenblase, darin eine dunkle Wolke mit Blitz: SORGEN",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:dritter",
+  "kapitel": 5
+ },
+ {
+  "satz": "Psychologen nennen das Neurotizismus.",
+  "sek": 3.04,
+  "zeigt": "Darunter groß: NEUROTIZISMUS, rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Das klingt hart, meint aber nur:",
+  "sek": 2.16,
+  "zeigt": "Kamera fährt: KLINGT HART … in Grau",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Gefühle wie Unruhe und Angst kommen bei manchen schneller und stärker.",
+  "sek": 4.48,
+  "zeigt": "Ein Regler RUHIG · UNRUHIG, die Nadel schlägt schnell und weit aus",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Der Zusammenhang war nicht groß.",
+  "sek": 2.2,
+  "zeigt": "Ein kleiner schraffierter Balken: ZUSAMMENHANG KLEIN",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Aber er ergibt Sinn, wenn du dir den Weg zu einem Termin als Kette vorstellst.",
+  "sek": 4.88,
+  "zeigt": "Kamera fährt: eine Kette mit fünf Gliedern wird gezeichnet: Weg zum Termin",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Der Wecker. Die Bahn. Der Stau.",
+  "sek": 2.56,
+  "zeigt": "Erstes Glied WECKER, dann BAHN, STAU – jedes Glied erscheint beim Wort",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Der Parkplatz. Der richtige Eingang.",
+  "sek": 2.55,
+  "zeigt": "Viertes und fünftes Glied: PARKPLATZ, EINGANG",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Jedes Glied kann reißen.",
+  "sek": 2.0,
+  "zeigt": "Zwischen Bahn und Stau reißt die Kette: roter Zickzack-Riss",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Wer sich schnell sorgt, sieht alle Glieder auf einmal.",
+  "sek": 3.2,
+  "zeigt": "Alle fünf Glieder werden gleichzeitig rot eingekreist: ALLES AUF EINMAL",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und plant für jedes einen eigenen Puffer ein.",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt: Puffer-Blöcke stapeln sich: +5 BAHN",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Fünf Minuten für die Bahn, zehn für den Stau, fünf für den Parkplatz. [5 Minuten, 10 Minuten]",
+  "sek": 5.04,
+  "zeigt": "Die Blöcke +5, +10, +5 erscheinen nacheinander",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Am Ende sitzt man zwanzig Minuten zu früh im Auto. [20 Minuten]",
+  "sek": 3.98,
+  "zeigt": "Rechts: = 20 MIN. rot eingekreist, darunter das Auto",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Grund Nummer sechs: [Grund 6]",
+  "sek": 1.44,
+  "zeigt": "Rückkehr zum Hook: Grund Nr. 6 SORGE wird rot abgehakt",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Der Puffer ist eine Versicherung gegen die Unsicherheit.",
+  "sek": 3.84,
+  "zeigt": "Ein Regenschirm wird gezeichnet: PUFFER = VERSICHERUNG",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und das ist nicht unbedingt schlecht.",
+  "sek": 2.16,
+  "zeigt": "Kamera fährt: die Hauptfigur zuckt die Schultern: NICHT UNBEDINGT SCHLECHT",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Eine Studie mit Wirtschaftsstudierenden aus dem Jahr zweitausendvierundzwanzig fand: [2024]",
+  "sek": 4.99,
+  "zeigt": "Karteikarte 2024 · Bok u. a. · Wirtschaftsstudierende",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Wer sehr diszipliniert und zugleich emotional eher unruhig war,",
+  "sek": 4.32,
+  "zeigt": "Unter der Karte: zwei Regler DISZIPLIN hoch und UNRUHE hoch, daneben ein Quiz-Blatt mit rotem Haken: FRÜHER AB",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "gab seine Quizze früher ab und schnitt besser ab.",
+  "sek": 3.44,
+  "zeigt": "Ein Quiz-Blatt erscheint, ein roter Haken: FRÜHER ABGEGEBEN, BESSER ABGESCHNITTEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Die Forschenden vermuten: Die Unruhe wirkt wie ein Antrieb. ...",
+  "sek": 4.59,
+  "zeigt": "Mythos dreht sich um: UNRUHE IST NUR EINE SCHWÄCHE? – dreht sich: MANCHMAL EIN ANTRIEB",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Allerdings: Nicht jeder, der früh kommt, ist besorgt.",
+  "sek": 3.76,
+  "zeigt": "Kamera fährt: FRÜH = BESORGT wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Manche sind einfach zur richtigen Uhrzeit wach.",
+  "sek": 2.88,
+  "zeigt": "Eine Sonne geht auf, eine Figur steht hellwach daneben",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und das bringt uns zu Lerchen und Eulen.",
+  "sek": 3.65,
+  "zeigt": "Rechts eine Lerche und eine Eule werden gezeichnet, dazwischen ?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:lerche",
+  "kapitel": 5
+ },
+ {
+  "satz": "(Kapitelkarte) Lerchen und Eulen",
+  "sek": 4.78,
+  "zeigt": "Kapitelkarte 6: Nummer im Kreis, Titel „Lerchen und Eulen“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Pädagogische Hochschule Heidelberg. [2015]",
+  "sek": 2.32,
+  "zeigt": "Ortsmarke Heidelberg, Karteikarte 2015 · Werner u. a. · PH Heidelberg · 267 Studierende",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Morgens, Viertel nach acht, die Vorlesung beginnt. [8:15 Uhr]",
+  "sek": 3.36,
+  "zeigt": "Rechts eine große Uhr, Zeiger springt auf 8:15 – VORLESUNG 8:15 UHR",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Ein Forschungsteam notiert, wann die Studierenden im Hörsaal ankommen.",
+  "sek": 4.4,
+  "zeigt": "Kamera fährt: ein Hörsaal füllt sich mit kleinen Figuren",
+  "animation": "Studie im Zeitraffer",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Zweihundertsiebenundsechzig von ihnen haben vorher angegeben, ob sie eher Morgenmenschen oder Abendmenschen sind. [267 Studierende]",
+  "sek": 6.4,
+  "zeigt": "Zahl rot eingekreist: 267 STUDIERENDE – Morgenmensch oder Abendmensch?",
+  "animation": "Zahl rot eingekreist (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Lerchen oder Eulen.",
+  "sek": 2.03,
+  "zeigt": "Kamera fährt: links Sonne + Lerche, rechts Mond + Eule, Trennlinie",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:lerche",
+  "kapitel": 6
+ },
+ {
+  "satz": "Ergebnis: Die Lerchen kamen am Morgen pünktlicher.",
+  "sek": 3.6,
+  "zeigt": "Unter der Lerche: PÜNKTLICHER mit rotem Haken",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Kein Wunder: Wer früh fit ist, kommt leichter aus dem Bett.",
+  "sek": 3.76,
+  "zeigt": "Kamera fährt: eine Figur springt fröhlich aus dem Bett",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Spannend ist etwas anderes.",
+  "sek": 2.01,
+  "zeigt": "Rechts eine abgedeckte Karte ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Auch der Weg spielte eine Rolle.",
+  "sek": 2.16,
+  "zeigt": "Kamera fährt: vier Verkehrsmittel entstehen: Auto, Bus, Füße, Fahrrad",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Wer mit dem Auto oder mit Bus und Bahn kam, war meist pünktlicher als die, die",
+  "sek": 4.56,
+  "zeigt": "Unter Auto und Bus: PÜNKTLICHER (rot, Haken), unter Füße und Rad: SPÄTER (grau)",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "zu Fuß oder mit dem Rad kamen.",
+  "sek": 2.53,
+  "zeigt": "Unter Füße und Rad: EHER SPÄTER (grau)",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Vielleicht, weil man mit Bus und Bahn ohnehin nach einem Fahrplan lebt.",
+  "sek": 4.48,
+  "zeigt": "Kamera fährt: ein Fahrplan mit Abfahrtszeiten, grau (VIELLEICHT)",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Grund Nummer sieben: dein innerer Takt und dein Alltag. [Grund 7]",
+  "sek": 4.0,
+  "zeigt": "Rückkehr zum Hook: Grund Nr. 7 LERCHE wird rot abgehakt – alle sieben Stationen",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Wer morgens wach ist und nach festen Abfahrtszeiten plant, rutscht fast von selbst in den Puffer. ...",
+  "sek": 6.32,
+  "zeigt": "Kamera fährt: eine Figur rutscht eine Rutsche hinunter in einen roten Kasten PUFFER",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Das waren sieben Gründe für die Frühkommer. [7 Gründe]",
+  "sek": 2.72,
+  "zeigt": "Kamera fährt kurz zurück über die sieben abgehakten Gründe",
+  "animation": "Board-Panorama",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:gruende",
+  "kapitel": 6
+ },
+ {
+  "satz": "Aber vielleicht beschäftigt dich längst etwas anderes:",
+  "sek": 2.96,
+  "zeigt": "Darunter: UND DIE ANDEREN?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Warum kommen die anderen ständig zu spät?",
+  "sek": 2.88,
+  "zeigt": "Eine Figur rennt rot gehetzt durchs Bild, WARUM ZU SPÄT?",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:andere",
+  "kapitel": 6
+ },
+ {
+  "satz": "Die Antwort betrifft uns alle.",
+  "sek": 2.75,
+  "zeigt": "Kamera fährt: 100 kleine Figuren – UNS ALLE",
+  "animation": "100 Figuren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "(Kapitelkarte) Warum andere zu spät kommen",
+  "sek": 4.78,
+  "zeigt": "Kapitelkarte 7: Nummer im Kreis, Titel „Warum andere zu spät kommen“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Universität Waterloo in Kanada. [1994]",
+  "sek": 2.96,
+  "zeigt": "Ortsmarke Kanada, Karteikarte 1994 · Buehler u. a. · Waterloo · Abschlussarbeiten",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "ort",
+   "person",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Der Psychologe Roger Buehler fragt Studierende, die gerade ihre Abschlussarbeit schreiben:",
+  "sek": 5.52,
+  "zeigt": "Eine Studentin am Schreibtisch mit einem hohen Papierstapel",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Wann wirst du fertig?",
+  "sek": 1.76,
+  "zeigt": "Sprechblase: WANN BIST DU FERTIG?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Ihre beste Schätzung: im Schnitt in vierunddreißig Tagen. [34 Tage]",
+  "sek": 4.44,
+  "zeigt": "Kamera fährt: ein Kalender, rot eingekreist: GESCHÄTZT 34 TAGE",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Tatsächlich brauchten sie rund fünfundfünfzig Tage. [34 Tage, 55 Tage]",
+  "sek": 3.44,
+  "zeigt": "Schraffur-Balken: GESCHÄTZT 33,9 TAGE, TATSÄCHLICH 55,5 TAGE (rot)",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Nicht mal jeder Dritte war zum geschätzten Termin fertig. [30 Prozent]",
+  "sek": 3.44,
+  "zeigt": "Kamera fährt: drei Figuren, nur bei einer ist ein halber Haken – NICHT MAL 1 VON 3 PÜNKTLICH FERTIG (29,7 %)",
+  "animation": "100 Figuren",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und selbst ihre Schätzung für den schlimmsten Fall schaffte nur knapp die Hälfte. [49 Prozent]",
+  "sek": 4.79,
+  "zeigt": "Rechts ein Kreis, knapp zur Hälfte rot schraffiert: SCHLIMMSTER FALL: 49 %",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Psychologen nennen das den Planungsfehlschluss.",
+  "sek": 3.36,
+  "zeigt": "Kamera fährt: PLANUNGSFEHLSCHLUSS wird groß geschrieben und unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:andere",
+  "kapitel": 7
+ },
+ {
+  "satz": "Den Begriff prägten Daniel Kahneman und Amos Tversky schon neunzehnhundertneunundsiebzig. [1979]",
+  "sek": 5.5,
+  "zeigt": "Karteikarte 1979 · Kahneman & Tversky · Begriff geprägt",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Buehler und seine Kollegen zeigten neunzehnhundertvierundneunzig, wie stark er wirkt. [1979, 1994]",
+  "sek": 6.38,
+  "zeigt": "Rechts ein Zeitstrahl 1979 → 1994: WIE STARK ER WIRKT",
+  "animation": "Zeitstrahl Leben",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Wir unterschätzen oft, wie lange etwas dauert.",
+  "sek": 3.17,
+  "zeigt": "Kamera fährt: zwei Balken GEPLANT (kurz) und WIRKLICH (lang, rot)",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Auch den Weg zu einem Termin.",
+  "sek": 2.08,
+  "zeigt": "Darunter eine Straße zu einem Gebäude",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Wir rechnen mit der perfekten Fahrt: grüne Ampeln, freier Parkplatz.",
+  "sek": 4.88,
+  "zeigt": "Kamera fährt: eine Ampel (GRÜN) und ein freier Parkplatz mit Haken – DIE PERFEKTE FAHRT",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und vergessen den Stau vom letzten Mal.",
+  "sek": 2.72,
+  "zeigt": "Kamera fährt: drei Autos stehen im Stau, rot: STAU VOM LETZTEN MAL",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Andere Forscher vermuten sogar, dass wir schon falsch erinnern, wie lange frühere Aufgaben gedauert haben.",
+  "sek": 6.93,
+  "zeigt": "Kamera fährt in einen Kopf: in der Erinnerungsblase ist eine Uhr kleiner gezeichnet – KÜRZER ERINNERT",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und hier wird es spannend.",
+  "sek": 1.76,
+  "zeigt": "Kamera fährt: eine Waage wird gezeichnet",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Vielleicht gleichen Menschen, die immer zu früh kommen, genau diesen Fehler aus:",
+  "sek": 5.12,
+  "zeigt": "Die Waage pendelt sich aus: PLANUNGSFEHLER links, PUFFER rechts – im Gleichgewicht",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Sie planen nicht für den besten Fall, sondern rechnen den Puffer gleich mit ein.",
+  "sek": 5.04,
+  "zeigt": "Unter der Waage: PLAN = WEG + PUFFER",
+  "animation": "Zeitstrahl Leben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Belegt ist das nicht, aber es würde passen.",
+  "sek": 3.25,
+  "zeigt": "Grau daneben: VERMUTUNG – NICHT BELEGT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Wer immer zu früh ist, ist also nicht seltsam. ...",
+  "sek": 3.52,
+  "zeigt": "Kamera fährt: SELTSAM wird geschrieben und rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Doch der Puffer hat einen Preis.",
+  "sek": 2.4,
+  "zeigt": "Ein Preisschild PREIS? wird gezeichnet",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:preis",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und den zahlt man fast jedes Mal.",
+  "sek": 3.1,
+  "zeigt": "Daneben fällt eine Münze",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "(Kapitelkarte) Der Preis des Puffers",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 8: Nummer im Kreis, Titel „Der Preis des Puffers“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Erinnere dich an die Eimer.",
+  "sek": 1.84,
+  "zeigt": "Rückkehr zum Eimer-Experiment: der Gang, der vordere Eimer wird rot",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Wer den vorderen Eimer nahm, hatte den Haken früher gesetzt, trug ihn aber länger.",
+  "sek": 5.2,
+  "zeigt": "Die Figur trägt den vorderen Eimer den ganzen Weg: HAKEN FRÜHER, ABER LÄNGER GETRAGEN",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Genauso ist es mit dem Puffer.",
+  "sek": 2.0,
+  "zeigt": "Kamera fährt: der Eimer wird zum Puffer-Block",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Zwanzig Minuten zu früh heißt: zwanzig Minuten warten. [20 Minuten]",
+  "sek": 3.82,
+  "zeigt": "Rechts: 20 MIN. = WARTEN, rot eingekreist",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:preis",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und Warten ist für unser Gefühl eine besondere Zeit.",
+  "sek": 3.84,
+  "zeigt": "Unten eine Sanduhr, der Sand rinnt",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Der Harvard-Professor David Maister beschrieb schon neunzehnhundertfünfundachtzig, [1985]",
+  "sek": 4.96,
+  "zeigt": "Kamera fährt: Karteikarte 1985 · David Maister · Harvard · Psychologie des Wartens",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "warum Warten so zäh wirkt.",
+  "sek": 2.24,
+  "zeigt": "Unter der Karteikarte: WARUM IST WARTEN SO ZÄH?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Leere Zeit fühlt sich länger an als gefüllte.",
+  "sek": 3.36,
+  "zeigt": "Kamera fährt: links LEERE ZEIT – lange Uhr-Schlange, rechts GEFÜLLTE ZEIT – kurz, mit Buch",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und Unruhe macht das Warten noch länger.",
+  "sek": 2.88,
+  "zeigt": "Unten links ein Regler UNRUHE schlägt aus, die Uhr-Schlange wird länger",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Genau die Mischung, die viele im Auto vor dem Termin erleben.",
+  "sek": 4.4,
+  "zeigt": "Kamera fährt: die Hauptfigur sitzt im Auto, Uhr und Unruhe-Regler über ihr",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Was kannst du also tun?",
+  "sek": 2.24,
+  "zeigt": "Kamera fährt: WAS KANNST DU TUN? groß, darunter drei leere Kästchen 1 2 3",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:tun",
+  "kapitel": 8
+ },
+ {
+  "satz": "Erstens: Mach aus dem Puffer gefüllte Zeit.",
+  "sek": 3.68,
+  "zeigt": "Kästchen 1 wird abgehakt: GEFÜLLTE ZEIT",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:tun",
+  "kapitel": 8
+ },
+ {
+  "satz": "Nimm etwas mit, das du in diesen Minuten wirklich tun willst.",
+  "sek": 4.02,
+  "zeigt": "Gedankenwolken-Ablauf: PUFFER → ETWAS TUN, DAS DU WILLST → GESCHENKTE ZEIT",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Ein Buch, eine Nachricht an einen Freund, ein Spaziergang um den Block.",
+  "sek": 4.72,
+  "zeigt": "Kamera fährt: ein Buch, ein Handy mit Nachricht, eine Figur beim Spaziergang",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Dann ist der Puffer kein Warten mehr, sondern geschenkte Zeit.",
+  "sek": 4.4,
+  "zeigt": "Darüber wird ein Geschenk gezeichnet: GESCHENKTE ZEIT",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Zweitens: Wähle den Puffer bewusst.",
+  "sek": 3.12,
+  "zeigt": "Kamera fährt: 2. PUFFER BEWUSST WÄHLEN",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Frag dich: Wie lange habe ich beim letzten Mal wirklich gebraucht?",
+  "sek": 4.56,
+  "zeigt": "Kopf mit Erinnerungsblase: LETZTES MAL: 25 MIN.? (Beispiel)",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Nimm das, plus einen kleinen Puffer.",
+  "sek": 2.72,
+  "zeigt": "Rechts ein Planbalken WIE LETZTES MAL + kleiner roter Block PUFFER",
+  "animation": "Zeitstrahl Leben",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Nicht plus alles, was theoretisch schiefgehen könnte.",
+  "sek": 3.93,
+  "zeigt": "Darunter: PLUS ALLES, WAS SCHIEFGEHEN KÖNNTE wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Drittens: Sei nachsichtig mit den anderen.",
+  "sek": 3.36,
+  "zeigt": "Kamera fährt: 3. NACHSICHT, zwei Figuren mit Herz",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Wer zu spät kommt, ist oft nicht respektlos, sondern hat sich verschätzt.",
+  "sek": 4.72,
+  "zeigt": "RESPEKTLOS wird rot durchgestrichen, daneben: VERSCHÄTZT",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und manchmal ist er einfach eine Eule. ...",
+  "sek": 2.8,
+  "zeigt": "Darunter eine Eule, die verschlafen guckt",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und wenn du selbst zu denen gehörst, die immer zu spät sind?",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt: die Hauptfigur rennt gehetzt zu einer Tür",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Dann probier den Trick der Frühkommer: Plane nicht für die perfekte Fahrt.",
+  "sek": 6.2,
+  "zeigt": "Oben: DIE PERFEKTE FAHRT wird rot durchgestrichen, darunter PUFFER EINPLANEN",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Erinnerst du dich an das Auto vor dem Gebäude?",
+  "sek": 2.56,
+  "zeigt": "Rückkehr zum Hook: Auto vor dem Gebäude, die Hauptfigur am Steuer",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Zwanzig vor drei, und du bist schon da. [14:40 Uhr]",
+  "sek": 2.24,
+  "zeigt": "Über dem Auto eine Uhr: 14:40",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Mit dir ist alles in Ordnung.",
+  "sek": 1.76,
+  "zeigt": "Großer roter Haken über dem Gebäude: ALLES IN ORDNUNG",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:mir",
+  "kapitel": 9
+ },
+ {
+  "satz": "Vielleicht hast du gelernt, dass Pünktlichkeit zählt.",
+  "sek": 2.95,
+  "zeigt": "Kamera fährt: die sieben Gründe erscheinen als Icons nacheinander",
+  "animation": "Board-Panorama",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Vielleicht willst du einfach etwas abhaken, damit der Kopf frei ist.",
+  "sek": 4.0,
+  "zeigt": "Zweites Feld: ABHAKEN + KOPF FREI",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Vielleicht bist du gewissenhaft, rücksichtsvoll, ein bisschen besorgt oder eine Lerche.",
+  "sek": 5.44,
+  "zeigt": "Weitere Felder: GEWISSENHAFT, RÜCKSICHT, SORGE, LERCHE",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Meistens ist es eine Mischung.",
+  "sek": 2.34,
+  "zeigt": "Unten rot: MEISTENS EINE MISCHUNG",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Jetzt bist du dran: Wie viele der sieben Gründe treffen auf dich zu?",
+  "sek": 4.72,
+  "zeigt": "Kamera fährt: ein großes Kommentarfeld wird gezeichnet, darin die Frage",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und wie früh bist du normalerweise da, fünf Minuten oder eine halbe Stunde? [5 Minuten, 30 Minuten]",
+  "sek": 4.88,
+  "zeigt": "Im Kommentarfeld: WIE FRÜH BIST DU DA? – 5 MIN. ODER 30 MIN.?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Schreib es in die Kommentare.",
+  "sek": 1.92,
+  "zeigt": "Die Hauptfigur tippt auf einem Handy: IN DIE KOMMENTARE",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und wenn du mehr darüber wissen willst, warum Menschen tun, was sie tun:",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt: DENKMUSTER-Schriftzug, Hauptfigur jubelt, eine Glocke wird gezeichnet",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Abonniere Denkmuster und aktiviere die Glocke.",
+  "sek": 3.12,
+  "zeigt": "DENKMUSTER wird groß geschrieben, darunter ABONNIEREN",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dann verpasst du kein Video.",
+  "sek": 1.76,
+  "zeigt": "Glocke wackelt, kleine Striche um die Glocke",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Bis zum nächsten Mal.",
+  "sek": 3.38,
+  "zeigt": "Kamera fährt weit zurück: das ganze Schluss-Board als ein Bild",
+  "animation": "Board-Panorama",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 9
+ }
+]
