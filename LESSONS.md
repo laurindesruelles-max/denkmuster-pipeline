@@ -28,6 +28,7 @@
 | 005 | 27.11.2026 | Aufschieben ist keine Faulheit: Was wirklich in deinem Kopf passiert (https://www.youtube.com/watch?v=MCDKRh0UzFA) | 12:51 | ~38 | eingeplant: öffentlich So 29.11.2026, 17:00 |
 | 006 | 30.11.2026 | Warum dir ein Lied erst beim dritten Hören gefällt (https://www.youtube.com/watch?v=wZeIjl4yyjw) | 13:16 | ~30 | eingeplant: öffentlich Mi 02.12.2026, 17:00 |
 | 007 | 07.12.2026 | Immer zu früh da? Das steckt wirklich dahinter (https://www.youtube.com/watch?v=zy08vIIqUtY) | 13:12 | ~37 | eingeplant: öffentlich Mi 09.12.2026, 17:00 |
+| 008 | 11.12.2026 | War ich komisch? Warum andere dich mehr mögen, als du denkst (https://www.youtube.com/watch?v=ivieoVYnCQY) | 11:59 | ~35 | eingeplant: öffentlich So 13.12.2026, 17:00 |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -107,3 +108,13 @@ Grundlage: Auswertung erfolgreicher Ausreißer-Videos in allen 5 Nischen (vidIQ)
 - earshot: erster Endmix 1 major (Höhepunkt nur +2,7 LU), weil der Limiter den master.py-Swell plattdrückte → Swell erst im Endmaster vor dem Limiter setzen (+~5 dB, 3,5 s) → +4,7 LU, 0 major.
 - Gemini 3-flash-preview/3.8/3.5 gaben 503 (überlastet) → `gemini-3.6-flash` lief. Gemini-Urteile widersprechen sich (Pops zu laut / gar keine SFX) – nur Fundstellen nutzen.
 - „Ortsmarke“ steht in keiner Katalog-Tabelle → im Bild-Drehbuch als „Live-Strich“ führen (oder in ANIMATION.md aufnehmen lassen).
+
+## Video 008 (11.12.2026)
+- „Als Nächstes“ war leer; Planungsfehlschluss / „immer zu spät“ lagen zu nah an 007 → eigenes Thema (Denkfehler-Format): Liking Gap. Titel-Score: „War ich komisch? Warum andere dich mehr mögen, als du denkst“ 82 > „Warum du nach Gesprächen denkst, du warst komisch“ 79 > „Die Sympathie-Lücke: …“ 73.
+- Faktencheck fand 4 MUSS, alle zur *Beschreibung* von Studien (welche Größe gemessen wurde, wann ein Anreiz galt, wer die Probanden ansprach, Logik zwischen zwei Sätzen) – die Zahlen selbst stimmten. → Beim Skript jede Studienbeschreibung gegen den Methodenteil prüfen, nicht nur die Ergebnisse.
+- Jahreszahlen als **Erscheinungsjahr** sprechen („Eine Studie aus dem Jahr …“), sonst wirkt die Reihenfolge falsch (Yale-Wohnheim 2016 lief vor der Veröffentlichung 2018).
+- `heart()` aus icons.py ist bei s=1 winzig → in scenes.py einmal mit Faktor 2,5 umwickeln.
+- Zwei Marker auf derselben Skala überlappen → Beschriftungen in zwei Höhen (skala7 in 008/scenes.py).
+- Endmaster mit mildem De-Esser + Höhen −5 dB ab 8 kHz brachte earshot von „close“ 19/23 auf **launch-grade** 21/23 (Gemini hatte Zischlaute bemängelt). Vorlage: 008/endmaster.sh.
+- Gemini erfand wieder ein „Scribble-Geräusch“ (es gibt keine Marker-Sounds) – nur Fundstellen nutzen, die zu echten Effekten passen.
+- Bildtext-Fallen: „64 % daneben“ ohne Bezugsgröße ist missverständlich → Bezugsgröße immer dazuschreiben.

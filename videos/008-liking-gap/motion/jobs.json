@@ -1,0 +1,201 @@
+[
+ {
+  "comp": "phone",
+  "props": {
+   "label": "KENNST DU DAS?",
+   "app": "22:47",
+   "messages": [
+    [
+     "Schön, dich kennenzulernen!",
+     false
+    ],
+    [
+     "Fand ich auch!",
+     true
+    ],
+    [
+     "(… war ich komisch?)",
+     true
+    ]
+   ]
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/46b408cfd15a.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "BOOTHBY U. A. 2018",
+   "title": "Skala 1 bis 7",
+   "unit": "",
+   "bars": [
+    [
+     "ich mag mein Gegenüber",
+     5.82,
+     false
+    ],
+    [
+     "ich glaube, es mag mich",
+     5.17,
+     true
+    ]
+   ]
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/24680c5853ac.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "BOOTHBY U. A. 2018",
+   "title": "Größe der Lücke (Punkte)",
+   "unit": "",
+   "bars": [
+    [
+     "sehr schüchtern",
+     1.14,
+     true
+    ],
+    [
+     "mittel",
+     0.55,
+     false
+    ],
+    [
+     "wenig schüchtern",
+     0.25,
+     false
+    ]
+   ]
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/9eaca0c6ad65.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Nach ein paar Wochen …",
+   "front": {
+    "icon": "clock",
+    "title": "Lücke weg?"
+   },
+   "back": {
+    "title": "Lücke blieb",
+    "sub": "im Oktober, Dezember, Februar"
+   },
+   "at": 1.6
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/60adecdb6050.mp4"
+ },
+ {
+  "comp": "flow",
+  "props": {
+   "label": "IM GESPRÄCH",
+   "nodes": [
+    {
+     "icon": "person",
+     "label": "Gespräch"
+    },
+    {
+     "icon": "think",
+     "label": "Programm 2"
+    },
+    {
+     "icon": "sad",
+     "label": "eigene Fehler"
+    }
+   ],
+   "packet": "doc",
+   "branch": {
+    "after": 0,
+    "label": "Signale verpasst",
+    "icon": "heart"
+   }
+  },
+  "len": 4.8,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/f14ac5d301d9.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "GILOVICH U. A. 2000",
+   "title": "Wer hat das T-Shirt bemerkt?",
+   "unit": " %",
+   "bars": [
+    [
+     "geschätzt",
+     46,
+     false
+    ],
+    [
+     "tatsächlich",
+     23,
+     true
+    ]
+   ]
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/37f21d206f0f.mp4"
+ },
+ {
+  "comp": "counter",
+  "props": {
+   "label": "EPLEY & SCHROEDER 2014",
+   "value": 46,
+   "suffix": " %",
+   "caption": "GESCHÄTZT: SO VIELE WOLLEN REDEN"
+  },
+  "len": 4.0,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/97cca0fca9cb.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Tiefe Fragen …",
+   "front": {
+    "icon": "sad",
+    "title": "peinlich?"
+   },
+   "back": {
+    "title": "weniger peinlich",
+    "sub": "als erwartet – Interesse unterschätzt"
+   },
+   "at": 1.6
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/65f8ff6dc808.mp4"
+ },
+ {
+  "comp": "grid",
+  "props": {
+   "label": "MASTROIANNI U. A. 2021",
+   "n": 100,
+   "icon": "person",
+   "hot": 0,
+   "hotN": 2,
+   "value": 2,
+   "suffix": " %",
+   "caption": "KNAPP: BEIDE WOLLTEN GENAU DANN AUFHÖREN"
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/c8a0bd0c9d00.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Ich zeige eine Schwäche …",
+   "front": {
+    "icon": "sad",
+    "title": "peinlich?"
+   },
+   "back": {
+    "title": "eher mutig",
+    "sub": "so sehen es die anderen"
+   },
+   "at": 1.6
+  },
+  "len": 4.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/008-liking-gap/motion/2446f2b11d0f.mp4"
+ }
+]

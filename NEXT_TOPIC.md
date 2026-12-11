@@ -8,4 +8,6 @@
 - (erledigt: Aufschieben/Prokrastination → Video 005, 27.11.2026)
 - (erledigt: Mere-Exposure → Video 006, 30.11.2026)
 - (erledigt: Menschen, die immer zu früh kommen → Video 007, 07.12.2026)
+- (erledigt: Liking Gap / „War ich komisch?“ → Video 008, 11.12.2026)
 - Neue Ideen (Lauf 07.12.): Planungsfehlschluss als eigenes Video („Warum alles länger dauert als geplant“); Menschen, die immer zu spät kommen (Gegenstück zu 007)
+- Neue Ideen (Lauf 11.12.): Spotlight-Effekt als eigenes Video („Niemand schaut so genau hin, wie du denkst“); Warum wir Smalltalk hassen, aber tiefe Gespräche lieben (Kardas 2022); Menschen, die sich ständig entschuldigen
