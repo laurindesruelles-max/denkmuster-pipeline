@@ -1,0 +1,2502 @@
+[
+ {
+  "satz": "Jemand rempelt dich an.",
+  "sek": 1.6,
+  "zeigt": "Die Hauptfigur steht im Supermarkt, ein Mann rempelt sie von rechts an",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und du sagst: Entschuldigung.",
+  "sek": 2.64,
+  "zeigt": "Über der Hauptfigur eine rote Sprechblase: ENTSCHULDIGUNG!",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:warum",
+  "kapitel": 0
+ },
+ {
+  "satz": "Du stehst im Supermarkt an der Kühltheke.",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt: ein Kühlregal im Supermarkt, die Hauptfigur davor",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Ein Mann schiebt seinen Einkaufswagen",
+  "sek": 2.08,
+  "zeigt": "Ein Mann schiebt einen Einkaufswagen von rechts gegen ihre Ferse",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "gegen deine Ferse.",
+  "sek": 1.28,
+  "zeigt": "Roter Aufprall-Strich an der Ferse: AUTSCH",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und bevor du überhaupt nachdenkst, sagst du: Oh, Entschuldigung.",
+  "sek": 4.64,
+  "zeigt": "Die Hauptfigur dreht sich um, Sprechblase: OH, ENTSCHULDIGUNG!",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Du. Nicht er.",
+  "sek": 2.16,
+  "zeigt": "Rote Pfeile: DU zeigt auf die Hauptfigur, NICHT ER auf den Mann",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Später schreibst du eine Mail: Sorry, kurze Frage.",
+  "sek": 4.0,
+  "zeigt": "Gezeichnetes Handy: drei eigene Nachrichten SORRY, KURZE FRAGE – SORRY FÜR DIE SPÄTE ANTWORT – SORRY, FALLS DAS BLÖD KLINGT",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Sorry für die späte Antwort. Sorry, falls das blöd klingt.",
+  "sek": 4.72,
+  "zeigt": "Im gezeichneten Handy erscheint die nächste eigene Nachricht: SORRY FÜR DIE SPÄTE ANTWORT",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Kennst du das?",
+  "sek": 1.44,
+  "zeigt": "Kamera fährt: die Hauptfigur am Laptop, um sie herum viele kleine SORRY",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Warum entschuldigen sich manche Menschen für einfach alles?",
+  "sek": 3.68,
+  "zeigt": "Kamera fährt: ein Kopf im Profil, darin ein großes rotes Fragezeichen: WARUM FÜR ALLES?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:warum",
+  "kapitel": 0
+ },
+ {
+  "satz": "Sogar für Dinge, die gar nicht ihre Schuld sind?",
+  "sek": 3.18,
+  "zeigt": "Darunter rot: SOGAR OHNE SCHULD",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Ist das Höflichkeit? Unsicherheit? Oder steckt etwas ganz anderes dahinter?",
+  "sek": 6.32,
+  "zeigt": "Drei Kästchen nebeneinander: HÖFLICHKEIT? – UNSICHERHEIT? – ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Forscher haben genau das untersucht.",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt: drei leere Studien-Karteikarten werden angeheftet: UNTERSUCHT",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und am Ende dieses Videos kennst du ein Wort, das manchmal besser wirkt als Entschuldigung. [1 Wort]",
+  "sek": 6.54,
+  "zeigt": "Rechts eine abgedeckte Karte: 1 WORT, DAS BESSER WIRKT: ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wort",
+  "kapitel": 0
+ },
+ {
+  "satz": "(Kapitelkarte) Sorry wegen des Regens",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 1: Nummer im Kreis, Titel „Sorry wegen des Regens“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausendvierzehn. [2014]",
+  "sek": 2.96,
+  "zeigt": "Karteikarte: 2014 · Bahnhof, Regentag · Brooks u. a.",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Ein regnerischer Tag an einem Bahnhof.",
+  "sek": 2.8,
+  "zeigt": "Rechts zieht eine Regenwolke auf, Regenstriche fallen",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Ein Mann, der für die Forschenden arbeitet,",
+  "sek": 2.16,
+  "zeigt": "Kamera fährt: Bahnsteig mit Dach und Schild BAHNHOF, ein Mann geht von links herein",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "spricht fünfundsechzig Fremde an. [65]",
+  "sek": 2.16,
+  "zeigt": "Rechts 65 kleine Figuren, darüber rot eingekreist: 65 FREMDE",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Er bittet jedes Mal um dasselbe: Kann ich kurz dein Handy leihen?",
+  "sek": 4.39,
+  "zeigt": "Sprechblase des Mannes: KANN ICH KURZ DEIN HANDY LEIHEN? – ein Handy",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Bei einem Teil der Leute sagt er vorher noch einen Satz:",
+  "sek": 3.12,
+  "zeigt": "Kamera fährt: das Board teilt sich: OHNE SATZ | MIT SATZ",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Es tut mir leid wegen des Regens.",
+  "sek": 2.32,
+  "zeigt": "Rechts die Sprechblase in Rot: ES TUT MIR LEID WEGEN DES REGENS!",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Eine Entschuldigung für etwas, wofür er überhaupt nichts kann.",
+  "sek": 4.0,
+  "zeigt": "Über der Blase eine kleine Regenwolke: NICHT SEINE SCHULD",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Jetzt du: Was glaubst du,",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt: Mitmach-Frage RATE MAL: WIE VIELE MEHR? – Countdown 3 2 1 in Handschrift",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:quote",
+  "kapitel": 1
+ },
+ {
+  "satz": "wie viel mehr Menschen ihm mit diesem Satz ihr Handy gaben?",
+  "sek": 3.73,
+  "zeigt": "Unter RATE MAL ein rotes Fragezeichen und ein gezeichnetes Handy",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Drei. Zwei. Eins.",
+  "sek": 4.0,
+  "zeigt": "Countdown in Handschrift: 3 – 2 – 1 erscheinen nacheinander in Rot",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Ohne den Satz: neun Prozent. [9 %]",
+  "sek": 2.8,
+  "zeigt": "Links groß 9 %, eingekreist: OHNE SATZ",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Mit der Entschuldigung für den Regen: siebenundvierzig Prozent. [47 %]",
+  "sek": 4.48,
+  "zeigt": "Musik setzt aus – rechts groß 47 %, rot eingekreist: MIT ENTSCHULDIGUNG",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:quote",
+  "kapitel": 1
+ },
+ {
+  "satz": "Die Forschenden um Alison Wood Brooks nennen das eine überflüssige Entschuldigung.",
+  "sek": 5.28,
+  "zeigt": "Kamera fährt: ÜBERFLÜSSIGE ENTSCHULDIGUNG wird groß geschrieben und unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Sie sagt nicht: Ich bin schuld.",
+  "sek": 2.4,
+  "zeigt": "Links: ICH BIN SCHULD – wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Sie sagt: Ich sehe, dass es dir gerade nicht gut geht.",
+  "sek": 3.36,
+  "zeigt": "Rechts ein rotes Herz: ICH SEHE, WIE ES DIR GEHT",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Und das schafft Vertrauen.",
+  "sek": 2.35,
+  "zeigt": "Unten zwei Figuren, die eine reicht der anderen das Handy: VERTRAUEN",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "In drei Versuchen im Labor bestätigte sich das Muster. [178, 177, 310, 65]",
+  "sek": 3.6,
+  "zeigt": "Studien-Stapel: LABOR 1 178 · LABOR 2 177 · LABOR 3 310 · BAHNHOF 65 – Frage: HILFT EIN ÜBERFLÜSSIGES SORRY?",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Wer sich so entschuldigte, wirkte vertrauenswürdiger und mitfühlender.",
+  "sek": 4.88,
+  "zeigt": "Kamera fährt: zwei rote Haken: VERTRAUENSWÜRDIGER, MITFÜHLENDER",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Ein kleiner Haken bleibt: Am Bahnhof bekam die Vergleichsgruppe gar keinen Einstiegssatz.",
+  "sek": 6.2,
+  "zeigt": "Rechts: HAKEN: AM BAHNHOF KEIN VERGLEICHSSATZ",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Im Labor aber verglichen die Forschenden die Entschuldigung auch mit einem freundlichen Hallo.",
+  "sek": 5.36,
+  "zeigt": "Unten zwei Sprechblasen: HALLO! gegen SORRY WEGEN DES REGENS",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Und die Entschuldigung wirkte trotzdem besser. ...",
+  "sek": 3.56,
+  "zeigt": "Roter Haken neben der Sorry-Blase: TROTZDEM BESSER",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Ist ständiges Entschuldigen also einfach eine gute Sache? So einfach ist es nicht.",
+  "sek": 5.76,
+  "zeigt": "Kamera fährt: die Hauptfigur mit vielen Sorry-Blasen, Fragezeichen: GUTE SACHE?",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:oefter",
+  "kapitel": 1
+ },
+ {
+  "satz": "Denn zuerst müssen wir klären, warum manche Menschen es so viel öfter tun als andere.",
+  "sek": 6.3,
+  "zeigt": "Rechts zwei Figuren: eine mit vielen Sprechblasen, eine mit einer: WARUM MANCHE ÖFTER?",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "(Kapitelkarte) Die unsichtbare Schwelle",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 2: Nummer im Kreis, Titel „Die unsichtbare Schwelle“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausendzehn, University of Waterloo in Kanada. [2010, 66]",
+  "sek": 4.8,
+  "zeigt": "Karteikarte: 2010 · University of Waterloo, Kanada · 66 Studierende",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Karina Schumann und Michael Ross bitten sechsundsechzig Studierende,",
+  "sek": 4.16,
+  "zeigt": "Unten die Namen: SCHUMANN & ROSS",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "zwölf Abende lang ein Online-Tagebuch zu führen. [12 Abende]",
+  "sek": 3.15,
+  "zeigt": "Rechts unten ein Kalender: 12 ABENDE, Mond",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Jeden Abend schreiben sie auf:",
+  "sek": 2.08,
+  "zeigt": "Kamera fährt: die Hauptfigur sitzt und schreibt in ein Tagebuch",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Wann habe ich heute jemandem etwas getan, wofür man sich entschuldigen könnte?",
+  "sek": 4.88,
+  "zeigt": "Gedankenblase: WEM HABE ICH HEUTE ETWAS GETAN?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Und habe ich mich entschuldigt?",
+  "sek": 1.93,
+  "zeigt": "Darunter zwei Kästchen: ENTSCHULDIGT? JA / NEIN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Die Frauen berichteten deutlich mehr Entschuldigungen als die Männer. Zweihundertsiebzehn gegenüber [217 und 158]",
+  "sek": 5.76,
+  "zeigt": "Kamera fährt: Balken wachsen: FRAUEN 217 – MÄNNER 158 Entschuldigungen",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "hundertachtundfünfzig. [158]",
+  "sek": 1.84,
+  "zeigt": "Der zweite Balken MÄNNER: 158 wächst, niedriger als FRAUEN: 217",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Das klingt nach dem bekannten Klischee.",
+  "sek": 2.56,
+  "zeigt": "Rechts: KLISCHEE BESTÄTIGT? mit Fragezeichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:klischee",
+  "kapitel": 2
+ },
+ {
+  "satz": "Doch dann kommt die Wendung.",
+  "sek": 1.92,
+  "zeigt": "Kamera fährt: WENDUNG wird rot geschrieben und unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Die Frauen berichteten auch mehr Situationen, in denen sie selbst etwas falsch gemacht hatten.",
+  "sek": 5.44,
+  "zeigt": "Zwei Stapel FEHLTRITTE: der Stapel der Frauen höher als der der Männer",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Und rechnet man das ein, ist der Unterschied plötzlich weg.",
+  "sek": 3.56,
+  "zeigt": "In der Mitte ein Gleichheitszeichen: UNTERSCHIED WEG",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:klischee",
+  "kapitel": 2
+ },
+ {
+  "satz": "Frauen entschuldigten sich für rund einundachtzig Prozent ihrer Fehltritte. [81,3 % und 80,6 %]",
+  "sek": 4.48,
+  "zeigt": "Schraffur-Balken: FRAUEN 81,3 % – MÄNNER 80,6 % der eigenen Fehltritte entschuldigt",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Männer ebenfalls für rund einundachtzig Prozent. [80,6 %]",
+  "sek": 3.04,
+  "zeigt": "Der zweite schraffierte Balken MÄNNER 80,6 % wächst fast gleich hoch",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Der Unterschied liegt also nicht in der Bereitschaft, sich zu entschuldigen.",
+  "sek": 3.76,
+  "zeigt": "Kamera fährt: zwei gleich große Figuren: BEREITSCHAFT GLEICH",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Er liegt davor: bei der Frage, was überhaupt als Fehltritt zählt.",
+  "sek": 5.14,
+  "zeigt": "Rechts groß: WAS ZÄHLT ALS FEHLTRITT?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "In einer zweiten Studie bewerteten Männer dieselben Situationen im Schnitt als weniger schlimm.",
+  "sek": 5.76,
+  "zeigt": "Darunter eine Linie HARMLOS bis SCHLIMM: Marker MÄNNER weiter links als Marker FRAUEN",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Die Forschenden sprechen von einer Schwelle.",
+  "sek": 2.8,
+  "zeigt": "Gedankenwolken-Ablauf: KLEINE SITUATION – ÜBER DER SCHWELLE? – SORRY!",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Bei Menschen, die sich ständig entschuldigen, liegt diese Schwelle vermutlich sehr niedrig.",
+  "sek": 5.25,
+  "zeigt": "Kamera fährt: eine rote Schwellen-Linie liegt sehr tief, fast jeder Punkt springt darüber: SORRY",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:oefter",
+  "kapitel": 2
+ },
+ {
+  "satz": "Schon eine Frage, ein kurzer Moment Wartezeit fühlt sich dann an wie eine Zumutung für andere. ...",
+  "sek": 6.64,
+  "zeigt": "Oben Beispiele: EINE FRAGE · KURZ WARTEN = ZUMUTUNG?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Woher so eine Schwelle kommt, ist noch nicht ganz geklärt.",
+  "sek": 3.52,
+  "zeigt": "Kamera fährt: großes rotes Fragezeichen: WOHER KOMMT DIE SCHWELLE?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:woher",
+  "kapitel": 2
+ },
+ {
+  "satz": "Ein Hinweis aber: Auch zwischen Kulturen gibt es Unterschiede.",
+  "sek": 4.93,
+  "zeigt": "Zwei Ortsmarken: USA und JAPAN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:woher",
+  "kapitel": 2
+ },
+ {
+  "satz": "(Kapitelkarte) Sumimasen",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 3: Nummer im Kreis, Titel „Sumimasen“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausendelf. William Maddux und sein Team befragen Studentinnen [2011]",
+  "sek": 5.6,
+  "zeigt": "Karteikarte: 2011 · USA und Japan · Maddux u. a.",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "in den USA und in Japan.",
+  "sek": 2.24,
+  "zeigt": "Rechts zwei Ortsmarken: USA und JAPAN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Es ist eine kleine Umfrage: achtunddreißig Amerikanerinnen und vierzig Japanerinnen. [38 und 40]",
+  "sek": 5.8,
+  "zeigt": "Rechts zwei kleine Gruppen: 38 USA und 40 JAPAN",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Eine der Fragen: Wie oft hast du dich in der letzten Woche entschuldigt?",
+  "sek": 4.48,
+  "zeigt": "Kamera fährt: Fragebogen mit der Frage WIE OFT LETZTE WOCHE ENTSCHULDIGT?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Die Japanerinnen kamen im Schnitt auf etwa elf Entschuldigungen. Die Amerikanerinnen auf etwa viereinhalb. [11 und 4,5]",
+  "sek": 6.96,
+  "zeigt": "Schraffur-Balken: JAPAN 11,05 – USA 4,51 Entschuldigungen pro Woche",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Noch spannender ist, was eine Entschuldigung bedeutet.",
+  "sek": 3.64,
+  "zeigt": "Kamera fährt: das Board teilt sich: USA | JAPAN – WAS BEDEUTET SORRY?",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:bedeutung",
+  "kapitel": 3
+ },
+ {
+  "satz": "Für die Amerikanerinnen war sie eher ein Schuldeingeständnis: Ich habe etwas falsch gemacht.",
+  "sek": 5.92,
+  "zeigt": "Links: SORRY = SCHULD, Figur zeigt auf sich",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:bedeutung",
+  "kapitel": 3
+ },
+ {
+  "satz": "In Japan dagegen ist sie öfter ein Weg, die Beziehung zu glätten, auch wenn man selbst nichts dafür kann.",
+  "sek": 6.65,
+  "zeigt": "Rechts zwei Figuren, eine Linie zwischen ihnen wird geglättet: BEZIEHUNG GLÄTTEN",
+  "animation": "Netz der Menschen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Die Japanerinnen waren eher bereit, sich auch für einen Fehler zu entschuldigen, den ein Kollege gemacht hatte.",
+  "sek": 6.56,
+  "zeigt": "Kamera fährt: ein Kollege mit rotem FEHLER, die Figur daneben sagt SORRY!",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Das japanische Wort Sumimasen",
+  "sek": 2.64,
+  "zeigt": "Kamera fährt: SUMIMASEN wird groß geschrieben und unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "kann Entschuldigung heißen, aber auch Danke.",
+  "sek": 3.12,
+  "zeigt": "Darunter links = ENTSCHULDIGUNG, rechts rot = DANKE",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Dieses Wort wird später noch wichtig. ...",
+  "sek": 3.47,
+  "zeigt": "DANKE wird rot eingekreist: MERKEN",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:sumimasen",
+  "kapitel": 3
+ },
+ {
+  "satz": "Und in Kanada gibt es sogar ein Gesetz dazu.",
+  "sek": 3.04,
+  "zeigt": "Kamera fährt: Ortsmarke KANADA, daneben ein gezeichnetes Gesetzbuch",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Im Jahr zweitausendneun beschloss die Provinz Ontario den Apology Act. [2009]",
+  "sek": 4.96,
+  "zeigt": "Karteikarte: 2009 · Ontario, Kanada · Apology Act",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Er besagt: Eine Entschuldigung gilt rechtlich nicht als Schuldeingeständnis,",
+  "sek": 5.2,
+  "zeigt": "Notizzettel dreht sich: GIBT SCHULD ZU? – Rückseite rot: RECHTLICH KEIN SCHULDEINGESTÄNDNIS (Apology Act, Ontario 2009)",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "zum Beispiel wenn es um Schadenersatz geht.",
+  "sek": 2.93,
+  "zeigt": "Der Notizzettel dreht sich um: Rückseite rot RECHTLICH KEIN SCHULDEINGESTÄNDNIS",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Die Idee: Menschen sollen sich entschuldigen können, ohne Angst vor einer Klage. ...",
+  "sek": 6.32,
+  "zeigt": "Kamera fährt: zwei Figuren, die eine sagt ES TUT MIR LEID, kein Richterhammer: OHNE ANGST VOR KLAGE",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Eine Entschuldigung ist also nicht immer dasselbe. Manchmal heißt sie: Ich bin schuld.",
+  "sek": 5.84,
+  "zeigt": "Kamera fährt: das Board teilt sich: ICH BIN SCHULD. | MIR LIEGT ETWAS AN DIR.",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Manchmal heißt sie nur: Mir liegt etwas an dir.",
+  "sek": 3.45,
+  "zeigt": "Rechts erscheint rot MIR LIEGT ETWAS AN DIR., darunter ein Herz",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Und genau diese Verwechslung kann Menschen, die sich ständig entschuldigen, etwas kosten.",
+  "sek": 5.93,
+  "zeigt": "Unten in Rot: VERWECHSLUNG KOSTET?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:kosten",
+  "kapitel": 3
+ },
+ {
+  "satz": "(Kapitelkarte) Was dein Sorry verrät",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 4: Nummer im Kreis, Titel „Was dein Sorry verrät“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausenddreiundzwanzig, wieder mit Karina Schumann, inzwischen an der [2023]",
+  "sek": 5.28,
+  "zeigt": "Karteikarte: 2023 · University of Pittsburgh · Schumann u. a.",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "University of Pittsburgh.",
+  "sek": 1.84,
+  "zeigt": "Unter der Karteikarte grau: PITTSBURGH, USA",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Rund vierhundert Menschen lesen eine kurze Geschichte über eine Person und ihre Woche. [400]",
+  "sek": 5.18,
+  "zeigt": "Rechts: RUND 400 LESEN EINE GESCHICHTE, ein Blatt",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Zwölfmal gibt es eine Gelegenheit, sich zu entschuldigen. [12]",
+  "sek": 3.52,
+  "zeigt": "Unten 12 Kästchen: 12 GELEGENHEITEN",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "In der einen Version entschuldigt sich die Person jedes Mal.",
+  "sek": 3.36,
+  "zeigt": "In allen 12 Kästchen ein roter Haken: JEDES MAL SORRY",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "In der anderen nie.",
+  "sek": 1.68,
+  "zeigt": "Darunter eine zweite Reihe, alle leer: NIE",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Wie wirkt die Person, die sich ständig entschuldigt?",
+  "sek": 2.96,
+  "zeigt": "Kamera fährt: die Hauptfigur, über ihr: WIE WIRKT SIE?",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:wirkung",
+  "kapitel": 4
+ },
+ {
+  "satz": "Die gute Nachricht: Sie wirkte wärmer und zugewandter.",
+  "sek": 3.74,
+  "zeigt": "Rechts oben ein rotes Herz: WÄRMER, ZUGEWANDTER",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:wirkung",
+  "kapitel": 4
+ },
+ {
+  "satz": "Die schlechte: Sie wirkte auch etwas weniger selbstbewusst und durchsetzungsstark.",
+  "sek": 5.52,
+  "zeigt": "Darunter ein Regler SELBSTBEWUSST, die Nadel rutscht ein Stück nach unten",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:kosten",
+  "kapitel": 4
+ },
+ {
+  "satz": "In einer zweiten Studie bewerteten dreihundert Menschen ihren echten Partner. [300]",
+  "sek": 4.71,
+  "zeigt": "Kamera fährt: Karteikarte STUDIE 2 · 300 Menschen · echte Partner",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Auch hier wirkte warmherziger, wer sich oft entschuldigte.",
+  "sek": 3.84,
+  "zeigt": "Rechts ein Paar, über ihm ein Herz: WARMHERZIGER",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Weniger selbstbewusst wirkte er aber nur, wenn seine Entschuldigungen meistens schlecht waren.",
+  "sek": 5.52,
+  "zeigt": "Kamera fährt: das Board teilt sich: GUTE ENTSCHULDIGUNG | HALBHERZIGES SORRY – nur rechts sinkt der Regler",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Halbherzig. Schnell dahingesagt.",
+  "sek": 3.02,
+  "zeigt": "Rechts oben grau: SCHNELL DAHINGESAGT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Ob ein Mann oder eine Frau sich entschuldigte, machte dabei keinen Unterschied. ...",
+  "sek": 4.72,
+  "zeigt": "Unten ein Mann und eine Frau mit Gleichheitszeichen: KEIN UNTERSCHIED",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Das ist ein wichtiger Punkt. Nicht die Zahl der Entschuldigungen ist das Problem.",
+  "sek": 4.8,
+  "zeigt": "Notizzettel dreht sich: WIRKT SCHWACH? – Rückseite rot: WIRKT WÄRMER, SCHWÄCHER NUR BEI HALBHERZIGEM SORRY",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Sondern das reflexhafte Sorry, das nichts mehr bedeutet.",
+  "sek": 4.24,
+  "zeigt": "Kamera fährt: REFLEX-SORRY wird groß geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Aber wie wird aus einem höflichen Satz überhaupt ein Reflex?",
+  "sek": 4.59,
+  "zeigt": "Darunter ein Kopf mit Fragezeichen: WIE WIRD ES ZUM REFLEX?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:reflex",
+  "kapitel": 4
+ },
+ {
+  "satz": "(Kapitelkarte) Vom Satz zum Reflex",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 5: Nummer im Kreis, Titel „Vom Satz zum Reflex“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Stell dir vor, du musst deine Kollegin etwas fragen.",
+  "sek": 2.88,
+  "zeigt": "Büro: die Hauptfigur geht zur Kollegin am Schreibtisch",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Kurz davor meldet sich eine Stimme im Kopf: Ich störe bestimmt.",
+  "sek": 4.4,
+  "zeigt": "Gedankenblase der Hauptfigur, rot: ICH STÖRE BESTIMMT.",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Also sagst du: Sorry, kurze Frage.",
+  "sek": 2.88,
+  "zeigt": "Sprechblase: SORRY, KURZE FRAGE!",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Sie lächelt und sagt: Kein Problem.",
+  "sek": 2.48,
+  "zeigt": "Die Kollegin lächelt: KEIN PROBLEM.",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und du spürst: Erleichterung.",
+  "sek": 2.72,
+  "zeigt": "Über der Hauptfigur schrumpft ein grauer Stein: ERLEICHTERUNG",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Genau dieses Gefühl ist der Haken.",
+  "sek": 2.56,
+  "zeigt": "Kamera fährt: DER HAKEN: ERLEICHTERUNG wirkt wie eine Belohnung",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:haken",
+  "kapitel": 5
+ },
+ {
+  "satz": "Eine mögliche Erklärung kommt aus der Lernpsychologie. Dort weiß man seit Langem:",
+  "sek": 4.8,
+  "zeigt": "Unter DER HAKEN wird das Wort LERNPSYCHOLOGIE groß geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Ein Verhalten, das ein unangenehmes Gefühl verschwinden lässt, wird verstärkt.",
+  "sek": 4.8,
+  "zeigt": "Kette: ANSPANNUNG – SORRY – ERLEICHTERUNG, Pfeile zwischen den Begriffen",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:haken",
+  "kapitel": 5
+ },
+ {
+  "satz": "Man nennt das negative Verstärkung.",
+  "sek": 2.72,
+  "zeigt": "Unten rot: NEGATIVE VERSTÄRKUNG",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Wenn das Sorry die Anspannung wegnimmt, kommt es beim nächsten Mal wahrscheinlich schneller.",
+  "sek": 4.88,
+  "zeigt": "Gedankenwolken-Ablauf: ICH STÖRE? – SORRY! – ERLEICHTERUNG, Abzweig: NÄCHSTES MAL SCHNELLER",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und noch schneller.",
+  "sek": 1.44,
+  "zeigt": "Kamera fährt: Pfeile kreisen immer schneller um den Kopf der Hauptfigur",
+  "animation": "Gedankenschleife",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Bis es kein bewusster Satz mehr ist, sondern ein Reflex.",
+  "sek": 3.76,
+  "zeigt": "Rechts groß: REFLEX, rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:reflex",
+  "kapitel": 5
+ },
+ {
+  "satz": "In der Verhaltenstherapie heißen solche Schutzhandlungen Sicherheitsverhalten.",
+  "sek": 4.88,
+  "zeigt": "Darunter ein Schild: SICHERHEITSVERHALTEN",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Das Tückische daran: Die Sorge wird nie überprüft.",
+  "sek": 3.74,
+  "zeigt": "Kamera fährt: abgedeckte Karte: OHNE SORRY: ??? – nie ausprobiert",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:ohne",
+  "kapitel": 5
+ },
+ {
+  "satz": "Du erfährst nie, dass deine Kollegin auch ohne Sorry kein Problem gehabt hätte. ...",
+  "sek": 5.04,
+  "zeigt": "Rechts die Kollegin lächelt: WÄRE AUCH OHNE SORRY OK GEWESEN",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:ohne",
+  "kapitel": 5
+ },
+ {
+  "satz": "Das heißt nicht, dass jeder, der oft Sorry sagt, ängstlich ist.",
+  "sek": 3.84,
+  "zeigt": "Kamera fährt: OFT SORRY = ÄNGSTLICH – wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Oft ist es einfach Gewohnheit oder Höflichkeit.",
+  "sek": 3.12,
+  "zeigt": "Darunter: GEWOHNHEIT · HÖFLICHKEIT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Aber wenn hinter jedem Sorry die Sorge steckt, anderen zur Last zu fallen,",
+  "sek": 4.56,
+  "zeigt": "Die Hauptfigur mit einem großen Stein auf den Schultern: ZUR LAST FALLEN?",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "lohnt sich ein genauerer Blick. ...",
+  "sek": 2.56,
+  "zeigt": "Neben der Figur ein gezeichnetes Auge: GENAUER HINSCHAUEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Bleibt eine überraschende Frage:",
+  "sek": 2.32,
+  "zeigt": "Kamera fährt: großes Fragezeichen: UND WENN MAN SICH BEWUSST NICHT ENTSCHULDIGT?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:nein",
+  "kapitel": 5
+ },
+ {
+  "satz": "Was passiert eigentlich, wenn man sich ganz bewusst nicht entschuldigt?",
+  "sek": 5.11,
+  "zeigt": "Neben dem Fragezeichen erscheint: UND WENN MAN SICH – darunter rot BEWUSST NICHT ENTSCHULDIGT?",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "(Kapitelkarte) Die Macht des Nein",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 6: Nummer im Kreis, Titel „Die Macht des Nein“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausenddreizehn. [2013, über 200]",
+  "sek": 2.96,
+  "zeigt": "Karteikarte: 2013 · Okimoto u. a. (Australien) · über 200 aus den USA",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Tyler Okimoto und sein Team aus Australien befragen über zweihundert Menschen aus den USA.",
+  "sek": 5.89,
+  "zeigt": "Rechts zwei Ortsmarken: Team AUSTRALIEN, Befragte USA",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Sie bitten sie, sich an einen eigenen Fehler zu erinnern. Etwas, wofür sie sich eigentlich hätten entschuldigen müssen.",
+  "sek": 6.8,
+  "zeigt": "Unten ein Kopf, Gedankenblase: MEIN FEHLER",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Dann gibt es drei Gruppen. Die einen entschuldigen sich. [3 Gruppen]",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt: drei Gruppen: ENTSCHULDIGT – VERWEIGERT – TUT NICHTS",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Die anderen verweigern die Entschuldigung ausdrücklich.",
+  "sek": 3.07,
+  "zeigt": "Zweite Figur erscheint, darüber rot: VERWEIGERT",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:nein",
+  "kapitel": 6
+ },
+ {
+  "satz": "Die dritten tun gar nichts.",
+  "sek": 2.24,
+  "zeigt": "Dritte Figur erscheint, darüber: TUT NICHTS",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Das Ergebnis klingt fast unangenehm:",
+  "sek": 2.4,
+  "zeigt": "Oben abgedeckte Karte: WER FÜHLT SICH BESSER?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:besser",
+  "kapitel": 6
+ },
+ {
+  "satz": "Wer die Entschuldigung verweigerte, fühlte sich danach besser als die, die gar nichts taten.",
+  "sek": 5.68,
+  "zeigt": "Die mittlere Figur hebt die Arme, roter Haken: BESSER ALS NICHTS TUN",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:besser",
+  "kapitel": 6
+ },
+ {
+  "satz": "Mehr Selbstwert. Mehr Gefühl von Macht und Kontrolle.",
+  "sek": 3.96,
+  "zeigt": "Kamera fährt: zwei Regler schlagen nach oben aus: SELBSTWERT, MACHT UND KONTROLLE",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Ist Nicht-Entschuldigen also das Geheimrezept? Nein.",
+  "sek": 3.92,
+  "zeigt": "Kamera fährt: GEHEIMREZEPT? – wird bei NEIN rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Die Forschenden warnen selbst: Dieses gute Gefühl kann einer Versöhnung im Weg stehen.",
+  "sek": 5.68,
+  "zeigt": "Darunter zwei Figuren, die Linie zwischen ihnen reißt: VERSÖHNUNG SCHWERER",
+  "animation": "Netz der Menschen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Und eine weitere Studie zeigt die andere Seite. [2013, 2014]",
+  "sek": 2.88,
+  "zeigt": "Studien-Stapel: OKIMOTO U. A. 2013 · LEUNISSEN U. A. 2014 – Frage: ENTSCHULDIGEN ODER NICHT?",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Im Jahr zweitausendvierzehn fanden Joost Leunissen und sein Team: [2014]",
+  "sek": 4.72,
+  "zeigt": "Kamera fährt: Karteikarte 2014 · Leunissen u. a. · 3 Studien",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Wer sich eine Entschuldigung nur vorstellt, hält sie für unangenehmer, als sie sich für Menschen anfühlt, die sich [4,2 und 3,5]",
+  "sek": 6.24,
+  "zeigt": "Rechts Balken WIE UNANGENEHM? (1–7): VORGESTELLT 4,2 höher als ERLEBT 3,5",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "wirklich entschuldigen. ... [3,5]",
+  "sek": 1.36,
+  "zeigt": "Der zweite Balken ERLEBT 3,5 wächst rot, niedriger als VORGESTELLT 4,2",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Was heißt das?",
+  "sek": 1.44,
+  "zeigt": "Kamera fährt: das Board teilt sich: ECHTE SCHULD | KEINE SCHULD",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Bei echter Schuld ist die Entschuldigung leichter als gedacht.",
+  "sek": 4.2,
+  "zeigt": "Links: ENTSCHULDIGEN – LEICHTER ALS GEDACHT, eine Figur mit gesenktem Kopf richtet sich auf",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Und beim Dauer-Sorry ohne Schuld darfst du es ruhig mal weglassen.",
+  "sek": 4.24,
+  "zeigt": "Rechts: SORRY wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Doch was sagst du stattdessen?",
+  "sek": 2.67,
+  "zeigt": "Die abgedeckte Karte aus dem Anfang kehrt zurück: 1 WORT: ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:statt",
+  "kapitel": 6
+ },
+ {
+  "satz": "(Kapitelkarte) Danke statt Sorry",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 7: Nummer im Kreis, Titel „Danke statt Sorry“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausendzwanzig. Yanfen You und ihr Team [2020]",
+  "sek": 4.72,
+  "zeigt": "Karteikarte: 2020 · Journal of Marketing · You u. a.",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "untersuchen eine Alltagssituation:",
+  "sek": 2.4,
+  "zeigt": "Unter der Karteikarte grau: EINE ALLTAGSSITUATION",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Im Service läuft etwas schief, zum Beispiel muss jemand lange warten.",
+  "sek": 4.48,
+  "zeigt": "Rechts ein Tresen, eine Kundin wartet, eine Stoppuhr läuft",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Die Mitarbeiterin sagt entweder: Entschuldigen Sie die Wartezeit.",
+  "sek": 4.43,
+  "zeigt": "Kamera fährt: das Board teilt sich: ENTSCHULDIGEN SIE DIE WARTEZEIT. | DANKE FÜR IHRE GEDULD.",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wort",
+  "kapitel": 7
+ },
+ {
+  "satz": "Oder: Danke für Ihre Geduld.",
+  "sek": 2.96,
+  "zeigt": "Rechts erscheint die rote Sprechblase DANKE FÜR IHRE GEDULD. – das Wort aus dem Hook ist aufgedeckt",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "In mehreren Experimenten wirkte das Danke im Schnitt besser.",
+  "sek": 4.0,
+  "zeigt": "Rechts ein großer roter Haken: DANKE WIRKTE BESSER",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Die Kunden waren zufriedener und eher bereit wiederzukommen.",
+  "sek": 3.76,
+  "zeigt": "Unten rechts eine zufriedene Kundin: ZUFRIEDENER, KOMMT EHER WIEDER",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Warum?",
+  "sek": 1.12,
+  "zeigt": "Kamera fährt: WARUM? groß in Rot",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:warumdanke",
+  "kapitel": 7
+ },
+ {
+  "satz": "Ein Sorry lenkt den Blick auf den Fehler.",
+  "sek": 2.88,
+  "zeigt": "Links: SORRY, Pfeil zum roten Kreuz: DER FEHLER",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Ein Danke lenkt den Blick auf den anderen, auf seine Geduld, sein Verständnis.",
+  "sek": 5.12,
+  "zeigt": "Rechts: DANKE, Pfeil zur Figur mit Herz: DER ANDERE",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:warumdanke",
+  "kapitel": 7
+ },
+ {
+  "satz": "Das hebt sein Selbstwertgefühl.",
+  "sek": 2.48,
+  "zeigt": "Unten ein Regler SELBSTWERT, die Nadel steigt",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Am stärksten wirkte das Danke bei Menschen, die viel Wert auf Anerkennung legen.",
+  "sek": 4.91,
+  "zeigt": "Links unten grau: AM STÄRKSTEN BEI MENSCHEN, DIE VIEL WERT AUF ANERKENNUNG LEGEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Erinnerst du dich an Sumimasen? Das Wort, das",
+  "sek": 3.52,
+  "zeigt": "Kamera fährt: SUMIMASEN kehrt zurück: = SORRY + DANKE",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:sumimasen",
+  "kapitel": 7
+ },
+ {
+  "satz": "Entschuldigung und Danke zugleich heißen kann. ...",
+  "sek": 3.52,
+  "zeigt": "Unter SUMIMASEN erscheint rot: = SORRY + DANKE",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:statt",
+  "kapitel": 7
+ },
+ {
+  "satz": "Aber Vorsicht, die Studie hat Grenzen.",
+  "sek": 2.93,
+  "zeigt": "Kamera fährt: GRENZEN in Rot, darunter eine Liste mit drei Punkten",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Sie stammt aus dem Kundenservice, nicht aus Freundschaften.",
+  "sek": 3.44,
+  "zeigt": "Unter GRENZEN erscheint Punkt 1: NUR KUNDENSERVICE, nicht Freundschaft",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Bei ernsten Fehlern brauchte es zusätzlich eine echte Entschädigung, zum Beispiel ein Gratisgetränk.",
+  "sek": 6.21,
+  "zeigt": "2. ERNSTER FEHLER: AUCH ENTSCHÄDIGUNG – ein dampfender Becher",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und wenn ein Problem schon vorher angekündigt wurde, verschwand der Vorteil.",
+  "sek": 4.8,
+  "zeigt": "3. VORHER ANGEKÜNDIGT: KEIN VORTEIL",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Für den Alltag heißt das: Statt Sorry, dass ich so viel rede,",
+  "sek": 4.24,
+  "zeigt": "Gezeichnetes Handy: SORRY, DASS ICH SO VIEL REDE – DANKE, DASS DU MIR ZUHÖRST! – GERN, HAT SPASS GEMACHT",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "sag lieber: Danke, dass du mir zuhörst.",
+  "sek": 3.47,
+  "zeigt": "Im gezeichneten Handy erscheint die neue Nachricht: DANKE, DASS DU MIR ZUHÖRST!",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Statt Sorry für die späte Antwort: Danke für deine Geduld. ...",
+  "sek": 4.8,
+  "zeigt": "Kamera fährt: SORRY FÜR DIE SPÄTE ANTWORT wird durchgestrichen, darunter rot: DANKE FÜR DEINE GEDULD",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und wenn du jemandem wirklich geschadet hast?",
+  "sek": 2.88,
+  "zeigt": "Kamera fährt: eine traurige Figur, eine Tasse ist zerbrochen: WIRKLICH GESCHADET?",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:aufbau",
+  "kapitel": 7
+ },
+ {
+  "satz": "Dann reicht ein Danke nicht. Dann brauchst du eine echte Entschuldigung.",
+  "sek": 4.48,
+  "zeigt": "NUR DANKE wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und die hat einen klaren Aufbau.",
+  "sek": 3.05,
+  "zeigt": "Rechts unten sechs leere Bausteine, gestapelt: DER AUFBAU",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "(Kapitelkarte) Die gute Entschuldigung",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 8: Nummer im Kreis, Titel „Die gute Entschuldigung“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausendsechzehn, Ohio State University. Roy Lewicki und sein Team [2016]",
+  "sek": 6.24,
+  "zeigt": "Karteikarte: 2016 · Ohio State University · Lewicki u. a.",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "lassen siebenhundertfünfundfünfzig Menschen Entschuldigungen bewerten. [755]",
+  "sek": 3.84,
+  "zeigt": "Zahl rot eingekreist: 755 MENSCHEN – BEWERTETEN ENTSCHULDIGUNGEN",
+  "animation": "Zahl rot eingekreist (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Sie testen sechs Bausteine. Bedauern zeigen. Erklären, was schiefging. [6 Bausteine]",
+  "sek": 4.62,
+  "zeigt": "Kamera fährt: SECHS BAUSTEINE – sie stapeln sich einer nach dem anderen",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl",
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:aufbau",
+  "kapitel": 8
+ },
+ {
+  "satz": "Verantwortung übernehmen. Versprechen, dass es nicht wieder passiert.",
+  "sek": 4.0,
+  "zeigt": "Der dritte Baustein VERANTWORTUNG ÜBERNEHMEN legt sich auf den Stapel",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Wiedergutmachung anbieten. Und um Vergebung bitten.",
+  "sek": 3.84,
+  "zeigt": "Der fünfte Baustein WIEDERGUTMACHUNG ANBIETEN legt sich auf den Stapel",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Der wichtigste Baustein: Verantwortung übernehmen. [Platz 1]",
+  "sek": 3.12,
+  "zeigt": "VERANTWORTUNG wird rot eingekreist: PLATZ 1",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Also klar sagen: Das war mein Fehler.",
+  "sek": 2.96,
+  "zeigt": "Rechts unten eine Sprechblase: DAS WAR MEIN FEHLER.",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Auf Platz zwei: Wiedergutmachung anbieten. [Platz 2]",
+  "sek": 3.04,
+  "zeigt": "WIEDERGUTMACHUNG bekommt eine rote 2",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Am wenigsten wichtig: um Vergebung bitten.",
+  "sek": 2.88,
+  "zeigt": "UM VERGEBUNG BITTEN wird grau: PLATZ 6",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und je mehr Bausteine, desto besser wirkte die Entschuldigung.",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt: Treppe aus 1, 3, 6 Bausteinen, Pfeil nach oben: JE MEHR, DESTO BESSER",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Fällt dir etwas auf? Das reflexhafte Sorry hat keinen einzigen dieser Bausteine. [0 von 6]",
+  "sek": 5.4,
+  "zeigt": "Kamera fährt: ein kleines SORRY! ganz allein, daneben 0 VON 6 BAUSTEINEN",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Was heißt das für dich? Drei Schritte, die zur Forschung passen. [3 Schritte]",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt: drei leere Kästchen 1 2 3: DREI SCHRITTE",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Erstens: Prüf die Schwelle. Bevor du Sorry sagst, frag dich kurz:",
+  "sek": 4.8,
+  "zeigt": "Kästchen 1 wird abgehakt: SCHWELLE PRÜFEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Habe ich wirklich jemandem geschadet?",
+  "sek": 2.32,
+  "zeigt": "Darunter eine Gedankenblase: HABE ICH JEMANDEM GESCHADET?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Zweitens: Wenn nicht, sag Danke.",
+  "sek": 2.63,
+  "zeigt": "Kästchen 2 wird abgehakt: SONST DANKE",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Danke fürs Warten. Danke fürs Zuhören.",
+  "sek": 2.96,
+  "zeigt": "Unter Kästchen 2: DANKE FÜRS WARTEN · DANKE FÜRS ZUHÖREN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Drittens: Wenn ja, entschuldige dich richtig.",
+  "sek": 3.28,
+  "zeigt": "Kästchen 3 wird abgehakt: WENN JA, RICHTIG ENTSCHULDIGEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Mit Verantwortung und mit einem Angebot, es wiedergutzumachen.",
+  "sek": 3.6,
+  "zeigt": "Unter Kästchen 3 zwei kleine Bausteine: VERANTWORTUNG + WIEDERGUTMACHUNG",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Ein ehrliches Sorry ist mehr wert als zwanzig, die keiner mehr hört. [1 gegen 20]",
+  "sek": 4.32,
+  "zeigt": "Kamera fährt: ein großes rotes SORRY gegen 20 kleine graue sorry",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und noch ein Hinweis: Wenn hinter deinen Entschuldigungen ständige Angst steckt, anderen zur Last zu fallen,",
+  "sek": 6.11,
+  "zeigt": "Kamera fährt: ein Herz und ein Telefon: HILFE HOLEN IST STÄRKE",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "sprich mit einer Ärztin, einem Arzt oder einer Psychotherapeutin.",
+  "sek": 4.24,
+  "zeigt": "Daneben: ÄRZTIN, ARZT ODER PSYCHOTHERAPEUTIN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Das ist kein Zeichen von Schwäche.",
+  "sek": 3.38,
+  "zeigt": "SCHWÄCHE wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Erinnerst du dich an den Supermarkt? Der Mann, der Einkaufswagen, deine Ferse.",
+  "sek": 5.04,
+  "zeigt": "Rückkehr zum Hook: Kühlregal, Einkaufswagen, die Hauptfigur mit ENTSCHULDIGUNG!",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und dein: Entschuldigung.",
+  "sek": 2.08,
+  "zeigt": "Über der Hauptfigur die rote Sprechblase ENTSCHULDIGUNG!",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Jetzt weißt du, was dahinterstecken kann. Eine niedrige Schwelle.",
+  "sek": 3.84,
+  "zeigt": "Kamera fährt: drei Gründe erscheinen: NIEDRIGE SCHWELLE · GELERNTER REFLEX · MITGEFÜHL",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:warum",
+  "kapitel": 9
+ },
+ {
+  "satz": "Ein gelernter Reflex.",
+  "sek": 1.52,
+  "zeigt": "Zweiter Grund erscheint, unterstrichen: GELERNTER REFLEX",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und manchmal einfach Mitgefühl.",
+  "sek": 2.45,
+  "zeigt": "Dritter Grund erscheint rot, unterstrichen: MITGEFÜHL",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Beim nächsten Mal darfst du einfach lächeln.",
+  "sek": 2.48,
+  "zeigt": "Die Hauptfigur lächelt entspannt",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und wenn er sich entschuldigt, sag einfach: Kein Problem.",
+  "sek": 3.68,
+  "zeigt": "Der Mann sagt SORRY!, die Hauptfigur antwortet: KEIN PROBLEM.",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Jetzt bist du dran: Wofür hast du dich zuletzt entschuldigt,",
+  "sek": 3.76,
+  "zeigt": "Kamera fährt: ein großes Kommentarfeld wird gezeichnet, darin die Frage",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "obwohl es gar nicht deine Schuld war?",
+  "sek": 2.0,
+  "zeigt": "Im Kommentarfeld rot: OBWOHL ES NICHT DEINE SCHULD WAR?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Schreib es in die Kommentare.",
+  "sek": 1.99,
+  "zeigt": "Die Hauptfigur tippt auf einem Handy: IN DIE KOMMENTARE",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und wenn du mehr darüber wissen willst, warum Menschen tun, was sie tun:",
+  "sek": 3.84,
+  "zeigt": "Kamera fährt: DENKMUSTER-Schriftzug, Hauptfigur jubelt, eine Glocke wird gezeichnet",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Abonniere Denkmuster und aktiviere die Glocke.",
+  "sek": 2.96,
+  "zeigt": "DENKMUSTER wird groß geschrieben, darunter ABONNIEREN",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dann verpasst du kein Video.",
+  "sek": 1.68,
+  "zeigt": "Glocke wackelt, kleine Striche um die Glocke",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Bis zum nächsten Mal.",
+  "sek": 3.28,
+  "zeigt": "Kamera fährt weit zurück: das ganze Schluss-Board als ein Bild",
+  "animation": "Board-Panorama",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 9
+ }
+]

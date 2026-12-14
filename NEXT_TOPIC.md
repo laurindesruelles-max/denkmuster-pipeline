@@ -10,4 +10,6 @@
 - (erledigt: Menschen, die immer zu früh kommen → Video 007, 07.12.2026)
 - (erledigt: Liking Gap / „War ich komisch?“ → Video 008, 11.12.2026)
 - Neue Ideen (Lauf 07.12.): Planungsfehlschluss als eigenes Video („Warum alles länger dauert als geplant“); Menschen, die immer zu spät kommen (Gegenstück zu 007)
-- Neue Ideen (Lauf 11.12.): Spotlight-Effekt als eigenes Video („Niemand schaut so genau hin, wie du denkst“); Warum wir Smalltalk hassen, aber tiefe Gespräche lieben (Kardas 2022); Menschen, die sich ständig entschuldigen
+- (erledigt: Menschen, die sich ständig entschuldigen → Video 009, 14.12.2026)
+- Neue Ideen (Lauf 11.12.): Spotlight-Effekt als eigenes Video („Niemand schaut so genau hin, wie du denkst“); Warum wir Smalltalk hassen, aber tiefe Gespräche lieben (Kardas 2022)
+- Neue Ideen (Lauf 14.12.): Menschen, die nicht Nein sagen können (People Pleasing); Warum wir lieber recht haben als glücklich sind (Rechthaben/Kognitive Dissonanz); Menschen, die immer zu spät kommen (Gegenstück zu 007)

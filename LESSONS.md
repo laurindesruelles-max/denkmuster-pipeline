@@ -29,6 +29,7 @@
 | 006 | 30.11.2026 | Warum dir ein Lied erst beim dritten Hören gefällt (https://www.youtube.com/watch?v=wZeIjl4yyjw) | 13:16 | ~30 | eingeplant: öffentlich Mi 02.12.2026, 17:00 |
 | 007 | 07.12.2026 | Immer zu früh da? Das steckt wirklich dahinter (https://www.youtube.com/watch?v=zy08vIIqUtY) | 13:12 | ~37 | eingeplant: öffentlich Mi 09.12.2026, 17:00 |
 | 008 | 11.12.2026 | War ich komisch? Warum andere dich mehr mögen, als du denkst (https://www.youtube.com/watch?v=ivieoVYnCQY) | 11:59 | ~35 | eingeplant: öffentlich So 13.12.2026, 17:00 |
+| 009 | 14.12.2026 | Ständig Sorry? Warum manche sich für alles entschuldigen (https://www.youtube.com/watch?v=PtB-jRP_i4k) | 13:14 | ~34 | eingeplant: öffentlich Mi 16.12.2026, 17:00 |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -118,3 +119,14 @@ Grundlage: Auswertung erfolgreicher Ausreißer-Videos in allen 5 Nischen (vidIQ)
 - Endmaster mit mildem De-Esser + Höhen −5 dB ab 8 kHz brachte earshot von „close“ 19/23 auf **launch-grade** 21/23 (Gemini hatte Zischlaute bemängelt). Vorlage: 008/endmaster.sh.
 - Gemini erfand wieder ein „Scribble-Geräusch“ (es gibt keine Marker-Sounds) – nur Fundstellen nutzen, die zu echten Effekten passen.
 - Bildtext-Fallen: „64 % daneben“ ohne Bezugsgröße ist missverständlich → Bezugsgröße immer dazuschreiben.
+
+## Video 009 (14.12.2026)
+- „Als Nächstes“ war leer → aus dem Ideen-Speicher („Menschen, die …“-Format): Menschen, die sich ständig entschuldigen. Titel-Score: „Ständig Sorry? Warum manche sich für alles entschuldigen“ 84 > „Die Psychologie von Menschen, die …“ 77 > „Warum entschuldigst du dich ständig? …“ 76.
+- Faktencheck vor dem Einsprechen: 0 MUSS, aber 13 SOLLTE – wieder fast alles *Studienbeschreibung* (wer befragt wurde und wo, was genau verglichen wurde, was gemessen wurde vs. was wir hineinlesen: „Mitgefühl“ war nicht gemessen, „Anerkennung“ = Narzissmus). Bei Gesetzen genau sagen, was sie regeln (Apology Act: kein Schuldbeweis, keine Klage-Sperre).
+- Helena: „Merk dir das“ kam als „merkt ihr“, „Fehler eines“ als „Feh eines“ → Einzel-ASR hat es gefunden, Satz umformuliert, K3 neu (3 Credits).
+- Neue Atmo nur in master.py einmischen (nicht in scenes.py backen): so kann das Gemini-Casting parallel zum 25-Min-Render laufen und ein CHEAP-Urteil kostet keinen Neu-Render. Casting: Goldsmith amb_rain „OK bis CHEAP“ (zu punktuell), sound-bibliothek ambience_rain_03_c3e1 „PREMIUM“. Freesound-Treffer wurde von sk.py wegen Rauschen aussortiert.
+- Gemini-Vorschau kritisierte den sub_drop-Treffer bei der eingekreisten Zahl als „zu cineastisch“ und schlug ein Marker-Geräusch vor – beides gegen EFFEKTE.md/Laurin, also nicht übernommen. Laurin: bei Gelegenheit selbst entscheiden, ob der Zahl-Treffer leiser soll.
+- Bild-Drehbuch-Prüfung meldet Motion-Clips > 6 s als „kein neues Ereignis“ → Zwischen-Ereignisse im Clip (nächste Nachricht im Handy, zweiter Balken, Zettel dreht sich) als eigene S()-Einträge führen.
+- `sk.py check` wurde bei 8 GB RAM nach dem Sheet gekillt (OOM) – earshot critique separat laufen lassen und nur das Sheet aus sk.py nehmen.
+- Gemini 503: mit 60-s-Pausen dreimal neu versuchen (engine/gemini_hoeren.py: generateContent, MP3 48 kbps inline), dann lief gemini-3-flash-preview.
+- Kosten: 11 × Helena + 2 Thumbnail-Motive ≈ 34 Credits erwartet; der Kontostand sank im Lauf um 73,5 (vermutlich laufen andere Kanäle parallel).

@@ -1,0 +1,521 @@
+{
+"words": [
+{
+"w": "Jemand",
+"s": 0.0,
+"e": 0.4
+},
+{
+"w": "rempelt",
+"s": 0.48,
+"e": 1.04
+},
+{
+"w": "dich",
+"s": 1.04,
+"e": 1.28
+},
+{
+"w": "an.",
+"s": 1.36,
+"e": 1.48
+},
+{
+"w": "Und",
+"s": 1.6,
+"e": 1.72
+},
+{
+"w": "du",
+"s": 1.84,
+"e": 1.96
+},
+{
+"w": "sagst:",
+"s": 2.08,
+"e": 2.56
+},
+{
+"w": "Entschuldigung.",
+"s": 2.8,
+"e": 4.0
+},
+{
+"w": "Du",
+"s": 4.24,
+"e": 4.36
+},
+{
+"w": "stehst",
+"s": 4.56,
+"e": 4.88
+},
+{
+"w": "im",
+"s": 4.96,
+"e": 5.08
+},
+{
+"w": "Supermarkt",
+"s": 5.2,
+"e": 5.68
+},
+{
+"w": "an",
+"s": 5.76,
+"e": 5.84
+},
+{
+"w": "der",
+"s": 5.84,
+"e": 5.96
+},
+{
+"w": "Kühltheke.",
+"s": 6.0,
+"e": 6.88
+},
+{
+"w": "Ein",
+"s": 7.04,
+"e": 7.16
+},
+{
+"w": "Mann",
+"s": 7.2,
+"e": 7.36
+},
+{
+"w": "schiebt",
+"s": 7.44,
+"e": 7.76
+},
+{
+"w": "seinen",
+"s": 7.84,
+"e": 8.0
+},
+{
+"w": "Einkaufswagen",
+"s": 8.08,
+"e": 9.04
+},
+{
+"w": "gegen",
+"s": 9.12,
+"e": 9.28
+},
+{
+"w": "deine",
+"s": 9.36,
+"e": 9.52
+},
+{
+"w": "Ferse.",
+"s": 9.6,
+"e": 10.32
+},
+{
+"w": "Und",
+"s": 10.4,
+"e": 10.52
+},
+{
+"w": "bevor",
+"s": 10.64,
+"e": 10.88
+},
+{
+"w": "du",
+"s": 11.04,
+"e": 11.16
+},
+{
+"w": "überhaupt",
+"s": 11.2,
+"e": 11.6
+},
+{
+"w": "nachdenkst,",
+"s": 11.6,
+"e": 12.24
+},
+{
+"w": "sagst",
+"s": 12.24,
+"e": 12.48
+},
+{
+"w": "du:",
+"s": 12.56,
+"e": 12.8
+},
+{
+"w": "Oh,",
+"s": 12.96,
+"e": 13.28
+},
+{
+"w": "Entschuldigung.",
+"s": 13.44,
+"e": 14.64
+},
+{
+"w": "Du.",
+"s": 15.04,
+"e": 15.68
+},
+{
+"w": "Nicht",
+"s": 15.84,
+"e": 15.96
+},
+{
+"w": "er.",
+"s": 16.16,
+"e": 16.48
+},
+{
+"w": "Später",
+"s": 17.2,
+"e": 17.76
+},
+{
+"w": "schreibst",
+"s": 17.84,
+"e": 18.4
+},
+{
+"w": "du",
+"s": 18.4,
+"e": 18.48
+},
+{
+"w": "eine",
+"s": 18.48,
+"e": 18.6
+},
+{
+"w": "Mail:",
+"s": 18.72,
+"e": 19.2
+},
+{
+"w": "Sorry,",
+"s": 19.44,
+"e": 19.92
+},
+{
+"w": "kurze",
+"s": 20.0,
+"e": 20.4
+},
+{
+"w": "Frage.",
+"s": 20.48,
+"e": 21.04
+},
+{
+"w": "Sorry",
+"s": 21.2,
+"e": 21.52
+},
+{
+"w": "für",
+"s": 21.6,
+"e": 21.72
+},
+{
+"w": "die",
+"s": 21.76,
+"e": 21.88
+},
+{
+"w": "späte",
+"s": 21.92,
+"e": 22.24
+},
+{
+"w": "Antwort.",
+"s": 22.32,
+"e": 23.2
+},
+{
+"w": "Sorry,",
+"s": 23.44,
+"e": 23.92
+},
+{
+"w": "falls",
+"s": 23.92,
+"e": 24.24
+},
+{
+"w": "das",
+"s": 24.24,
+"e": 24.36
+},
+{
+"w": "blöd",
+"s": 24.48,
+"e": 24.72
+},
+{
+"w": "klingt.",
+"s": 24.88,
+"e": 25.6
+},
+{
+"w": "Kennst",
+"s": 25.92,
+"e": 26.4
+},
+{
+"w": "du",
+"s": 26.48,
+"e": 26.6
+},
+{
+"w": "das?",
+"s": 26.8,
+"e": 27.12
+},
+{
+"w": "Warum",
+"s": 27.36,
+"e": 27.68
+},
+{
+"w": "entschuldigen",
+"s": 27.84,
+"e": 28.32
+},
+{
+"w": "sich",
+"s": 28.56,
+"e": 28.68
+},
+{
+"w": "manche",
+"s": 28.72,
+"e": 28.96
+},
+{
+"w": "Menschen",
+"s": 29.04,
+"e": 29.16
+},
+{
+"w": "für",
+"s": 29.52,
+"e": 29.64
+},
+{
+"w": "einfach",
+"s": 29.84,
+"e": 29.96
+},
+{
+"w": "alles?",
+"s": 30.16,
+"e": 30.88
+},
+{
+"w": "Sogar",
+"s": 31.04,
+"e": 31.36
+},
+{
+"w": "für",
+"s": 31.44,
+"e": 31.56
+},
+{
+"w": "Dinge,",
+"s": 31.68,
+"e": 32.16
+},
+{
+"w": "die",
+"s": 32.24,
+"e": 32.36
+},
+{
+"w": "gar",
+"s": 32.4,
+"e": 32.52
+},
+{
+"w": "nicht",
+"s": 32.56,
+"e": 32.68
+},
+{
+"w": "ihre",
+"s": 32.8,
+"e": 32.92
+},
+{
+"w": "Schuld",
+"s": 33.12,
+"e": 33.44
+},
+{
+"w": "sind?",
+"s": 33.6,
+"e": 34.0
+},
+{
+"w": "Ist",
+"s": 34.22,
+"e": 34.46
+},
+{
+"w": "das",
+"s": 34.54,
+"e": 34.66
+},
+{
+"w": "Höflichkeit?",
+"s": 34.78,
+"e": 35.9
+},
+{
+"w": "Unsicherheit?",
+"s": 36.22,
+"e": 37.34
+},
+{
+"w": "Oder",
+"s": 37.58,
+"e": 37.82
+},
+{
+"w": "steckt",
+"s": 37.9,
+"e": 38.3
+},
+{
+"w": "etwas",
+"s": 38.38,
+"e": 38.5
+},
+{
+"w": "ganz",
+"s": 38.62,
+"e": 38.86
+},
+{
+"w": "anderes",
+"s": 38.94,
+"e": 39.34
+},
+{
+"w": "dahinter?",
+"s": 39.42,
+"e": 40.3
+},
+{
+"w": "Forscher",
+"s": 40.54,
+"e": 41.02
+},
+{
+"w": "haben",
+"s": 41.18,
+"e": 41.3
+},
+{
+"w": "genau",
+"s": 41.5,
+"e": 41.74
+},
+{
+"w": "das",
+"s": 41.9,
+"e": 42.02
+},
+{
+"w": "untersucht.",
+"s": 42.14,
+"e": 42.86
+},
+{
+"w": "Und",
+"s": 42.94,
+"e": 43.06
+},
+{
+"w": "am",
+"s": 43.18,
+"e": 43.3
+},
+{
+"w": "Ende",
+"s": 43.34,
+"e": 43.58
+},
+{
+"w": "dieses",
+"s": 43.66,
+"e": 43.9
+},
+{
+"w": "Videos",
+"s": 43.98,
+"e": 44.46
+},
+{
+"w": "kennst",
+"s": 44.7,
+"e": 45.02
+},
+{
+"w": "du",
+"s": 45.1,
+"e": 45.22
+},
+{
+"w": "ein",
+"s": 45.34,
+"e": 45.46
+},
+{
+"w": "Wort,",
+"s": 45.5,
+"e": 45.9
+},
+{
+"w": "das",
+"s": 45.9,
+"e": 46.02
+},
+{
+"w": "manchmal",
+"s": 46.14,
+"e": 46.62
+},
+{
+"w": "besser",
+"s": 46.7,
+"e": 47.02
+},
+{
+"w": "wirkt",
+"s": 47.1,
+"e": 47.42
+},
+{
+"w": "als",
+"s": 47.5,
+"e": 47.62
+},
+{
+"w": "Entschuldigung.",
+"s": 47.74,
+"e": 48.46
+}
+],
+"dur": 48.48,
+"recognized": "Jemand rempelt dich an und du sagst, Entschuldigung. Du steh im Supermarkt an der Kühltheke. Ein Mann schiebt seinen Einkaufswagen gegen deine Ferse. Und bevor du überhaupt nachdenkst, sagst du, Oh, Entschuldigung. Du, nicht er. Später schreibst eine Mail. Sorry, kurze Frage. Sorry für die späte Antwort. Sorry, falls das blöd klingt. Kennst du das? Warum entschuldigen sich manche Menschen für einfach alles? Sogar für Dinge, die gar nicht ihre Schuld sind. Ist das Höflichkeit? Unsicherheit? Oder steckt etwas ganz anderes dahinter? Forscher haben genau das untersucht, und am Ende dieses Videos kennst du ein Wort, das manchmal besser wirkt als Entschuldigung."
+}

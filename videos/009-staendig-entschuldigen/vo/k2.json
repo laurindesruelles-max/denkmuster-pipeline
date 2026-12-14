@@ -1,0 +1,1001 @@
+{
+"words": [
+{
+"w": "Eine",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "Studie",
+"s": 0.32,
+"e": 0.64
+},
+{
+"w": "aus",
+"s": 0.72,
+"e": 0.84
+},
+{
+"w": "dem",
+"s": 0.88,
+"e": 1.0
+},
+{
+"w": "Jahr",
+"s": 1.04,
+"e": 1.2
+},
+{
+"w": "zweitausendzehn,",
+"s": 1.28,
+"e": 2.16
+},
+{
+"w": "University",
+"s": 2.4,
+"e": 2.8
+},
+{
+"w": "of",
+"s": 3.04,
+"e": 3.16
+},
+{
+"w": "Waterloo",
+"s": 3.2,
+"e": 3.84
+},
+{
+"w": "in",
+"s": 3.92,
+"e": 4.04
+},
+{
+"w": "Kanada.",
+"s": 4.08,
+"e": 4.64
+},
+{
+"w": "Karina",
+"s": 4.8,
+"e": 5.2
+},
+{
+"w": "Schumann",
+"s": 5.36,
+"e": 5.84
+},
+{
+"w": "und",
+"s": 6.0,
+"e": 6.08
+},
+{
+"w": "Michael",
+"s": 6.08,
+"e": 6.48
+},
+{
+"w": "Ross",
+"s": 6.56,
+"e": 6.88
+},
+{
+"w": "bitten",
+"s": 7.12,
+"e": 7.44
+},
+{
+"w": "sechsundsechzig",
+"s": 7.52,
+"e": 8.08
+},
+{
+"w": "Studierende,",
+"s": 8.24,
+"e": 8.88
+},
+{
+"w": "zwölf",
+"s": 8.96,
+"e": 9.28
+},
+{
+"w": "Abende",
+"s": 9.36,
+"e": 9.68
+},
+{
+"w": "lang",
+"s": 9.76,
+"e": 9.88
+},
+{
+"w": "ein",
+"s": 10.08,
+"e": 10.2
+},
+{
+"w": "Online-Tagebuch",
+"s": 10.24,
+"e": 11.2
+},
+{
+"w": "zu",
+"s": 11.2,
+"e": 11.32
+},
+{
+"w": "führen.",
+"s": 11.36,
+"e": 11.76
+},
+{
+"w": "Jeden",
+"s": 12.109,
+"e": 12.509
+},
+{
+"w": "Abend",
+"s": 12.669,
+"e": 12.909
+},
+{
+"w": "schreiben",
+"s": 12.989,
+"e": 13.309
+},
+{
+"w": "sie",
+"s": 13.389,
+"e": 13.509
+},
+{
+"w": "auf:",
+"s": 13.709,
+"e": 14.029
+},
+{
+"w": "Wann",
+"s": 14.189,
+"e": 14.509
+},
+{
+"w": "habe",
+"s": 14.669,
+"e": 14.789
+},
+{
+"w": "ich",
+"s": 14.909,
+"e": 15.029
+},
+{
+"w": "heute",
+"s": 15.069,
+"e": 15.229
+},
+{
+"w": "jemandem",
+"s": 15.389,
+"e": 15.789
+},
+{
+"w": "etwas",
+"s": 15.949,
+"e": 16.069
+},
+{
+"w": "getan,",
+"s": 16.269,
+"e": 16.749
+},
+{
+"w": "wofür",
+"s": 16.829,
+"e": 17.229
+},
+{
+"w": "man",
+"s": 17.229,
+"e": 17.349
+},
+{
+"w": "sich",
+"s": 17.469,
+"e": 17.589
+},
+{
+"w": "entschuldigen",
+"s": 17.629,
+"e": 18.189
+},
+{
+"w": "könnte?",
+"s": 18.349,
+"e": 18.909
+},
+{
+"w": "Und",
+"s": 19.069,
+"e": 19.189
+},
+{
+"w": "habe",
+"s": 19.389,
+"e": 19.509
+},
+{
+"w": "ich",
+"s": 19.629,
+"e": 19.749
+},
+{
+"w": "mich",
+"s": 19.789,
+"e": 19.909
+},
+{
+"w": "entschuldigt?",
+"s": 19.949,
+"e": 20.429
+},
+{
+"w": "Die",
+"s": 20.999,
+"e": 21.119
+},
+{
+"w": "Frauen",
+"s": 21.319,
+"e": 21.719
+},
+{
+"w": "berichteten",
+"s": 21.799,
+"e": 22.359
+},
+{
+"w": "deutlich",
+"s": 22.439,
+"e": 22.759
+},
+{
+"w": "mehr",
+"s": 22.839,
+"e": 22.959
+},
+{
+"w": "Entschuldigungen",
+"s": 22.999,
+"e": 23.639
+},
+{
+"w": "als",
+"s": 23.799,
+"e": 23.919
+},
+{
+"w": "die",
+"s": 23.959,
+"e": 24.079
+},
+{
+"w": "Männer.",
+"s": 24.119,
+"e": 24.679
+},
+{
+"w": "Zweihundertsiebzehn",
+"s": 24.839,
+"e": 25.799
+},
+{
+"w": "gegenüber",
+"s": 26.199,
+"e": 26.679
+},
+{
+"w": "hundertachtundfünfzig.",
+"s": 26.759,
+"e": 28.199
+},
+{
+"w": "Das",
+"s": 28.599,
+"e": 28.719
+},
+{
+"w": "klingt",
+"s": 28.839,
+"e": 29.239
+},
+{
+"w": "nach",
+"s": 29.319,
+"e": 29.439
+},
+{
+"w": "dem",
+"s": 29.479,
+"e": 29.599
+},
+{
+"w": "bekannten",
+"s": 29.639,
+"e": 30.039
+},
+{
+"w": "Klischee.",
+"s": 30.119,
+"e": 30.759
+},
+{
+"w": "Doch",
+"s": 31.155,
+"e": 31.315
+},
+{
+"w": "dann",
+"s": 31.475,
+"e": 31.595
+},
+{
+"w": "kommt",
+"s": 31.635,
+"e": 31.875
+},
+{
+"w": "die",
+"s": 31.955,
+"e": 32.075
+},
+{
+"w": "Wendung.",
+"s": 32.115,
+"e": 32.915
+},
+{
+"w": "Die",
+"s": 33.075,
+"e": 33.195
+},
+{
+"w": "Frauen",
+"s": 33.235,
+"e": 33.635
+},
+{
+"w": "berichteten",
+"s": 33.715,
+"e": 34.275
+},
+{
+"w": "auch",
+"s": 34.435,
+"e": 34.555
+},
+{
+"w": "mehr",
+"s": 34.595,
+"e": 34.715
+},
+{
+"w": "Situationen,",
+"s": 34.835,
+"e": 35.715
+},
+{
+"w": "in",
+"s": 35.795,
+"e": 35.915
+},
+{
+"w": "denen",
+"s": 36.035,
+"e": 36.275
+},
+{
+"w": "sie",
+"s": 36.355,
+"e": 36.475
+},
+{
+"w": "selbst",
+"s": 36.515,
+"e": 36.835
+},
+{
+"w": "etwas",
+"s": 36.915,
+"e": 37.035
+},
+{
+"w": "falsch",
+"s": 37.155,
+"e": 37.475
+},
+{
+"w": "gemacht",
+"s": 37.555,
+"e": 37.875
+},
+{
+"w": "hatten.",
+"s": 37.955,
+"e": 38.355
+},
+{
+"w": "Und",
+"s": 38.515,
+"e": 38.635
+},
+{
+"w": "rechnet",
+"s": 38.755,
+"e": 39.155
+},
+{
+"w": "man",
+"s": 39.235,
+"e": 39.355
+},
+{
+"w": "das",
+"s": 39.475,
+"e": 39.595
+},
+{
+"w": "ein,",
+"s": 39.715,
+"e": 40.035
+},
+{
+"w": "ist",
+"s": 40.195,
+"e": 40.315
+},
+{
+"w": "der",
+"s": 40.355,
+"e": 40.475
+},
+{
+"w": "Unterschied",
+"s": 40.515,
+"e": 40.995
+},
+{
+"w": "plötzlich",
+"s": 41.075,
+"e": 41.395
+},
+{
+"w": "weg.",
+"s": 41.395,
+"e": 41.635
+},
+{
+"w": "Frauen",
+"s": 42.08,
+"e": 42.56
+},
+{
+"w": "entschuldigten",
+"s": 42.72,
+"e": 43.44
+},
+{
+"w": "sich",
+"s": 43.52,
+"e": 43.64
+},
+{
+"w": "für",
+"s": 43.68,
+"e": 43.8
+},
+{
+"w": "rund",
+"s": 43.84,
+"e": 44.081
+},
+{
+"w": "einundachtzig",
+"s": 44.16,
+"e": 44.56
+},
+{
+"w": "Prozent",
+"s": 44.56,
+"e": 44.96
+},
+{
+"w": "ihrer",
+"s": 45.2,
+"e": 45.44
+},
+{
+"w": "Fehltritte.",
+"s": 45.52,
+"e": 46.4
+},
+{
+"w": "Männer",
+"s": 46.56,
+"e": 46.88
+},
+{
+"w": "ebenfalls",
+"s": 46.96,
+"e": 47.52
+},
+{
+"w": "für",
+"s": 47.52,
+"e": 47.64
+},
+{
+"w": "rund",
+"s": 47.681,
+"e": 47.84
+},
+{
+"w": "einundachtzig",
+"s": 47.92,
+"e": 48.56
+},
+{
+"w": "Prozent.",
+"s": 48.56,
+"e": 49.2
+},
+{
+"w": "Der",
+"s": 49.6,
+"e": 49.72
+},
+{
+"w": "Unterschied",
+"s": 49.84,
+"e": 50.4
+},
+{
+"w": "liegt",
+"s": 50.481,
+"e": 50.721
+},
+{
+"w": "also",
+"s": 50.8,
+"e": 50.92
+},
+{
+"w": "nicht",
+"s": 50.96,
+"e": 51.08
+},
+{
+"w": "in",
+"s": 51.2,
+"e": 51.32
+},
+{
+"w": "der",
+"s": 51.36,
+"e": 51.48
+},
+{
+"w": "Bereitschaft,",
+"s": 51.521,
+"e": 52.08
+},
+{
+"w": "sich",
+"s": 52.16,
+"e": 52.28
+},
+{
+"w": "zu",
+"s": 52.32,
+"e": 52.44
+},
+{
+"w": "entschuldigen.",
+"s": 52.48,
+"e": 53.2
+},
+{
+"w": "Er",
+"s": 53.36,
+"e": 53.48
+},
+{
+"w": "liegt",
+"s": 53.52,
+"e": 53.761
+},
+{
+"w": "davor:",
+"s": 53.84,
+"e": 54.56
+},
+{
+"w": "bei",
+"s": 54.721,
+"e": 54.96
+},
+{
+"w": "der",
+"s": 54.96,
+"e": 55.08
+},
+{
+"w": "Frage,",
+"s": 55.12,
+"e": 55.681
+},
+{
+"w": "was",
+"s": 55.84,
+"e": 55.96
+},
+{
+"w": "überhaupt",
+"s": 56.08,
+"e": 56.4
+},
+{
+"w": "als",
+"s": 56.48,
+"e": 56.6
+},
+{
+"w": "Fehltritt",
+"s": 56.721,
+"e": 57.2
+},
+{
+"w": "zählt.",
+"s": 57.36,
+"e": 58.08
+},
+{
+"w": "In",
+"s": 58.5,
+"e": 58.62
+},
+{
+"w": "einer",
+"s": 58.82,
+"e": 58.94
+},
+{
+"w": "zweiten",
+"s": 59.14,
+"e": 59.46
+},
+{
+"w": "Studie",
+"s": 59.54,
+"e": 59.94
+},
+{
+"w": "bewerteten",
+"s": 60.02,
+"e": 60.58
+},
+{
+"w": "Männer",
+"s": 60.66,
+"e": 60.9
+},
+{
+"w": "dieselben",
+"s": 60.98,
+"e": 61.38
+},
+{
+"w": "Situationen",
+"s": 61.46,
+"e": 61.94
+},
+{
+"w": "im",
+"s": 62.1,
+"e": 62.22
+},
+{
+"w": "Schnitt",
+"s": 62.34,
+"e": 62.74
+},
+{
+"w": "als",
+"s": 62.82,
+"e": 62.94
+},
+{
+"w": "weniger",
+"s": 62.98,
+"e": 63.3
+},
+{
+"w": "schlimm.",
+"s": 63.38,
+"e": 64.1
+},
+{
+"w": "Die",
+"s": 64.26,
+"e": 64.38
+},
+{
+"w": "Forschenden",
+"s": 64.5,
+"e": 65.06
+},
+{
+"w": "sprechen",
+"s": 65.22,
+"e": 65.54
+},
+{
+"w": "von",
+"s": 65.62,
+"e": 65.74
+},
+{
+"w": "einer",
+"s": 65.86,
+"e": 65.98
+},
+{
+"w": "Schwelle.",
+"s": 66.1,
+"e": 66.82
+},
+{
+"w": "Bei",
+"s": 67.06,
+"e": 67.3
+},
+{
+"w": "Menschen,",
+"s": 67.38,
+"e": 67.78
+},
+{
+"w": "die",
+"s": 67.78,
+"e": 67.9
+},
+{
+"w": "sich",
+"s": 68.02,
+"e": 68.14
+},
+{
+"w": "ständig",
+"s": 68.18,
+"e": 68.58
+},
+{
+"w": "entschuldigen,",
+"s": 68.66,
+"e": 69.46
+},
+{
+"w": "liegt",
+"s": 69.54,
+"e": 69.78
+},
+{
+"w": "diese",
+"s": 69.86,
+"e": 69.98
+},
+{
+"w": "Schwelle",
+"s": 70.1,
+"e": 70.5
+},
+{
+"w": "vermutlich",
+"s": 70.58,
+"e": 71.06
+},
+{
+"w": "sehr",
+"s": 71.14,
+"e": 71.26
+},
+{
+"w": "niedrig.",
+"s": 71.3,
+"e": 71.86
+},
+{
+"w": "Schon",
+"s": 72.306,
+"e": 72.626
+},
+{
+"w": "eine",
+"s": 72.866,
+"e": 72.986
+},
+{
+"w": "Frage,",
+"s": 73.106,
+"e": 73.586
+},
+{
+"w": "ein",
+"s": 73.746,
+"e": 73.866
+},
+{
+"w": "kurzer",
+"s": 73.986,
+"e": 74.306
+},
+{
+"w": "Moment",
+"s": 74.386,
+"e": 74.626
+},
+{
+"w": "Wartezeit",
+"s": 74.786,
+"e": 75.506
+},
+{
+"w": "fühlt",
+"s": 75.586,
+"e": 75.986
+},
+{
+"w": "sich",
+"s": 76.066,
+"e": 76.186
+},
+{
+"w": "dann",
+"s": 76.226,
+"e": 76.346
+},
+{
+"w": "an",
+"s": 76.386,
+"e": 76.506
+},
+{
+"w": "wie",
+"s": 76.626,
+"e": 76.746
+},
+{
+"w": "eine",
+"s": 76.866,
+"e": 76.986
+},
+{
+"w": "Zumutung",
+"s": 77.026,
+"e": 77.586
+},
+{
+"w": "für",
+"s": 77.666,
+"e": 77.786
+},
+{
+"w": "andere.",
+"s": 77.986,
+"e": 78.386
+},
+{
+"w": "...",
+"s": 78.386,
+"e": 78.786
+},
+{
+"w": "Woher",
+"s": 78.946,
+"e": 79.346
+},
+{
+"w": "so",
+"s": 79.506,
+"e": 79.626
+},
+{
+"w": "eine",
+"s": 79.666,
+"e": 79.786
+},
+{
+"w": "Schwelle",
+"s": 79.906,
+"e": 80.226
+},
+{
+"w": "kommt,",
+"s": 80.306,
+"e": 80.706
+},
+{
+"w": "ist",
+"s": 80.706,
+"e": 80.826
+},
+{
+"w": "noch",
+"s": 80.866,
+"e": 80.986
+},
+{
+"w": "nicht",
+"s": 81.026,
+"e": 81.146
+},
+{
+"w": "ganz",
+"s": 81.186,
+"e": 81.346
+},
+{
+"w": "geklärt.",
+"s": 81.426,
+"e": 82.226
+},
+{
+"w": "Ein",
+"s": 82.466,
+"e": 82.586
+},
+{
+"w": "Hinweis",
+"s": 82.786,
+"e": 83.266
+},
+{
+"w": "aber:",
+"s": 83.506,
+"e": 83.986
+},
+{
+"w": "Auch",
+"s": 84.146,
+"e": 84.386
+},
+{
+"w": "zwischen",
+"s": 84.466,
+"e": 84.786
+},
+{
+"w": "Kulturen",
+"s": 84.866,
+"e": 85.266
+},
+{
+"w": "gibt",
+"s": 85.426,
+"e": 85.546
+},
+{
+"w": "es",
+"s": 85.586,
+"e": 85.706
+},
+{
+"w": "Unterschiede.",
+"s": 85.826,
+"e": 86.306
+}
+],
+"dur": 86.4,
+"recognized": "Eine Studie aus dem Jahr 2010, University of Waterloo in Kanada. Carina Schumann und Michael Ross bitten 66 Studierende, zwölf Abende lang ein Online-Tagebuch zu führen. Jeden Abend schreiben sie auf, wann habe ich heute jemandem etwas getan, wofür man sich entschuldigen könnte? Und habe ich mich entschuldigt? Die Frauen berichteten deutlich mehr Entschuldigungen als die Männer. 217 gegenüber 158. Das klingt nach dem bekannten Klischee. Doch dann kommt die Wendung. Die Frauen berichteten auch mehr Situationen, in denen sie selbst etwas falsch gemacht hatten. Und rechnet man das ein, ist der Unterschied plötzlich weg. Frauen entschuldigten sich für rund 81% ihrer Fehltritte, Männer ebenfalls für rund 81%. Der Unterschied liegt also nicht in der Bereitschaft, sich zu entschuldigen, er liegt davor. Bei der Frage, was überhaupt als Fehltritt zählt. In einer zweiten Studie bewerteten Männer dieselben Situationen im Schnitt als weniger schlimm. Die Forschenden sprechen von einer Schwelle. Bei Menschen, die sich ständig entschuldigen, liegt diese Schwelle vermutlich sehr niedrig. Schon eine Frage, ein kurzer Moment Wartezeit, fühlt sich dann an wie eine Zumutung für andere. Woher so eine Schwelle kommt, ist noch nicht ganz geklärt. Ein Hinweis aber. Auch zwischen Kulturen gibt es Unterschiede."
+}

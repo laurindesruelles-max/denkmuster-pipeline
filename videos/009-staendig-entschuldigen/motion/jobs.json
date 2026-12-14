@@ -1,0 +1,47 @@
+[
+ {
+  "comp": "stack",
+  "props": {
+   "label": "BROOKS U. A. 2014",
+   "cards": [
+    [
+     "Studie 1",
+     "178 Pers."
+    ],
+    [
+     "Studie 2",
+     "177 Pers."
+    ],
+    [
+     "Studie 3",
+     "310 Pers."
+    ],
+    [
+     "Bahnhof",
+     "65 Pers."
+    ]
+   ],
+   "symbol": "?",
+   "question": "Hilft ein überflüssiges Sorry?"
+  },
+  "len": 5.0,
+  "out": "/home/claude/denkmuster-pipeline/videos/009-staendig-entschuldigen/motion/09da587ac2fc.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Wer sich entschuldigt …",
+   "front": {
+    "icon": "doc",
+    "title": "gibt Schuld zu?"
+   },
+   "back": {
+    "title": "kein Schuldbeweis",
+    "sub": "Apology Act, Ontario 2009"
+   },
+   "at": 2.0
+  },
+  "len": 5.2,
+  "out": "/home/claude/denkmuster-pipeline/videos/009-staendig-entschuldigen/motion/bee76d0fc2e4.mp4"
+ }
+]

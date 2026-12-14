@@ -1,0 +1,776 @@
+{
+"words": [
+{
+"w": "Eine",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "Studie",
+"s": 0.32,
+"e": 0.64
+},
+{
+"w": "aus",
+"s": 0.72,
+"e": 0.84
+},
+{
+"w": "dem",
+"s": 0.88,
+"e": 1.0
+},
+{
+"w": "Jahr",
+"s": 1.04,
+"e": 1.28
+},
+{
+"w": "zweitausenddreiundzwanzig,",
+"s": 1.36,
+"e": 2.64
+},
+{
+"w": "wieder",
+"s": 2.72,
+"e": 2.96
+},
+{
+"w": "mit",
+"s": 3.04,
+"e": 3.16
+},
+{
+"w": "Karina",
+"s": 3.2,
+"e": 3.52
+},
+{
+"w": "Schumann,",
+"s": 3.68,
+"e": 4.4
+},
+{
+"w": "inzwischen",
+"s": 4.4,
+"e": 4.8
+},
+{
+"w": "an",
+"s": 4.96,
+"e": 5.04
+},
+{
+"w": "der",
+"s": 5.04,
+"e": 5.16
+},
+{
+"w": "University",
+"s": 5.28,
+"e": 5.68
+},
+{
+"w": "of",
+"s": 5.84,
+"e": 5.96
+},
+{
+"w": "Pittsburgh.",
+"s": 6.0,
+"e": 6.96
+},
+{
+"w": "Rund",
+"s": 7.12,
+"e": 7.36
+},
+{
+"w": "vierhundert",
+"s": 7.52,
+"e": 8.08
+},
+{
+"w": "Menschen",
+"s": 8.16,
+"e": 8.28
+},
+{
+"w": "lesen",
+"s": 8.48,
+"e": 8.88
+},
+{
+"w": "eine",
+"s": 8.96,
+"e": 9.08
+},
+{
+"w": "kurze",
+"s": 9.12,
+"e": 9.44
+},
+{
+"w": "Geschichte",
+"s": 9.52,
+"e": 9.92
+},
+{
+"w": "über",
+"s": 10.08,
+"e": 10.2
+},
+{
+"w": "eine",
+"s": 10.32,
+"e": 10.44
+},
+{
+"w": "Person",
+"s": 10.48,
+"e": 10.72
+},
+{
+"w": "und",
+"s": 10.88,
+"e": 11.0
+},
+{
+"w": "ihre",
+"s": 11.12,
+"e": 11.24
+},
+{
+"w": "Woche.",
+"s": 11.36,
+"e": 11.92
+},
+{
+"w": "Zwölfmal",
+"s": 12.304,
+"e": 13.024
+},
+{
+"w": "gibt",
+"s": 13.184,
+"e": 13.304
+},
+{
+"w": "es",
+"s": 13.424,
+"e": 13.544
+},
+{
+"w": "eine",
+"s": 13.584,
+"e": 13.704
+},
+{
+"w": "Gelegenheit,",
+"s": 13.744,
+"e": 14.384
+},
+{
+"w": "sich",
+"s": 14.465,
+"e": 14.585
+},
+{
+"w": "zu",
+"s": 14.624,
+"e": 14.744
+},
+{
+"w": "entschuldigen.",
+"s": 14.784,
+"e": 15.664
+},
+{
+"w": "In",
+"s": 15.824,
+"e": 15.944
+},
+{
+"w": "der",
+"s": 16.064,
+"e": 16.184
+},
+{
+"w": "einen",
+"s": 16.304,
+"e": 16.424
+},
+{
+"w": "Version",
+"s": 16.544,
+"e": 16.864
+},
+{
+"w": "entschuldigt",
+"s": 17.024,
+"e": 17.505
+},
+{
+"w": "sich",
+"s": 17.584,
+"e": 17.704
+},
+{
+"w": "die",
+"s": 17.744,
+"e": 17.864
+},
+{
+"w": "Person",
+"s": 17.905,
+"e": 18.144
+},
+{
+"w": "jedes",
+"s": 18.304,
+"e": 18.624
+},
+{
+"w": "Mal.",
+"s": 18.704,
+"e": 19.025
+},
+{
+"w": "In",
+"s": 19.184,
+"e": 19.304
+},
+{
+"w": "der",
+"s": 19.344,
+"e": 19.464
+},
+{
+"w": "anderen",
+"s": 19.584,
+"e": 19.704
+},
+{
+"w": "nie.",
+"s": 20.064,
+"e": 20.464
+},
+{
+"w": "Wie",
+"s": 20.865,
+"e": 20.985
+},
+{
+"w": "wirkt",
+"s": 21.104,
+"e": 21.424
+},
+{
+"w": "die",
+"s": 21.504,
+"e": 21.584
+},
+{
+"w": "Person,",
+"s": 21.584,
+"e": 21.985
+},
+{
+"w": "die",
+"s": 21.985,
+"e": 22.105
+},
+{
+"w": "sich",
+"s": 22.144,
+"e": 22.264
+},
+{
+"w": "ständig",
+"s": 22.384,
+"e": 22.704
+},
+{
+"w": "entschuldigt?",
+"s": 22.785,
+"e": 23.664
+},
+{
+"w": "Die",
+"s": 23.825,
+"e": 23.945
+},
+{
+"w": "gute",
+"s": 24.064,
+"e": 24.304
+},
+{
+"w": "Nachricht:",
+"s": 24.384,
+"e": 24.784
+},
+{
+"w": "Sie",
+"s": 25.162,
+"e": 25.282
+},
+{
+"w": "wirkte",
+"s": 25.402,
+"e": 25.642
+},
+{
+"w": "wärmer",
+"s": 25.882,
+"e": 26.282
+},
+{
+"w": "und",
+"s": 26.362,
+"e": 26.482
+},
+{
+"w": "zugewandter.",
+"s": 26.522,
+"e": 27.402
+},
+{
+"w": "Die",
+"s": 27.562,
+"e": 27.682
+},
+{
+"w": "schlechte:",
+"s": 27.802,
+"e": 28.602
+},
+{
+"w": "Sie",
+"s": 28.762,
+"e": 28.882
+},
+{
+"w": "wirkte",
+"s": 28.922,
+"e": 29.242
+},
+{
+"w": "auch",
+"s": 29.402,
+"e": 29.522
+},
+{
+"w": "etwas",
+"s": 29.642,
+"e": 29.762
+},
+{
+"w": "weniger",
+"s": 29.962,
+"e": 30.282
+},
+{
+"w": "selbstbewusst",
+"s": 30.362,
+"e": 31.082
+},
+{
+"w": "und",
+"s": 31.162,
+"e": 31.282
+},
+{
+"w": "durchsetzungsstark.",
+"s": 31.322,
+"e": 32.842
+},
+{
+"w": "In",
+"s": 33.082,
+"e": 33.202
+},
+{
+"w": "einer",
+"s": 33.402,
+"e": 33.522
+},
+{
+"w": "zweiten",
+"s": 33.642,
+"e": 33.962
+},
+{
+"w": "Studie",
+"s": 34.042,
+"e": 34.442
+},
+{
+"w": "bewerteten",
+"s": 34.522,
+"e": 35.162
+},
+{
+"w": "dreihundert",
+"s": 35.322,
+"e": 35.802
+},
+{
+"w": "Menschen",
+"s": 35.882,
+"e": 36.002
+},
+{
+"w": "ihren",
+"s": 36.202,
+"e": 36.442
+},
+{
+"w": "echten",
+"s": 36.522,
+"e": 36.842
+},
+{
+"w": "Partner.",
+"s": 36.922,
+"e": 37.482
+},
+{
+"w": "Auch",
+"s": 37.791,
+"e": 38.031
+},
+{
+"w": "hier",
+"s": 38.111,
+"e": 38.231
+},
+{
+"w": "wirkte",
+"s": 38.351,
+"e": 38.671
+},
+{
+"w": "warmherziger,",
+"s": 38.831,
+"e": 39.791
+},
+{
+"w": "wer",
+"s": 39.791,
+"e": 39.911
+},
+{
+"w": "sich",
+"s": 40.031,
+"e": 40.151
+},
+{
+"w": "oft",
+"s": 40.191,
+"e": 40.351
+},
+{
+"w": "entschuldigte.",
+"s": 40.431,
+"e": 41.471
+},
+{
+"w": "Weniger",
+"s": 41.631,
+"e": 42.111
+},
+{
+"w": "selbstbewusst",
+"s": 42.191,
+"e": 42.991
+},
+{
+"w": "wirkte",
+"s": 43.071,
+"e": 43.311
+},
+{
+"w": "er",
+"s": 43.471,
+"e": 43.591
+},
+{
+"w": "aber",
+"s": 43.711,
+"e": 43.831
+},
+{
+"w": "nur,",
+"s": 43.951,
+"e": 44.271
+},
+{
+"w": "wenn",
+"s": 44.351,
+"e": 44.471
+},
+{
+"w": "seine",
+"s": 44.591,
+"e": 44.711
+},
+{
+"w": "Entschuldigungen",
+"s": 44.911,
+"e": 45.631
+},
+{
+"w": "meistens",
+"s": 45.711,
+"e": 46.111
+},
+{
+"w": "schlecht",
+"s": 46.191,
+"e": 46.511
+},
+{
+"w": "waren.",
+"s": 46.671,
+"e": 46.991
+},
+{
+"w": "Halbherzig.",
+"s": 47.151,
+"e": 48.111
+},
+{
+"w": "Schnell",
+"s": 48.191,
+"e": 48.511
+},
+{
+"w": "dahingesagt.",
+"s": 48.591,
+"e": 49.951
+},
+{
+"w": "Ob",
+"s": 50.172,
+"e": 50.292
+},
+{
+"w": "ein",
+"s": 50.492,
+"e": 50.612
+},
+{
+"w": "Mann",
+"s": 50.652,
+"e": 50.812
+},
+{
+"w": "oder",
+"s": 50.892,
+"e": 51.012
+},
+{
+"w": "eine",
+"s": 51.052,
+"e": 51.172
+},
+{
+"w": "Frau",
+"s": 51.292,
+"e": 51.532
+},
+{
+"w": "sich",
+"s": 51.612,
+"e": 51.732
+},
+{
+"w": "entschuldigte,",
+"s": 51.772,
+"e": 52.652
+},
+{
+"w": "machte",
+"s": 52.652,
+"e": 52.892
+},
+{
+"w": "dabei",
+"s": 52.972,
+"e": 53.292
+},
+{
+"w": "keinen",
+"s": 53.372,
+"e": 53.612
+},
+{
+"w": "Unterschied.",
+"s": 53.772,
+"e": 54.652
+},
+{
+"w": "...",
+"s": 54.652,
+"e": 54.892
+},
+{
+"w": "Das",
+"s": 54.892,
+"e": 55.012
+},
+{
+"w": "ist",
+"s": 55.132,
+"e": 55.252
+},
+{
+"w": "ein",
+"s": 55.372,
+"e": 55.492
+},
+{
+"w": "wichtiger",
+"s": 55.532,
+"e": 56.012
+},
+{
+"w": "Punkt.",
+"s": 56.092,
+"e": 56.572
+},
+{
+"w": "Nicht",
+"s": 56.732,
+"e": 56.972
+},
+{
+"w": "die",
+"s": 57.052,
+"e": 57.172
+},
+{
+"w": "Zahl",
+"s": 57.212,
+"e": 57.532
+},
+{
+"w": "der",
+"s": 57.612,
+"e": 57.732
+},
+{
+"w": "Entschuldigungen",
+"s": 57.772,
+"e": 58.412
+},
+{
+"w": "ist",
+"s": 58.572,
+"e": 58.692
+},
+{
+"w": "das",
+"s": 58.732,
+"e": 58.852
+},
+{
+"w": "Problem.",
+"s": 58.892,
+"e": 59.612
+},
+{
+"w": "Sondern",
+"s": 59.692,
+"e": 60.012
+},
+{
+"w": "das",
+"s": 60.092,
+"e": 60.212
+},
+{
+"w": "reflexhafte",
+"s": 60.252,
+"e": 61.052
+},
+{
+"w": "Sorry,",
+"s": 61.372,
+"e": 61.852
+},
+{
+"w": "das",
+"s": 62.012,
+"e": 62.132
+},
+{
+"w": "nichts",
+"s": 62.172,
+"e": 62.412
+},
+{
+"w": "mehr",
+"s": 62.492,
+"e": 62.612
+},
+{
+"w": "bedeutet.",
+"s": 62.652,
+"e": 63.612
+},
+{
+"w": "Aber",
+"s": 63.932,
+"e": 64.052
+},
+{
+"w": "wie",
+"s": 64.252,
+"e": 64.372
+},
+{
+"w": "wird",
+"s": 64.572,
+"e": 64.692
+},
+{
+"w": "aus",
+"s": 64.892,
+"e": 65.012
+},
+{
+"w": "einem",
+"s": 65.132,
+"e": 65.252
+},
+{
+"w": "höflichen",
+"s": 65.292,
+"e": 65.852
+},
+{
+"w": "Satz",
+"s": 65.932,
+"e": 66.252
+},
+{
+"w": "überhaupt",
+"s": 66.332,
+"e": 66.732
+},
+{
+"w": "ein",
+"s": 66.732,
+"e": 66.852
+},
+{
+"w": "Reflex?",
+"s": 66.892,
+"e": 67.372
+}
+],
+"dur": 67.52,
+"recognized": "Eine Studie aus dem Jahr 2023, wieder mit Carina Schumann, inzwischen an der University of Pittsburgh. Rund 400 Menschen lesen eine kurze Geschichte über eine Person und ihre Woche. Zwölfmal gibt es eine Gelegenheit, sich zu entschuldigen. In der einen Version entschuldigt sich die Person jedes Mal, in der anderen nie. Wie wirkt die Person, die sich ständig entschuldigt? Die gute Nachricht? Sie wirkte wärmer und zugewandter, die schlechte? Sie wirkte auch etwas weniger selbstbewusst und durchsetzungsstark. In einer zweiten Studie bewerteten 300 Menschen ihren echten Partner. Auch hier wirkte warmherziger, wer sich oft entschuldigte. Weniger selbstbewusst wirkte er aber nur, wenn seine Entschuldigungen meistens schlecht waren. Halbherzig, schnell dahingesagt. Ob ein Mann oder eine Frau sich entschuldigte, machte dabei keinen Unterschied. Das ist ein wichtiger Punkt. Nicht die Zahl der Entschuldigungen ist das Problem, sondern das reflexhafte Sorry, das nichts mehr bedeutet. Aber wie wird aus einem höflichen Satz überhaupt ein Reflex?"
+}

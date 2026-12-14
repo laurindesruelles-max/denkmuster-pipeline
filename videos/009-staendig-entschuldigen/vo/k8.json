@@ -1,0 +1,911 @@
+{
+"words": [
+{
+"w": "Eine",
+"s": 0.0,
+"e": 0.32
+},
+{
+"w": "Studie",
+"s": 0.4,
+"e": 0.72
+},
+{
+"w": "aus",
+"s": 0.8,
+"e": 0.92
+},
+{
+"w": "dem",
+"s": 0.96,
+"e": 1.08
+},
+{
+"w": "Jahr",
+"s": 1.12,
+"e": 1.36
+},
+{
+"w": "zweitausendsechzehn,",
+"s": 1.44,
+"e": 2.56
+},
+{
+"w": "Ohio",
+"s": 2.72,
+"e": 3.12
+},
+{
+"w": "State",
+"s": 3.28,
+"e": 3.52
+},
+{
+"w": "University.",
+"s": 3.68,
+"e": 4.32
+},
+{
+"w": "Roy",
+"s": 4.48,
+"e": 4.8
+},
+{
+"w": "Lewicki",
+"s": 4.8,
+"e": 5.44
+},
+{
+"w": "und",
+"s": 5.6,
+"e": 5.68
+},
+{
+"w": "sein",
+"s": 5.68,
+"e": 5.8
+},
+{
+"w": "Team",
+"s": 5.84,
+"e": 6.08
+},
+{
+"w": "lassen",
+"s": 6.24,
+"e": 6.48
+},
+{
+"w": "siebenhundertfünfundfünfzig",
+"s": 6.64,
+"e": 7.84
+},
+{
+"w": "Menschen",
+"s": 8.0,
+"e": 8.12
+},
+{
+"w": "Entschuldigungen",
+"s": 8.4,
+"e": 9.2
+},
+{
+"w": "bewerten.",
+"s": 9.28,
+"e": 9.92
+},
+{
+"w": "Sie",
+"s": 10.08,
+"e": 10.2
+},
+{
+"w": "testen",
+"s": 10.32,
+"e": 10.64
+},
+{
+"w": "sechs",
+"s": 10.72,
+"e": 10.96
+},
+{
+"w": "Bausteine.",
+"s": 10.96,
+"e": 11.68
+},
+{
+"w": "Bedauern",
+"s": 11.821,
+"e": 12.381
+},
+{
+"w": "zeigen.",
+"s": 12.461,
+"e": 12.941
+},
+{
+"w": "Erklären,",
+"s": 13.021,
+"e": 13.581
+},
+{
+"w": "was",
+"s": 13.581,
+"e": 13.701
+},
+{
+"w": "schiefging.",
+"s": 13.821,
+"e": 14.541
+},
+{
+"w": "Verantwortung",
+"s": 14.701,
+"e": 15.341
+},
+{
+"w": "übernehmen.",
+"s": 15.421,
+"e": 16.141
+},
+{
+"w": "Versprechen,",
+"s": 16.301,
+"e": 16.941
+},
+{
+"w": "dass",
+"s": 16.941,
+"e": 17.061
+},
+{
+"w": "es",
+"s": 17.181,
+"e": 17.301
+},
+{
+"w": "nicht",
+"s": 17.421,
+"e": 17.541
+},
+{
+"w": "wieder",
+"s": 17.581,
+"e": 17.821
+},
+{
+"w": "passiert.",
+"s": 17.901,
+"e": 18.541
+},
+{
+"w": "Wiedergutmachung",
+"s": 18.701,
+"e": 19.581
+},
+{
+"w": "anbieten.",
+"s": 19.661,
+"e": 20.221
+},
+{
+"w": "Und",
+"s": 20.62,
+"e": 20.741
+},
+{
+"w": "um",
+"s": 21.02,
+"e": 21.14
+},
+{
+"w": "Vergebung",
+"s": 21.26,
+"e": 21.74
+},
+{
+"w": "bitten.",
+"s": 21.82,
+"e": 22.38
+},
+{
+"w": "Der",
+"s": 22.54,
+"e": 22.66
+},
+{
+"w": "wichtigste",
+"s": 22.7,
+"e": 23.181
+},
+{
+"w": "Baustein:",
+"s": 23.26,
+"e": 23.9
+},
+{
+"w": "Verantwortung",
+"s": 24.06,
+"e": 24.78
+},
+{
+"w": "übernehmen.",
+"s": 24.86,
+"e": 25.581
+},
+{
+"w": "Also",
+"s": 25.66,
+"e": 25.9
+},
+{
+"w": "klar",
+"s": 25.98,
+"e": 26.3
+},
+{
+"w": "sagen:",
+"s": 26.46,
+"e": 26.86
+},
+{
+"w": "Das",
+"s": 26.94,
+"e": 27.06
+},
+{
+"w": "war",
+"s": 27.26,
+"e": 27.38
+},
+{
+"w": "mein",
+"s": 27.5,
+"e": 27.74
+},
+{
+"w": "Fehler.",
+"s": 27.82,
+"e": 28.46
+},
+{
+"w": "Auf",
+"s": 28.62,
+"e": 28.78
+},
+{
+"w": "Platz",
+"s": 28.86,
+"e": 29.26
+},
+{
+"w": "zwei:",
+"s": 29.341,
+"e": 29.74
+},
+{
+"w": "Wiedergutmachung",
+"s": 29.9,
+"e": 30.78
+},
+{
+"w": "anbieten.",
+"s": 30.86,
+"e": 31.501
+},
+{
+"w": "Am",
+"s": 31.656,
+"e": 31.776
+},
+{
+"w": "wenigsten",
+"s": 31.976,
+"e": 32.456
+},
+{
+"w": "wichtig:",
+"s": 32.536,
+"e": 33.016
+},
+{
+"w": "um",
+"s": 33.096,
+"e": 33.216
+},
+{
+"w": "Vergebung",
+"s": 33.336,
+"e": 33.816
+},
+{
+"w": "bitten.",
+"s": 33.976,
+"e": 34.456
+},
+{
+"w": "Und",
+"s": 34.536,
+"e": 34.656
+},
+{
+"w": "je",
+"s": 34.776,
+"e": 34.896
+},
+{
+"w": "mehr",
+"s": 35.016,
+"e": 35.136
+},
+{
+"w": "Bausteine,",
+"s": 35.256,
+"e": 35.976
+},
+{
+"w": "desto",
+"s": 35.976,
+"e": 36.216
+},
+{
+"w": "besser",
+"s": 36.376,
+"e": 36.616
+},
+{
+"w": "wirkte",
+"s": 36.696,
+"e": 36.936
+},
+{
+"w": "die",
+"s": 37.096,
+"e": 37.216
+},
+{
+"w": "Entschuldigung.",
+"s": 37.256,
+"e": 37.976
+},
+{
+"w": "Fällt",
+"s": 38.136,
+"e": 38.456
+},
+{
+"w": "dir",
+"s": 38.536,
+"e": 38.656
+},
+{
+"w": "etwas",
+"s": 38.696,
+"e": 38.816
+},
+{
+"w": "auf?",
+"s": 39.016,
+"e": 39.256
+},
+{
+"w": "Das",
+"s": 39.416,
+"e": 39.536
+},
+{
+"w": "reflexhafte",
+"s": 39.656,
+"e": 40.376
+},
+{
+"w": "Sorry",
+"s": 40.696,
+"e": 41.016
+},
+{
+"w": "hat",
+"s": 41.336,
+"e": 41.456
+},
+{
+"w": "keinen",
+"s": 41.576,
+"e": 41.816
+},
+{
+"w": "einzigen",
+"s": 41.896,
+"e": 42.296
+},
+{
+"w": "dieser",
+"s": 42.376,
+"e": 42.496
+},
+{
+"w": "Bausteine.",
+"s": 42.616,
+"e": 43.416
+},
+{
+"w": "Was",
+"s": 43.533,
+"e": 43.653
+},
+{
+"w": "heißt",
+"s": 43.933,
+"e": 44.253
+},
+{
+"w": "das",
+"s": 44.253,
+"e": 44.373
+},
+{
+"w": "für",
+"s": 44.413,
+"e": 44.533
+},
+{
+"w": "dich?",
+"s": 44.573,
+"e": 44.973
+},
+{
+"w": "Drei",
+"s": 45.133,
+"e": 45.373
+},
+{
+"w": "Schritte,",
+"s": 45.453,
+"e": 45.933
+},
+{
+"w": "die",
+"s": 46.013,
+"e": 46.133
+},
+{
+"w": "zur",
+"s": 46.173,
+"e": 46.293
+},
+{
+"w": "Forschung",
+"s": 46.413,
+"e": 46.813
+},
+{
+"w": "passen.",
+"s": 46.893,
+"e": 47.373
+},
+{
+"w": "Erstens:",
+"s": 47.533,
+"e": 47.933
+},
+{
+"w": "Prüf",
+"s": 48.333,
+"e": 48.653
+},
+{
+"w": "die",
+"s": 48.733,
+"e": 48.853
+},
+{
+"w": "Schwelle.",
+"s": 48.893,
+"e": 49.453
+},
+{
+"w": "Bevor",
+"s": 49.533,
+"e": 49.773
+},
+{
+"w": "du",
+"s": 49.933,
+"e": 50.053
+},
+{
+"w": "Sorry",
+"s": 50.173,
+"e": 50.573
+},
+{
+"w": "sagst,",
+"s": 50.653,
+"e": 51.053
+},
+{
+"w": "frag",
+"s": 51.133,
+"e": 51.453
+},
+{
+"w": "dich",
+"s": 51.533,
+"e": 51.693
+},
+{
+"w": "kurz:",
+"s": 51.773,
+"e": 52.173
+},
+{
+"w": "Habe",
+"s": 52.333,
+"e": 52.453
+},
+{
+"w": "ich",
+"s": 52.653,
+"e": 52.773
+},
+{
+"w": "wirklich",
+"s": 52.893,
+"e": 53.013
+},
+{
+"w": "jemandem",
+"s": 53.133,
+"e": 53.613
+},
+{
+"w": "geschadet?",
+"s": 53.693,
+"e": 54.493
+},
+{
+"w": "Zweitens:",
+"s": 54.653,
+"e": 55.133
+},
+{
+"w": "Wenn",
+"s": 55.533,
+"e": 55.653
+},
+{
+"w": "nicht,",
+"s": 55.773,
+"e": 56.173
+},
+{
+"w": "sag",
+"s": 56.253,
+"e": 56.373
+},
+{
+"w": "Danke.",
+"s": 56.573,
+"e": 57.053
+},
+{
+"w": "Danke",
+"s": 57.288,
+"e": 57.688
+},
+{
+"w": "fürs",
+"s": 57.768,
+"e": 58.008
+},
+{
+"w": "Warten.",
+"s": 58.008,
+"e": 58.568
+},
+{
+"w": "Danke",
+"s": 58.648,
+"e": 58.888
+},
+{
+"w": "fürs",
+"s": 58.968,
+"e": 59.208
+},
+{
+"w": "Zuhören.",
+"s": 59.288,
+"e": 60.088
+},
+{
+"w": "Drittens:",
+"s": 60.248,
+"e": 60.648
+},
+{
+"w": "Wenn",
+"s": 61.128,
+"e": 61.248
+},
+{
+"w": "ja,",
+"s": 61.448,
+"e": 61.768
+},
+{
+"w": "entschuldige",
+"s": 61.848,
+"e": 62.488
+},
+{
+"w": "dich",
+"s": 62.648,
+"e": 62.808
+},
+{
+"w": "richtig.",
+"s": 62.888,
+"e": 63.448
+},
+{
+"w": "Mit",
+"s": 63.528,
+"e": 63.648
+},
+{
+"w": "Verantwortung",
+"s": 63.768,
+"e": 64.488
+},
+{
+"w": "und",
+"s": 64.648,
+"e": 64.768
+},
+{
+"w": "mit",
+"s": 64.808,
+"e": 64.928
+},
+{
+"w": "einem",
+"s": 65.048,
+"e": 65.168
+},
+{
+"w": "Angebot,",
+"s": 65.288,
+"e": 65.688
+},
+{
+"w": "es",
+"s": 65.848,
+"e": 65.968
+},
+{
+"w": "wiedergutzumachen.",
+"s": 66.008,
+"e": 67.048
+},
+{
+"w": "Ein",
+"s": 67.128,
+"e": 67.248
+},
+{
+"w": "ehrliches",
+"s": 67.368,
+"e": 67.848
+},
+{
+"w": "Sorry",
+"s": 68.008,
+"e": 68.328
+},
+{
+"w": "ist",
+"s": 68.408,
+"e": 68.528
+},
+{
+"w": "mehr",
+"s": 68.648,
+"e": 68.768
+},
+{
+"w": "wert",
+"s": 68.888,
+"e": 69.128
+},
+{
+"w": "als",
+"s": 69.288,
+"e": 69.408
+},
+{
+"w": "zwanzig,",
+"s": 69.528,
+"e": 70.088
+},
+{
+"w": "die",
+"s": 70.168,
+"e": 70.288
+},
+{
+"w": "keiner",
+"s": 70.328,
+"e": 70.568
+},
+{
+"w": "mehr",
+"s": 70.648,
+"e": 70.768
+},
+{
+"w": "hört.",
+"s": 70.888,
+"e": 71.368
+},
+{
+"w": "Und",
+"s": 71.448,
+"e": 71.568
+},
+{
+"w": "noch",
+"s": 71.688,
+"e": 71.808
+},
+{
+"w": "ein",
+"s": 71.928,
+"e": 72.048
+},
+{
+"w": "Hinweis:",
+"s": 72.088,
+"e": 72.728
+},
+{
+"w": "Wenn",
+"s": 72.837,
+"e": 72.957
+},
+{
+"w": "hinter",
+"s": 73.077,
+"e": 73.317
+},
+{
+"w": "deinen",
+"s": 73.397,
+"e": 73.637
+},
+{
+"w": "Entschuldigungen",
+"s": 73.717,
+"e": 74.437
+},
+{
+"w": "ständige",
+"s": 74.597,
+"e": 74.997
+},
+{
+"w": "Angst",
+"s": 75.077,
+"e": 75.317
+},
+{
+"w": "steckt,",
+"s": 75.397,
+"e": 75.797
+},
+{
+"w": "anderen",
+"s": 75.877,
+"e": 75.997
+},
+{
+"w": "zur",
+"s": 76.277,
+"e": 76.397
+},
+{
+"w": "Last",
+"s": 76.437,
+"e": 76.677
+},
+{
+"w": "zu",
+"s": 76.757,
+"e": 76.877
+},
+{
+"w": "fallen,",
+"s": 76.917,
+"e": 77.397
+},
+{
+"w": "sprich",
+"s": 77.557,
+"e": 77.957
+},
+{
+"w": "mit",
+"s": 78.037,
+"e": 78.157
+},
+{
+"w": "einer",
+"s": 78.197,
+"e": 78.317
+},
+{
+"w": "Ärztin,",
+"s": 78.437,
+"e": 78.997
+},
+{
+"w": "einem",
+"s": 79.157,
+"e": 79.277
+},
+{
+"w": "Arzt",
+"s": 79.397,
+"e": 79.717
+},
+{
+"w": "oder",
+"s": 79.877,
+"e": 79.997
+},
+{
+"w": "einer",
+"s": 80.117,
+"e": 80.237
+},
+{
+"w": "Psychotherapeutin.",
+"s": 80.357,
+"e": 81.717
+},
+{
+"w": "Das",
+"s": 81.797,
+"e": 81.917
+},
+{
+"w": "ist",
+"s": 82.037,
+"e": 82.157
+},
+{
+"w": "kein",
+"s": 82.197,
+"e": 82.437
+},
+{
+"w": "Zeichen",
+"s": 82.517,
+"e": 82.837
+},
+{
+"w": "von",
+"s": 82.917,
+"e": 83.037
+},
+{
+"w": "Schwäche.",
+"s": 83.077,
+"e": 83.637
+}
+],
+"dur": 83.68,
+"recognized": "Eine Studie aus dem Jahr 2016, Ohio State University. Roy LeVicke und sein Team lassen 755 Menschen Entschuldigungen bewerten. Sie testen sechs Bausteine. Bedauern zeigen, erklären, was schief ging, Verantwortung übernehmen, versprechen, dass es nicht wieder passiert, Wiedergutmachung anbieten, Und um Vergebung bitten. Der wichtigste Baustein: Verantwortung übernehmen. Also klar sagen, das war mein Fehler. Auf Platz 2, Wiedergutmachung anbieten. Am wenigsten wichtig, um Vergebung bitten. Und je mehr Bausteine, desto besser wirkte die Entschuldigung. Fällt dir etwas auf? Das reflexhafte Sorry hat keinen einzigen dieser Bausteine. Was heißt das für dich? Drei Schritte, die zur Forschung passen. 1. Prüf die Schwelle. Bevor du Sorry sagst, frag dich kurz, habe ich wirklich jemandem geschadet? 2. Wenn nicht, sag Danke. Danke fürs Warten, danke fürs Zuhören. 3. Wenn ja, entschuldige dich richtig, mit Verantwortung und mit einem Angebot es wieder gut zu machen. Ein ehrliches Sorry ist mehr wert als 20, die keiner mehr hört. Und noch ein Hinweis. Wenn hinter deinen Entschuldigungen ständige Angst steckt, anderen zur Last zu fallen, sprich mit einer Ärztin, einem Arzt oder einer Psychotherapeutin. Das ist kein Zeichen von Schwäche."
+}
