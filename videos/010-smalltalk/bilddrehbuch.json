@@ -1,0 +1,2768 @@
+[
+ {
+  "satz": "Montagmorgen, Kaffeeküche.",
+  "sek": 2.4,
+  "zeigt": "Kaffeeküche: Arbeitsplatte, Kaffeemaschine, die Hauptfigur mit Becher; Kalenderblatt MONTAG",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Deine Kollegin kommt rein.",
+  "sek": 1.68,
+  "zeigt": "Eine Kollegin läuft von rechts herein",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und, wie war dein Wochenende?",
+  "sek": 2.08,
+  "zeigt": "Sprechblase der Kollegin: WIE WAR DEIN WOCHENENDE?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Gut. Und deins?",
+  "sek": 1.6,
+  "zeigt": "Sprechblase der Hauptfigur: GUT. UND DEINS?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Auch gut.",
+  "sek": 1.04,
+  "zeigt": "Kleine Sprechblase der Kollegin: AUCH GUT.",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Dann redet ihr über das Wetter. Und dann:",
+  "sek": 3.36,
+  "zeigt": "Zwischen beiden erscheint ein Wetter-Symbol (Sonne mit Wolke)",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Stille.",
+  "sek": 1.27,
+  "zeigt": "Grau geschrieben: STILLE … – beide schauen in ihren Becher",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Dabei geht dir gerade etwas ganz anderes durch den Kopf.",
+  "sek": 3.36,
+  "zeigt": "Kamera fährt: über der Hauptfigur wächst eine große Gedankenblase",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:was",
+  "kapitel": 0
+ },
+ {
+  "satz": "Etwas, das dich wirklich beschäftigt.",
+  "sek": 2.72,
+  "zeigt": "In der Gedankenblase: ein Weg, ein Herz, ein Stern – was sie wirklich bewegt",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Aber du sagst es nicht.",
+  "sek": 2.08,
+  "zeigt": "Vor ihrem Mund eine leere Sprechblase, rot durchgekreuzt",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Kennst du das?",
+  "sek": 1.44,
+  "zeigt": "Kamera fährt: die Hauptfigur zuckt mit den Schultern, um sie herum viele kleine Wetter-Symbole",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Viele Menschen sagen, dass sie Smalltalk nicht mögen.",
+  "sek": 3.2,
+  "zeigt": "Darunter eine Reihe kleiner Figuren, rote Zeile: SMALLTALK? MAG ICH NICHT.",
+  "animation": "100 Figuren",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und trotzdem bleiben wir beim Wetter hängen.",
+  "sek": 2.48,
+  "zeigt": "Ein Seil spannt sich vom Fuß der Hauptfigur zu einer großen Wetter-Wolke: FESTGEHALTEN",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Warum eigentlich?",
+  "sek": 1.76,
+  "zeigt": "Kamera fährt: ein Kopf im Profil, darin ein großes rotes Fragezeichen",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:warum",
+  "kapitel": 0
+ },
+ {
+  "satz": "Forscher haben genau das getestet.",
+  "sek": 2.48,
+  "zeigt": "Drei Studien-Karteikarten werden angeheftet: GETESTET",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Mit Fremden, mit Führungskräften, mit Pendlern im Zug.",
+  "sek": 4.0,
+  "zeigt": "Unter den Karten: zwei Fremde, eine Führungskraft mit Krawatte, ein kleiner Zug",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "person"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und sie haben einen Denkfehler gefunden, der uns beim Wetter festhalten kann.",
+  "sek": 4.8,
+  "zeigt": "Kamera fährt: eine abgedeckte Karte DENKFEHLER: ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:denkfehler",
+  "kapitel": 0
+ },
+ {
+  "satz": "Am Ende dieses Videos kennst du diesen Denkfehler.",
+  "sek": 3.23,
+  "zeigt": "Darüber: AM ENDE WEISST DU …",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Und eine einfache Frage, mit der du aus dem Wetter-Gespräch herauskommst. [1 Frage]",
+  "sek": 5.06,
+  "zeigt": "Zweite abgedeckte Karte: 1 FRAGE: ???",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:frage",
+  "kapitel": 0
+ },
+ {
+  "satz": "(Kapitelkarte) Worte ohne Inhalt",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 1: Nummer im Kreis, Titel „Worte ohne Inhalt“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Fangen wir mit einer Reise an.",
+  "sek": 1.84,
+  "zeigt": "Meer mit Wellen, eine Insel mit Palme wird gezeichnet",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Der Anthropologe Bronisław Malinowski lebt jahrelang auf den",
+  "sek": 3.52,
+  "zeigt": "Ein Forscher-Strichmännchen mit Notizblock steht auf der Insel: MALINOWSKI",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Trobriand-Inseln, vor der Küste von Neuguinea.",
+  "sek": 3.57,
+  "zeigt": "Rote Ortsmarke: TROBRIAND-INSELN, vor Neuguinea",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Er beobachtet, wie Menschen miteinander reden.",
+  "sek": 2.64,
+  "zeigt": "Ein großes Auge, darunter zwei Figuren im Gespräch",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Und ihm fällt etwas auf, das wir alle kennen.",
+  "sek": 3.04,
+  "zeigt": "Eine Glühbirne leuchtet über dem Forscher auf",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:was",
+  "kapitel": 1
+ },
+ {
+  "satz": "Vieles, was Menschen sagen, enthält gar keine neue Information.",
+  "sek": 4.16,
+  "zeigt": "Kamera fährt: rot geschrieben KEINE NEUE INFORMATION",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Grüße.",
+  "sek": 0.88,
+  "zeigt": "Erste Sprechblase links erscheint: HALLO!",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Bemerkungen über das Offensichtliche.",
+  "sek": 2.32,
+  "zeigt": "Zweite Sprechblase: HEUTE IST'S KALT, HM?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Fragen, deren Antwort alle schon kennen.",
+  "sek": 3.15,
+  "zeigt": "Dritte Sprechblase: NA, ALLES GUT?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Im Jahr neunzehnhundertdreiundzwanzig gibt er dem einen Namen. [1923]",
+  "sek": 3.84,
+  "zeigt": "Kamera fährt: Karteikarte 1923 · Malinowski · neuer Begriff",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Phatische Kommunikation.",
+  "sek": 2.24,
+  "zeigt": "Groß in Handschrift: PHATISCHE KOMMUNIKATION, rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Gemeint sind Worte, die nicht informieren sollen, sondern verbinden.",
+  "sek": 4.32,
+  "zeigt": "Notizzettel LEERES GEREDE? dreht sich um: Rückseite rot WORTE, DIE VERBINDEN",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:verbinden",
+  "kapitel": 1
+ },
+ {
+  "satz": "Wenn du sagst: Schönes Wetter heute,",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt: die Hauptfigur sagt SCHÖNES WETTER HEUTE!, daneben eine Sonne",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "dann willst du niemandem das Wetter erklären.",
+  "sek": 2.43,
+  "zeigt": "Darunter: WETTERBERICHT – rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Du sagst eigentlich: Ich sehe dich.",
+  "sek": 2.64,
+  "zeigt": "Hinter der ersten Sprechblase erscheint eine zweite, rot: ICH SEHE DICH.",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Ich bin dir freundlich gesinnt.",
+  "sek": 2.4,
+  "zeigt": "Ein rotes Herz neben der Sprechblase: FREUNDLICH GESINNT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Smalltalk ist also kein Fehler.",
+  "sek": 2.16,
+  "zeigt": "Kamera fährt: SMALLTALK = KEIN FEHLER, roter Haken",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Er ist ein soziales Werkzeug.",
+  "sek": 2.08,
+  "zeigt": "Ein Schraubenschlüssel wird gezeichnet: SOZIALES WERKZEUG",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Eine Art Händedruck aus Worten.",
+  "sek": 2.24,
+  "zeigt": "Zwei Arme reichen sich die Hand: HÄNDEDRUCK AUS WORTEN",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Er baut eine Brücke zum anderen. ...",
+  "sek": 2.68,
+  "zeigt": "Darunter wird eine Brücke zwischen zwei Figuren gezeichnet",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "Aber was passiert, wenn wir nie über diese Brücke gehen?",
+  "sek": 3.68,
+  "zeigt": "Auf der Brücke ein großes rotes Fragezeichen: NIE DRÜBERGEHEN?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:bruecke",
+  "kapitel": 1
+ },
+ {
+  "satz": "Wenn ein Gespräch beim Wetter anfängt und auch beim Wetter aufhört?",
+  "sek": 4.85,
+  "zeigt": "An beiden Enden der Brücke ein Wetter-Symbol: ANFANG = WETTER, ENDE = WETTER",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1
+ },
+ {
+  "satz": "(Kapitelkarte) Das Mikrofon in der Tasche",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 2: Nummer im Kreis, Titel „Das Mikrofon in der Tasche“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausendzehn. [2010]",
+  "sek": 2.72,
+  "zeigt": "Karteikarte: 2010 · Texas, USA · 79 Studierende",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Ein Team um",
+  "sek": 0.8,
+  "zeigt": "Die Hauptfigur bekommt ein kleines Aufnahmegerät in die Hand gedrückt",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Matthias Mehl von der University of Arizona gibt neunundsiebzig Studierenden in Texas",
+  "sek": 5.28,
+  "zeigt": "Unter der Karteikarte grau: MATTHIAS MEHL U. A., University of Arizona",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "ein kleines Aufnahmegerät mit.",
+  "sek": 1.93,
+  "zeigt": "Das Aufnahmegerät landet in der Hand der Hauptfigur, roter Punkt blinkt",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Vier Tage lang schaltet es sich [4 Tage]",
+  "sek": 1.92,
+  "zeigt": "Kalender mit 4 roten Kreuzen: 4 TAGE",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "alle zwölfeinhalb Minuten ein. [12,5 Min.]",
+  "sek": 2.16,
+  "zeigt": "Eine Uhr, ein Tortenstück wird rot: ALLE 12,5 MIN.",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Für dreißig Sekunden nimmt es auf, was gerade um die Person herum passiert. [30 Sek.]",
+  "sek": 4.88,
+  "zeigt": "Rekorder mit rotem Punkt: REC 30 SEK.",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "So entstehen über zwanzigtausend kleine Tonschnipsel aus dem echten Alltag. [20.000]",
+  "sek": 5.44,
+  "zeigt": "Viele kleine Tonwellen füllen das Board, Zähler läuft auf ÜBER 20.000",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Das Team hört zu und sortiert: Ist das Smalltalk?",
+  "sek": 3.77,
+  "zeigt": "Kamera fährt: eine Figur mit Kopfhörern sortiert in zwei Kisten: SMALLTALK | TIEFGANG",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Oder ein Gespräch mit echtem Inhalt?",
+  "sek": 2.56,
+  "zeigt": "Zweite Kiste TIEFGANG erscheint",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Dann vergleichen sie das mit dem Wohlbefinden der Studierenden.",
+  "sek": 3.92,
+  "zeigt": "Ein Regler WOHLBEFINDEN wird über den Kisten gezeichnet",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Bei den glücklichsten Teilnehmenden war nur etwa jedes zehnte Gespräch Smalltalk. [10,2 %]",
+  "sek": 5.44,
+  "zeigt": "Schraffur-Balken: Smalltalk-Anteil 10,2 % bei den Glücklichsten, 28,3 % bei den Unglücklichsten",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Bei den unglücklichsten mehr als jedes vierte. [28,3 %]",
+  "sek": 3.58,
+  "zeigt": "Der zweite Balken DIE UNGLÜCKLICHSTEN 28,3 % wächst deutlich höher",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Und Gespräche mit Tiefgang? Bei den Glücklichsten fast die Hälfte. [46 %]",
+  "sek": 4.4,
+  "zeigt": "Kamera fährt: handgezeichnetes Diagramm TIEFGANG – zwei Balken wachsen: 46 % und 22 %",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Bei den Unglücklichsten nur etwa jedes fünfte. ... [22 %]",
+  "sek": 3.68,
+  "zeigt": "Der zweite Balken UNGLÜCKLICH: 22 % wächst, nur halb so hoch",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Klingt eindeutig.",
+  "sek": 1.83,
+  "zeigt": "Daneben: EINDEUTIG? – ein Fragezeichen dahinter",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:eindeutig",
+  "kapitel": 2
+ },
+ {
+  "satz": "Ist es aber nicht ganz.",
+  "sek": 2.08,
+  "zeigt": "Rot darunter: NICHT GANZ",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Acht Jahre später prüft ein Team um Anne Milek das noch einmal. [486]",
+  "sek": 4.88,
+  "zeigt": "Studien-Stapel: MEHL U. A. 2010 (79) und MILEK U. A. 2018 (486), Frage MACHT SMALLTALK UNGLÜCKLICH?",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Diesmal mit vierhundertsechsundachtzig Menschen aus vier Studien, [486]",
+  "sek": 4.16,
+  "zeigt": "Die zweite Karte MILEK U. A. 2018 · 486 PERS. erscheint im Stapel",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "darunter die Studierenden von damals.",
+  "sek": 2.71,
+  "zeigt": "Die zweite Karte MILEK 2018 legt sich auf die erste",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Wer mehr tiefe Gespräche führte, war im Schnitt zufriedener.",
+  "sek": 4.56,
+  "zeigt": "Kamera fährt: Kurve TIEFE GESPRÄCHE – ZUFRIEDENHEIT steigt leicht an",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Aber Smalltalk hing gar nicht mit dem Glück zusammen. Weder in die eine noch in die andere Richtung.",
+  "sek": 6.37,
+  "zeigt": "Zweites Diagramm SMALLTALK: die Linie bleibt flach – KEIN ZUSAMMENHANG",
+  "animation": "Handgezeichnetes Diagramm",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Und wichtig: Das ist ein Zusammenhang, kein Beweis.",
+  "sek": 4.32,
+  "zeigt": "Darunter groß: ZUSAMMENHANG ≠ BEWEIS – das Wort BEWEIS rot durchgestrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Vielleicht führen glückliche Menschen einfach mehr tiefe Gespräche. ...",
+  "sek": 4.8,
+  "zeigt": "Pfeil in umgekehrter Richtung: GLÜCKLICH → MEHR TIEFE GESPRÄCHE?",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "Trotzdem bleibt eine Frage: Wenn uns tiefe Gespräche so guttun,",
+  "sek": 4.96,
+  "zeigt": "Kamera fährt: das Hook-Bild kehrt zurück – Kaffeeküche, darüber WARUM NICHT MEHR DAVON?",
+  "animation": "Board-Panorama",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:warum",
+  "kapitel": 2
+ },
+ {
+  "satz": "warum führen wir dann nicht mehr davon?",
+  "sek": 2.79,
+  "zeigt": "Über der Kaffeeküche rot: WARUM NICHT MEHR DAVON?",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2
+ },
+ {
+  "satz": "(Kapitelkarte) Zehn Minuten mit Fremden",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 3: Nummer im Kreis, Titel „Zehn Minuten mit Fremden“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Genau das wollten Michael Kardas, Amit Kumar und Nicholas Epley herausfinden. [2022]",
+  "sek": 5.36,
+  "zeigt": "Karteikarte: 2022 · USA · Kardas, Kumar & Epley",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Ihre Studie erschien im Jahr zweitausendzweiundzwanzig.",
+  "sek": 2.98,
+  "zeigt": "Auf der Karteikarte wird das Jahr 2022 rot unterstrichen",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Zwölf Experimente mit über tausendachthundert Menschen, alle in den USA. [1.800]",
+  "sek": 6.02,
+  "zeigt": "Zahl zählt in Handschrift hoch: 1.800+ MENSCHEN, rot eingekreist, IN 12 EXPERIMENTEN",
+  "animation": "Zahl rot eingekreist (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Das erste Experiment spielt auf einer Konferenz.",
+  "sek": 3.2,
+  "zeigt": "Rednerpult und Schild KONFERENZ",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Fünfzig Führungskräfte aus der Finanzbranche werden zu Paaren eingeteilt. [50]",
+  "sek": 4.88,
+  "zeigt": "Kamera fährt: 50 kleine Figuren (Finanzbranche), sie stellen sich zu Paaren auf",
+  "animation": "100 Figuren",
+  "inhalt": [
+   "zahl",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Jedes Paar bekommt vier Fragen. [4 Fragen]",
+  "sek": 2.24,
+  "zeigt": "Rechts vier Fragekarten werden gestapelt: 4 FRAGEN",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Und die haben es in sich.",
+  "sek": 1.58,
+  "zeigt": "Ein rotes Ausrufezeichen auf dem Kartenstapel",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Zum Beispiel: Wofür bist du in deinem Leben am dankbarsten?",
+  "sek": 4.4,
+  "zeigt": "Kamera fährt: Karte 1: WOFÜR BIST DU AM DANKBARSTEN?",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Oder: Beschreib einen Moment, in dem du vor einem anderen Menschen geweint hast.",
+  "sek": 5.33,
+  "zeigt": "Karte 2: WANN HAST DU VOR JEMANDEM GEWEINT? – daneben eine Träne",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Zehn Minuten Zeit. [10 Min.]",
+  "sek": 1.68,
+  "zeigt": "Eine Stoppuhr wird gezeichnet: 10 MIN.",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Vorher sollen alle schätzen: Wie unangenehm wird das?",
+  "sek": 3.76,
+  "zeigt": "Zwei Figuren mit Denkblasen: UNANGENEHM? und VERBUNDEN?",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:vorhersage",
+  "kapitel": 3
+ },
+ {
+  "satz": "Wie verbunden werde ich mich fühlen?",
+  "sek": 2.48,
+  "zeigt": "Zweite Denkblase VERBUNDEN? erscheint",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Jetzt du: Stell dir vor, ein Fremder stellt dir die Frage mit dem Weinen.",
+  "sek": 4.96,
+  "zeigt": "Kamera fährt: die Hauptfigur vor einer großen Skala 0–10, Frage WIE UNANGENEHM WÄRE DAS FÜR DICH?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:deinezahl",
+  "kapitel": 3
+ },
+ {
+  "satz": "Wie unangenehm wäre das, auf einer Skala von null bis zehn?",
+  "sek": 3.99,
+  "zeigt": "Die Skala 0–10 wird unter der Frage gezogen",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Halte deine Zahl fest.",
+  "sek": 2.16,
+  "zeigt": "Unter der Skala rot: DEINE ZAHL?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Drei. Zwei. Eins. ... [3-2-1]",
+  "sek": 3.68,
+  "zeigt": "Countdown in Handschrift: 3 – 2 – 1",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Das Ergebnis: Die Gespräche waren weniger unangenehm, als die Leute erwartet hatten.",
+  "sek": 5.84,
+  "zeigt": "Kamera fährt: dieselben zwei Figuren, jetzt lächelnd: WENIGER UNANGENEHM ALS ERWARTET",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:vorhersage",
+  "kapitel": 3
+ },
+ {
+  "satz": "Und sie fühlten sich ihrem Gegenüber verbundener als gedacht.",
+  "sek": 4.08,
+  "zeigt": "Eine dicke Linie verbindet beide, darüber ein Herz: VERBUNDENER ALS GEDACHT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Erfahrene Manager, Menschen, die beruflich ständig reden, lagen mit ihrer Vorhersage daneben.",
+  "sek": 6.24,
+  "zeigt": "Eine Figur mit Krawatte, Denkblase DAS WIRD PEINLICH – rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3
+ },
+ {
+  "satz": "Aber vielleicht ist ja jedes Gespräch mit Fremden besser als gedacht? Auch das über das Wetter?",
+  "sek": 6.22,
+  "zeigt": "Neben der Figur ein Wetter-Symbol mit Fragezeichen: AUCH DAS WETTER-GESPRÄCH?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:flach",
+  "kapitel": 3
+ },
+ {
+  "satz": "(Kapitelkarte) Wetter gegen Tränen",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 4: Nummer im Kreis, Titel „Wetter gegen Tränen“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Genau das prüft das Team als Nächstes. Hundertachtundsiebzig Masterstudierende, [178]",
+  "sek": 4.96,
+  "zeigt": "Karteikarte: 2022 · Experiment 2 · 178 Masterstudierende",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "wieder zehn Minuten, wieder Fremde. [10 Min.]",
+  "sek": 2.4,
+  "zeigt": "Stoppuhr: wieder 10 MIN.",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Die Hälfte der Paare bekommt flache Fragen.",
+  "sek": 2.56,
+  "zeigt": "Kamera fährt: das Board teilt sich: links FLACH, rechts TIEF",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Über Halloween, über Schlafgewohnheiten, über Fernsehserien.",
+  "sek": 4.24,
+  "zeigt": "Links: ein Kürbis, ein ZZZ, ein Fernseher",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Die andere Hälfte bekommt die tiefen Fragen.",
+  "sek": 2.57,
+  "zeigt": "Rechts: eine Träne und ein Herz",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Und wieder schätzen alle vorher, wie es wird.",
+  "sek": 2.96,
+  "zeigt": "Auf beiden Seiten eine Figur mit Denkblase VORHERSAGE?",
+  "animation": "Innerer Regler",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "In beiden Gruppen lief das Gespräch besser als erwartet.",
+  "sek": 3.44,
+  "zeigt": "Auf beiden Seiten ein roter Haken: BESSER ALS ERWARTET",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Aber bei den tiefen Fragen hatten die Leute die Peinlichkeit viel stärker überschätzt. ...",
+  "sek": 5.32,
+  "zeigt": "Notizzettel TOTAL PEINLICH? dreht sich um: Rückseite rot VIEL WENIGER PEINLICH ALS ERWARTET",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Dann ein noch direkterer Test. [120]",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt: neue Karteikarte: Experiment 6b · 120 Menschen",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Hundertzwanzig Menschen führen gleich zwei Gespräche, mit zwei verschiedenen Fremden. [120]",
+  "sek": 5.2,
+  "zeigt": "Die Karte 120 MENSCHEN · 2 GESPRÄCHE wird angeheftet",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Eins flach, eins tief.",
+  "sek": 2.47,
+  "zeigt": "Die Hauptfigur in der Mitte, links ein Fremder mit Wetter-Symbol, rechts einer mit Herz",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Vorher fragt das Team: Welches Gespräch wird dir besser gefallen?",
+  "sek": 4.4,
+  "zeigt": "Gedankenwolken-Ablauf: VORHER LIEBER FLACH → 2 GESPRÄCHE → NACHHER LIEBER TIEF",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:welches",
+  "kapitel": 4
+ },
+ {
+  "satz": "Im Schnitt tippen die Leute auf das flache.",
+  "sek": 2.86,
+  "zeigt": "Das Paket wandert zur zweiten Wolke 2 GESPRÄCHE",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Nach den Gesprächen dreht sich das Bild.",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt: eine Waage, erst schwer auf FLACH, dann kippt sie zu TIEF",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:welches",
+  "kapitel": 4
+ },
+ {
+  "satz": "Jetzt gefällt ihnen im Schnitt das tiefe Gespräch besser. ...",
+  "sek": 3.6,
+  "zeigt": "Die Waage kippt deutlich auf die Seite TIEF",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Die Leute wollten also eigentlich tiefe Gespräche.",
+  "sek": 3.12,
+  "zeigt": "Kamera fährt: die Hauptfigur lächelt, über ihr ein Herz",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Sie haben es nur vorher nicht geglaubt.",
+  "sek": 2.4,
+  "zeigt": "Daneben: DAS WIRD SCHÖN – mit grauem Fragezeichen: vorher nicht geglaubt",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "Und das bringt uns zur entscheidenden Frage:",
+  "sek": 2.88,
+  "zeigt": "Kopf im Profil, eine rote Lupe sucht darin: WO SITZT DER FEHLER?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:fehler",
+  "kapitel": 4
+ },
+ {
+  "satz": "Wo genau sitzt der Fehler in unserem Kopf?",
+  "sek": 3.47,
+  "zeigt": "Eine rote Lupe gleitet über den Kopf: WO SITZT DER FEHLER?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4
+ },
+ {
+  "satz": "(Kapitelkarte) Der Fehler im Kopf",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 5: Nummer im Kreis, Titel „Der Fehler im Kopf“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Die Antwort steckt in einer Schätzung, bei der wir im Schnitt danebenliegen.",
+  "sek": 3.76,
+  "zeigt": "Die abgedeckte Karte aus dem Hook: DENKFEHLER: ??? – darunter EINE SCHÄTZUNG",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "In einem weiteren Experiment, bei einer Einführungsveranstaltung für Masterstudierende, [2022]",
+  "sek": 4.96,
+  "zeigt": "Karteikarte: 2022 · Einführung Master · Experiment 4a",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "sollten die Teilnehmenden zwei Dinge vorhersagen.",
+  "sek": 3.03,
+  "zeigt": "Unter der Karteikarte: 2 VORHERSAGEN – zwei Kästchen werden gezeichnet",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Erstens: Wie wichtig werden mir meine eigenen Antworten sein?",
+  "sek": 4.24,
+  "zeigt": "Kamera fährt: Hauptfigur mit Denkblase MEINE ANTWORTEN: WICHTIG!",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Zweitens: Wie sehr wird sich mein Gegenüber für meine Antworten interessieren?",
+  "sek": 4.96,
+  "zeigt": "Gegenüber eine zweite Figur, Denkblase: UND SIE? INTERESSIERT?",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Bei den tiefen Fragen lagen sie bei sich selbst bei etwa siebeneinhalb, [7,53]",
+  "sek": 4.0,
+  "zeigt": "Schraffur-Balken: EIGENE ANTWORTEN WICHTIG 7,53 vs. INTERESSE DES GEGENÜBERS 6,07",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "auf einer Skala von null bis zehn.",
+  "sek": 2.08,
+  "zeigt": "Unter den Balken erscheint die Skala 0–10",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Beim Gegenüber nur bei etwa sechs. [6,07]",
+  "sek": 2.56,
+  "zeigt": "Der zweite Balken INTERESSE DES GEGENÜBERS 6,07 bleibt niedriger, rot",
+  "animation": "Schraffur-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Was mich bewegt, denken wir, das langweilt den anderen bestimmt.",
+  "sek": 3.92,
+  "zeigt": "Kamera fährt: Zoom in eine Gedankenblase: DEN LANGWEILE ICH BESTIMMT.",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und genau das stimmte nicht.",
+  "sek": 1.76,
+  "zeigt": "Der Satz in der Blase wird rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:langweile",
+  "kapitel": 5
+ },
+ {
+  "satz": "Das Gegenüber interessierte sich mehr als vermutet. ...",
+  "sek": 3.62,
+  "zeigt": "Unter der Blase eine zweite Figur beugt sich interessiert vor, rotes Herz: INTERESSIERT",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Das ist der Denkfehler.",
+  "sek": 1.92,
+  "zeigt": "Kamera fährt: die abgedeckte Karte wird aufgedeckt: DER DENKFEHLER – groß, rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:denkfehler",
+  "kapitel": 5
+ },
+ {
+  "satz": "Wir unterschätzen, wie sehr sich Fremde für uns interessieren.",
+  "sek": 3.44,
+  "zeigt": "Gedankenwolken-Ablauf: DEN LANGWEILE ICH → LIEBER NICHTS TIEFES → WETTER-GESPRÄCH",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und wer glaubt, dass der andere kein Interesse hat, bleibt lieber beim Wetter.",
+  "sek": 4.42,
+  "zeigt": "Unter dem Schlüsselwort: Figur bleibt an einer Wetter-Wolke stehen: BLEIBT BEIM WETTER",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Das Team konnte das sogar umdrehen.",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt: Board teilt sich: FÜRSORGLICH | GLEICHGÜLTIG",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:umdrehen",
+  "kapitel": 5
+ },
+ {
+  "satz": "Wer sich ein Gespräch vorstellte und hörte, das Gegenüber sei ein fürsorglicher Mensch,",
+  "sek": 5.12,
+  "zeigt": "Links: Figur mit Herz, davor wachsen drei tiefe Fragekarten; rechts nur zwei",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "wählte mehr tiefe Fragen aus.",
+  "sek": 2.34,
+  "zeigt": "Vor der fürsorglichen Seite stapeln sich drei rote Fragekarten",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Und wer erfuhr, dass Menschen das Interesse anderer oft unterschätzen,",
+  "sek": 4.16,
+  "zeigt": "Darunter Zettel: MENSCHEN UNTERSCHÄTZEN DAS INTERESSE ANDERER – Pfeil zu MEHR TIEFE FRAGEN",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "wählte tiefere Fragen als jemand, dem man das Gegenteil erzählte. ...",
+  "sek": 4.64,
+  "zeigt": "Neben dem Zettel MENSCHEN UNTERSCHÄTZEN ANDERE wird ein Haken gesetzt",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "Dieser Fehler zeigt sich übrigens nicht erst bei tiefen Fragen.",
+  "sek": 3.76,
+  "zeigt": "Kamera fährt: die Hauptfigur öffnet den Mund, leere Sprechblase ÄHM … HALLO?",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:ersterSatz",
+  "kapitel": 5
+ },
+ {
+  "satz": "Er zeigt sich schon viel früher. Beim allerersten Satz.",
+  "sek": 4.63,
+  "zeigt": "Neben dem Kopf der Hauptfigur kleine Atem-Striche: sie holt Luft",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5
+ },
+ {
+  "satz": "(Kapitelkarte) Die Angst vor dem ersten Satz",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 6: Nummer im Kreis, Titel „Die Angst vor dem ersten Satz“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Eine Studie aus dem Jahr zweitausendvierzehn. [2014]",
+  "sek": 2.96,
+  "zeigt": "Karteikarte: 2014 · Bahnhof bei Chicago · Epley & Schroeder",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Nicholas Epley und Juliana Schroeder sprechen Pendler an einem Bahnhof bei Chicago an.",
+  "sek": 5.04,
+  "zeigt": "Ein Bahnsteig mit Schild BAHNHOF, Pendler warten",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Einige sollen im Zug ein Gespräch mit einem Fremden anfangen.",
+  "sek": 3.28,
+  "zeigt": "Kamera fährt: im Zugwagen zwei Figuren im Gespräch, Sprechblasen",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Andere sollen für sich bleiben.",
+  "sek": 1.81,
+  "zeigt": "Mitte: eine Figur sitzt allein: FÜR SICH",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Eine dritte Gruppe fährt wie immer.",
+  "sek": 2.0,
+  "zeigt": "Rechts: eine Figur fährt wie immer: WIE IMMER",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Andere Pendler sollten vorher schätzen, wie so eine Fahrt wohl wird.",
+  "sek": 3.84,
+  "zeigt": "Kamera fährt: Pendler mit Denkblase: GESPRÄCH = UNANGENEHMER",
+  "animation": "Blick in den Kopf",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:vorhersage",
+  "kapitel": 6
+ },
+ {
+  "satz": "Ihre Vorhersage: Mit Gespräch wird es unangenehmer.",
+  "sek": 3.8,
+  "zeigt": "Rot über der Blase: VORHERSAGE",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Das Ergebnis war genau umgekehrt.",
+  "sek": 2.32,
+  "zeigt": "Rechts dieselben Pendler lächelnd im Gespräch: GENAU UMGEKEHRT",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:vorhersage",
+  "kapitel": 6
+ },
+ {
+  "satz": "Wer redete, hatte im Schnitt eine angenehmere Fahrt als wer für sich blieb.",
+  "sek": 4.0,
+  "zeigt": "Darunter ein roter Haken: ANGENEHMERE FAHRT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Und warum die falsche Vorhersage?",
+  "sek": 2.08,
+  "zeigt": "Großes rotes Fragezeichen zwischen Vorhersage und Ergebnis",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:warum",
+  "kapitel": 6
+ },
+ {
+  "satz": "Die Pendler schätzten, dass nur knapp die Hälfte der anderen überhaupt reden wollte. [46 %]",
+  "sek": 4.24,
+  "zeigt": "Strichmännchen-Raster: 28 von 60 Figuren markiert – GESCHÄTZT: NUR 46 % WOLLEN REDEN",
+  "animation": "Strichmännchen-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Und im echten Versuch? Alle, die jemanden ansprachen",
+  "sek": 3.17,
+  "zeigt": "Kamera fährt: fünf Paare im Zug, alle mit Sprechblasen, jeder bekommt einen Haken",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:warum",
+  "kapitel": 6
+ },
+ {
+  "satz": "und ihren Fragebogen zurückschickten, kamen ins Gespräch.",
+  "sek": 3.2,
+  "zeigt": "Haken erscheinen nacheinander über allen fünf Paaren",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Niemand berichtete, abgewiesen worden zu sein. ... [0]",
+  "sek": 3.2,
+  "zeigt": "Eine große rote 0, eingekreist: ABGEWIESEN",
+  "animation": "Zahl in Handschrift",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Jahre später zeigte ein Team im Großraum London mit über dreihundertachtzig Pendlern [383]",
+  "sek": 4.96,
+  "zeigt": "Kamera fährt: Ortsmarke LONDON, darunter 383 PENDLER",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "dasselbe Muster.",
+  "sek": 1.15,
+  "zeigt": "Neben LONDON: gleiches Muster – ein Gleichheitszeichen",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Und in einer Befragung schätzten Menschen sogar, dass nur etwa ein Viertel der Pendler reden wollte. [1 von 4]",
+  "sek": 5.44,
+  "zeigt": "Vier Figuren, eine davon rot: GESCHÄTZT NUR 1 VON 4",
+  "animation": "100 Figuren",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Das Schwerste war nicht das Gespräch. Es war der Anfang. ...",
+  "sek": 3.97,
+  "zeigt": "Eine hohe Stufe wird gezeichnet: DER ANFANG; die Hauptfigur steht davor",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Kann man diese Angst verlernen?",
+  "sek": 1.84,
+  "zeigt": "Kamera fährt: rotes Fragezeichen über der Hauptfigur: VERLERNEN?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:verlernen",
+  "kapitel": 6
+ },
+ {
+  "satz": "Gillian Sandstrom hat es versucht. [286]",
+  "sek": 2.08,
+  "zeigt": "Karteikarte: 2022 · USA + Großbritannien · 286 Studierende",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Mit einem Spiel. Zweihundertsechsundachtzig Studierende in den USA und in Großbritannien bekamen eine App,",
+  "sek": 6.4,
+  "zeigt": "Neben der Hauptfigur wird ein Handy gezeichnet: SPIEL",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "eine Art Schnitzeljagd. Jeden Tag eine Mission: Finde jemanden mit einem Kaffee in der Hand.",
+  "sek": 5.71,
+  "zeigt": "Gezeichnetes Handy: Missionen FINDE JEMANDEN MIT KAFFEE – AUFFÄLLIGE SCHUHE – SPRICH IHN AN! – ERLEDIGT!",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Oder mit auffälligen Schuhen. Und sprich ihn an.",
+  "sek": 2.8,
+  "zeigt": "Im Handy erscheint die nächste Mission: ODER MIT AUFFÄLLIGEN SCHUHEN",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Am Ende rechneten sie seltener damit, abgewiesen zu werden,",
+  "sek": 3.2,
+  "zeigt": "Auf der Hauptfigur liegt ein Stein ERWARTE ABLEHNUNG – er schrumpft",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "und trauten sich Gespräche eher zu als eine Gruppe, die Fremde nur beobachtete.",
+  "sek": 4.72,
+  "zeigt": "Der Stein ist klein geworden, daneben rot: MEHR ZUTRAUEN",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Und das hielt mindestens eine Woche an. [1 Woche]",
+  "sek": 2.69,
+  "zeigt": "Kalenderblatt: + 1 WOCHE",
+  "animation": "Tagesuhr",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "Aber Moment.",
+  "sek": 0.96,
+  "zeigt": "Ein Wetter-Symbol mit rotem Fragezeichen: SMALLTALK GAR NICHT SO SCHLECHT?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:smalltalk",
+  "kapitel": 6
+ },
+ {
+  "satz": "Wenn schon ein kurzes Gespräch mit Fremden so viel bringt, ist Smalltalk dann vielleicht gar nicht so schlecht?",
+  "sek": 6.21,
+  "zeigt": "Kleine Sprechblase KURZES GESPRÄCH neben dem Wetter-Symbol",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6
+ },
+ {
+  "satz": "(Kapitelkarte) Die Ehrenrettung des Smalltalks",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 7: Nummer im Kreis, Titel „Die Ehrenrettung des Smalltalks“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Richtig. Und hier kommt die Wendung.",
+  "sek": 2.32,
+  "zeigt": "Groß: DIE WENDUNG, rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Smalltalk ist nicht der Feind.",
+  "sek": 2.24,
+  "zeigt": "Darunter: SMALLTALK = FEIND – rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:smalltalk",
+  "kapitel": 7
+ },
+ {
+  "satz": "Erinnerst du dich an die zweite Studie mit dem Aufnahmegerät?",
+  "sek": 3.87,
+  "zeigt": "Kamera fährt: das kleine Aufnahmegerät aus Kapitel 2 kehrt zurück",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Wer mehr Smalltalk machte, war deshalb nicht weniger zufrieden.",
+  "sek": 4.0,
+  "zeigt": "Notizzettel WENIGER ZUFRIEDEN? dreht sich um: Rückseite rot KEIN ZUSAMMENHANG",
+  "animation": "Mythos dreht sich um (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und Gillian Sandstrom hat noch etwas gezeigt. [2014]",
+  "sek": 3.2,
+  "zeigt": "Karteikarte: 2014 · ein Café · Sandstrom & Dunn",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "ort",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Im Jahr zweitausendvierzehn schickte sie zusammen mit Elizabeth Dunn Menschen in ein Café. [2014]",
+  "sek": 5.68,
+  "zeigt": "Die Karteikarte 2014 wird angeheftet, daneben ein Kaffeebecher",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Die einen sollten so effizient wie möglich bestellen.",
+  "sek": 3.28,
+  "zeigt": "Kamera fährt: links eine Figur hetzt an der Theke vorbei: EFFIZIENT",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Die anderen sollten lächeln, Blickkontakt suchen und kurz mit der Bedienung plaudern.",
+  "sek": 5.6,
+  "zeigt": "Rechts: Figur lächelt, ein Auge (Blickkontakt), kleine Sprechblasen mit der Bedienung",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Die Plaudernden hatten danach im Schnitt bessere Laune.",
+  "sek": 3.63,
+  "zeigt": "Über der rechten Figur: rote Sonne, BESSERE LAUNE",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und sie fühlten sich mehr zugehörig.",
+  "sek": 2.64,
+  "zeigt": "Unter BESSERE LAUNE erscheinen ein rotes Herz und das Wort ZUGEHÖRIG",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Ein paar Sätze über fast nichts machen also schon einen Unterschied. ...",
+  "sek": 4.56,
+  "zeigt": "Links unten kleine Sprechblasen: EIN PAAR SÄTZE = UNTERSCHIED",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Und in den Experimenten von Kardas passierte noch etwas:",
+  "sek": 3.69,
+  "zeigt": "Kamera fährt: eine Wetter-Sprechblase, ein Pfeil führt treppab zu einem Herz: VON SELBST TIEFER",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Viele flache Gespräche wurden von selbst tiefer als geplant.",
+  "sek": 4.56,
+  "zeigt": "Der rote Pfeil zieht von der Wetter-Wolke nach unten zum Herz",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Smalltalk ist also nicht das Gegenteil des tiefen Gesprächs.",
+  "sek": 3.6,
+  "zeigt": "Gedankenwolken-Ablauf: WETTER → KURZER DRAHT → ECHTES GESPRÄCH",
+  "animation": "Gedankenwolken-Ablauf (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Er ist die Tür dazu.",
+  "sek": 1.76,
+  "zeigt": "Eine gezeichnete Tür, darauf SMALLTALK",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Das Problem ist nicht, dass wir die Tür aufmachen.",
+  "sek": 3.04,
+  "zeigt": "Die Tür geht auf: ein schräger Spalt wird gezeichnet",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Das Problem ist, dass wir im Türrahmen stehen bleiben. ...",
+  "sek": 3.82,
+  "zeigt": "Die Hauptfigur bleibt im Türrahmen stehen: STEHEN BLEIBEN",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Eine Grenze nennen die Forschenden selbst.",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt: Schild GRENZE DER STUDIEN",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "In ihren Versuchen wussten beide Gesprächspartner, dass das Gespräch eine Übung war.",
+  "sek": 5.44,
+  "zeigt": "Zwei Figuren halten dieselbe Fragekarte: ÜBUNG",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Beide hatten dieselben Fragen bekommen.",
+  "sek": 2.54,
+  "zeigt": "Beide Figuren halten dieselbe Karte DIESELBEN FRAGEN hoch",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Eine tiefe Frage von einem Fremden in der Schlange",
+  "sek": 2.88,
+  "zeigt": "Rechts eine Supermarkt-Schlange: ein Fremder fragt WANN HAST DU ZULETZT GEWEINT? – die Hauptfigur erschrickt",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "im Supermarkt kann sich ganz anders anfühlen.",
+  "sek": 3.44,
+  "zeigt": "Unter der Schlange grau: SUPERMARKT",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7
+ },
+ {
+  "satz": "Wie kommt man also durch die Tür, ohne jemanden zu überrumpeln?",
+  "sek": 4.73,
+  "zeigt": "Kleine Tür mit rotem Fragezeichen: OHNE ZU ÜBERRUMPELN?",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:wie",
+  "kapitel": 7
+ },
+ {
+  "satz": "(Kapitelkarte) Eine Stufe tiefer",
+  "sek": 4.7,
+  "zeigt": "Kapitelkarte 8: Nummer im Kreis, Titel „Eine Stufe tiefer“ wird geschrieben und rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Drei Schritte, die zur Forschung passen. [3]",
+  "sek": 2.8,
+  "zeigt": "Eine Treppe mit drei Stufen 1 – 2 – 3",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Erstens: Fang ruhig mit Smalltalk an.",
+  "sek": 3.12,
+  "zeigt": "Auf Stufe 1: Hauptfigur und ein Wetter-Symbol: SMALLTALK",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Das Wetter ist ein guter Anfang.",
+  "sek": 1.92,
+  "zeigt": "Grüner bzw. roter Haken: GUTER ANFANG",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Nur kein gutes Ende.",
+  "sek": 2.21,
+  "zeigt": "Daneben: GUTES ENDE – rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Zweitens: Geh eine Stufe tiefer,",
+  "sek": 2.64,
+  "zeigt": "Pfeil von Stufe 1 auf Stufe 2: EINE STUFE TIEFER",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "nicht gleich zehn.",
+  "sek": 1.28,
+  "zeigt": "Rechts eine riesige 10-Stufen-Treppe, rot durchgestrichen",
+  "animation": "Mythos durchstreichen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Statt: Wie war dein Wochenende?",
+  "sek": 1.92,
+  "zeigt": "Gezeichnetes Handy: WIE WAR DEIN WOCHENENDE? – GUT. – WAS WAR DAS SCHÖNSTE DARAN? – OH! ICH WAR ENDLICH AM SEE …",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "frag lieber: Was war das Schönste an deinem Wochenende?",
+  "sek": 3.6,
+  "zeigt": "Im Handy erscheint die tiefere Frage: WAS WAR DAS SCHÖNSTE DARAN?",
+  "animation": "Gezeichnetes Handy (`motion` phone)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Statt: Was machst du beruflich? frag: Was magst du an deiner Arbeit am meisten?",
+  "sek": 5.42,
+  "zeigt": "Kamera fährt: WAS MACHST DU BERUFLICH? durchgestrichen, darunter rot WAS MAGST DU AN DEINER ARBEIT?",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Kleine Änderung, ganz anderes Gespräch.",
+  "sek": 3.2,
+  "zeigt": "Zwei Figuren, die vorher steif standen, lachen jetzt: GANZ ANDERES GESPRÄCH",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "So funktionieren auch die berühmten sechsunddreißig Fragen von Arthur Aron [1997]",
+  "sek": 4.72,
+  "zeigt": "Studien-Stapel: ARON U. A. 1997 – drei Fragen-Sets, leicht → persönlicher → tief; Frage NÄHER ALS NACH SMALLTALK?",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "aus dem Jahr neunzehnhundertsiebenundneunzig. [1997]",
+  "sek": 2.83,
+  "zeigt": "Unter dem Stapel erscheint ARON U. A. 1997",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Die Fragen werden Schritt für Schritt persönlicher.",
+  "sek": 2.96,
+  "zeigt": "Die dritte Karte FRAGEN-SET 3: TIEF legt sich oben auf",
+  "animation": "Studien-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Fremde, die sie zu zweit beantworteten, fühlten sich danach",
+  "sek": 3.68,
+  "zeigt": "Kamera fährt: links zwei Figuren eng beieinander mit Herz (36 FRAGEN), rechts zwei weit auseinander mit Wetter (SMALLTALK)",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:aron",
+  "kapitel": 8
+ },
+ {
+  "satz": "näher als Fremde, die nur Smalltalk machten.",
+  "sek": 3.52,
+  "zeigt": "Links rückt das Paar mit dem Herz zusammen: NÄHER",
+  "animation": "Experiment nachgespielt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Drittens: Erzähl selbst etwas.",
+  "sek": 3.18,
+  "zeigt": "Kamera fährt: die Hauptfigur erzählt selbst etwas, Sprechblase mit einem Buch",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Nicholas Epley sagt: Menschen erwidern im Gespräch, was sie bekommen.",
+  "sek": 4.96,
+  "zeigt": "Zitat-Karte in Handschrift: MENSCHEN ERWIDERN, WAS SIE BEKOMMEN. – Epley (sinngemäß)",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Wer etwas Echtes teilt, bekommt oft etwas Echtes zurück.",
+  "sek": 4.48,
+  "zeigt": "Zwei Pfeile hin und zurück zwischen zwei Figuren, auf jedem ein kleines Herz",
+  "animation": "Ursache-Wirkungs-Kette",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und wenn du dich nicht traust, eine persönliche Frage zu stellen? Auch dazu gibt es Forschung.",
+  "sek": 5.94,
+  "zeigt": "Kamera fährt: die Hauptfigur zögert, Denkblase ZU PERSÖNLICH?",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:heikel",
+  "kapitel": 8
+ },
+ {
+  "satz": "Im Jahr zweitausendeinundzwanzig zeigten Einav Hart und ihr Team: [2021]",
+  "sek": 4.72,
+  "zeigt": "Karteikarte: 2021 · Hart u. a. · heikle Fragen",
+  "animation": "Studien-Karteikarte",
+  "inhalt": [
+   "zeit",
+   "person"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Wer heikle Fragen stellt, überschätzt meist, wie unangenehm sie dem anderen sind. ...",
+  "sek": 5.72,
+  "zeigt": "Darunter: Fragende schwitzt (ERWARTET: GANZ SCHLIMM), Antwortende entspannt (ERLEBT: HALB SO WILD)",
+  "animation": "Zwei Wege",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:heikel",
+  "kapitel": 8
+ },
+ {
+  "satz": "Und noch ein Hinweis:",
+  "sek": 1.84,
+  "zeigt": "Kamera fährt: die Hauptfigur sitzt auf dem Sofa, leerer Akku: EIN HALLO GENÜGT",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Niemand muss jedes Gespräch vertiefen.",
+  "sek": 2.8,
+  "zeigt": "Die Hauptfigur lehnt sich auf dem Sofa zurück",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Wenn dir gerade die Kraft fehlt, ist ein freundliches Hallo genug.",
+  "sek": 5.23,
+  "zeigt": "Der Akku neben dem Sofa leert sich auf rot",
+  "animation": "Gewicht auf den Schultern",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Montagmorgen, Kaffeeküche.",
+  "sek": 2.16,
+  "zeigt": "Kamera fährt: die Kaffeeküche aus dem Hook kehrt zurück, die Kollegin kommt herein",
+  "animation": "Board-Panorama",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Deine Kollegin kommt rein.",
+  "sek": 1.84,
+  "zeigt": "Die Kollegin läuft herein",
+  "animation": "Figur bewegt sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und, wie war dein Wochenende?",
+  "sek": 2.16,
+  "zeigt": "Sprechblase der Kollegin: WIE WAR DEIN WOCHENENDE?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Diesmal sagst du nicht nur: Gut. Du sagst: Ruhig.",
+  "sek": 4.8,
+  "zeigt": "Sprechblase der Hauptfigur: RUHIG. ABER ICH HABE ENDLICH WIEDER GELESEN. – daneben ein Buch",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Aber ich habe endlich mal wieder ein Buch gelesen.",
+  "sek": 3.12,
+  "zeigt": "Neben der Sprechblase wird ein Buch gezeichnet",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und was war das Schönste an deinem?",
+  "sek": 2.24,
+  "zeigt": "Zweite Sprechblase, rot: UND WAS WAR DAS SCHÖNSTE AN DEINEM?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:frage",
+  "kapitel": 9
+ },
+ {
+  "satz": "Vielleicht bleibt es beim Wetter.",
+  "sek": 2.16,
+  "zeigt": "Kleines Wetter-Symbol erscheint …",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Vielleicht aber auch nicht.",
+  "sek": 1.68,
+  "zeigt": "… und daneben ein rotes Herz",
+  "animation": "Metapher verwandelt sich",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Jetzt kennst du den Denkfehler.",
+  "sek": 2.24,
+  "zeigt": "Kamera fährt: beide Karten aus dem Hook sind aufgedeckt: DENKFEHLER = WIR UNTERSCHÄTZEN DAS INTERESSE ANDERER",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Wir unterschätzen, wie sehr sich andere für uns interessieren.",
+  "sek": 4.02,
+  "zeigt": "In der ersten Karte wird WIR UNTERSCHÄTZEN rot unterstrichen",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und du kennst eine Frage, die eine Stufe tiefer führt.",
+  "sek": 3.44,
+  "zeigt": "Zweite Karte: 1 FRAGE: WAS WAR DAS SCHÖNSTE DARAN?",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Jetzt bist du dran: Welche Frage hat dir mal jemand gestellt,",
+  "sek": 4.16,
+  "zeigt": "Kamera fährt: ein großes Kommentarfeld wird gezeichnet, darin die Frage",
+  "animation": "Mitmach-Test",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "über die du noch lange nachgedacht hast?",
+  "sek": 2.4,
+  "zeigt": "Im Kommentarfeld rot: NACHDENKEN LASSEN?",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Schreib sie in die Kommentare.",
+  "sek": 2.35,
+  "zeigt": "Die Hauptfigur tippt auf einem Handy: IN DIE KOMMENTARE",
+  "animation": "Pose wechselt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und wenn du mehr darüber wissen willst, warum Menschen tun, was sie tun:",
+  "sek": 3.92,
+  "zeigt": "Kamera fährt: DENKMUSTER-Schriftzug, Hauptfigur jubelt, eine Glocke wird gezeichnet",
+  "animation": "Hauptfigur (blaue Locke, oranger Schal)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Abonniere Denkmuster und aktiviere die Glocke.",
+  "sek": 3.28,
+  "zeigt": "DENKMUSTER wird groß geschrieben, darunter ABONNIEREN",
+  "animation": "Schlüsselwort erscheint",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dann verpasst du kein Video.",
+  "sek": 2.0,
+  "zeigt": "Glocke wackelt, kleine Striche um die Glocke",
+  "animation": "Live-Strich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Bis zum nächsten Mal.",
+  "sek": 3.43,
+  "zeigt": "Kamera fährt weit zurück: das ganze Schluss-Board als ein Bild",
+  "animation": "Board-Panorama",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 9
+ }
+]

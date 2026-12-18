@@ -30,6 +30,7 @@
 | 007 | 07.12.2026 | Immer zu früh da? Das steckt wirklich dahinter (https://www.youtube.com/watch?v=zy08vIIqUtY) | 13:12 | ~37 | eingeplant: öffentlich Mi 09.12.2026, 17:00 |
 | 008 | 11.12.2026 | War ich komisch? Warum andere dich mehr mögen, als du denkst (https://www.youtube.com/watch?v=ivieoVYnCQY) | 11:59 | ~35 | eingeplant: öffentlich So 13.12.2026, 17:00 |
 | 009 | 14.12.2026 | Ständig Sorry? Warum manche sich für alles entschuldigen (https://www.youtube.com/watch?v=PtB-jRP_i4k) | 13:14 | ~34 | eingeplant: öffentlich Mi 16.12.2026, 17:00 |
+| 010 | 18.12.2026 | Smalltalk nervt? Warum wir uns nicht tiefer trauen (https://www.youtube.com/watch?v=0ifwoVVKGKY) | 13:04 | ~37 (Kontostand) | eingeplant: öffentlich So 20.12.2026, 17:00 |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -130,3 +131,13 @@ Grundlage: Auswertung erfolgreicher Ausreißer-Videos in allen 5 Nischen (vidIQ)
 - `sk.py check` wurde bei 8 GB RAM nach dem Sheet gekillt (OOM) – earshot critique separat laufen lassen und nur das Sheet aus sk.py nehmen.
 - Gemini 503: mit 60-s-Pausen dreimal neu versuchen (engine/gemini_hoeren.py: generateContent, MP3 48 kbps inline), dann lief gemini-3-flash-preview.
 - Kosten: 11 × Helena + 2 Thumbnail-Motive ≈ 34 Credits erwartet; der Kontostand sank im Lauf um 73,5 (vermutlich laufen andere Kanäle parallel).
+
+## Video 010 (18.12.2026)
+- „Als Nächstes“ war leer → aus dem Ideen-Speicher (Format aktuelle Studien): Smalltalk vs. tiefe Gespräche (Kardas, Kumar & Epley 2022). Titel-Score: „Smalltalk nervt? Warum wir uns nicht tiefer trauen“ 81 = „Der Denkfehler, der uns beim Smalltalk festhält“ 81 > „Warum wir Smalltalk machen, obwohl wir tiefe Gespräche lieben“ 80 → der erste passt wörtlich zum Thumbnail.
+- Faktencheck fand 1 MUSS, wieder eine *Studienbeschreibung*: bei Kardas Exp. 4a wurde gefragt, wie wichtig einem die **eigenen** Antworten sind – nicht die des Gegenübers. → Bei „wir schätzen X vs. Y“-Befunden immer die genaue Item-Formulierung im Methodenteil lesen.
+- Endkontrolle prüft jetzt auch Bildtexte (Karteikarten, Motion-Werte) und alle DOIs: fand ein unbelegtes „USA“ auf einer Karteikarte und eine Zitat-Karte, die wörtlich wirkte → Zitate echter Forscher im Bild nur mit „(sinngemäß)“, Karteikarten nur mit belegten Angaben.
+- Endkontrolle lief parallel zum Render und war früh fertig → Render nach 10 Min. abgebrochen, Bild-Korrekturen eingebaut, neu gestartet; spart einen kompletten zweiten Render (~25 Min.). Faktencheck-Endkontrolle immer direkt nach `--drehbuch` starten.
+- Freesound: `sk.py find … --online --immer` braucht mehr als 2 Min. (Download + earshot-Rang) → nie mit `timeout 110` starten, sondern mit nohup im Hintergrund. Für Meer und Kaffeemaschine bestand trotzdem kein Treffer den Filter; Zug-Atmo kam aus Laurins Goldsmith-Sounds (subway_train, Gemini PREMIUM).
+- Gemini wünscht sich mehr Foley (Kaffeeküche, Meer) – Konflikt mit „wenige Sounds“ aus EFFEKTE.md. Laurin: Soll Denkmuster leise Raum-Atmos an Orts-Szenen bekommen (wie Regen in 009, Zug in 010)?
+- Hook wieder 49 s und offene Frage erst bei 29 s → nächstes Mal die Warum-Frage spätestens im dritten Satz.
+- Kosten: 10 × Helena + 2 Motive; Kontostand sank von 52,8 auf 16,15 (36,65, evtl. parallele Läufe). **Unter 30 Credits für den nächsten Lauf – Laurin muss aufladen.**

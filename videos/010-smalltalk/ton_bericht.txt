@@ -1,0 +1,73 @@
+SOUNDS  Sounds: 79 geplant -> 55 behalten (~4.2/Min.). Entfernt: verboten 0, defekt 0, Wiederholung 23, gestapelt 0, zu dicht 1, Schleife 0, Datei fehlt 0.
+
+MUSIK   Spannungskurve denkmuster: 37 Beats, 23 Musikabschnitte, längster Abschnitt 51 s
+  0:06.0  frage        ██
+  0:23.2  frage        ██
+  0:30.0  frage        ██
+  0:50.2  kapitel      ██
+  1:53.1  frage        ██
+  1:58.0  kapitel      ██
+  2:31.0  frage        ██
+  2:48.6  frage        ██
+  3:37.8  frage        ██
+  3:38.7  kapitel      ██
+  3:54.6  enthuellung  ██
+  4:13.5  frage        ██
+  4:24.9  frage        ██
+  4:36.1  frage        ██
+  5:02.0  frage        ██
+  5:04.5  kapitel      ██
+  5:12.0  enthuellung  ██
+  5:40.3  enthuellung  ██
+  5:51.8  frage        ██
+  6:12.3  frage        ██
+  6:13.2  kapitel      ██
+  6:33.8  frage        ██
+  7:33.6  kapitel      ██
+  8:09.1  frage        ██
+  8:15.1  frage        ██
+  8:40.4  frage        ██
+  9:14.5  frage        ██
+  9:15.4  kapitel      ██
+  9:27.7  frage        ██
+  10:42.7  frage        ██
+  10:43.8  kapitel      ██
+  11:04.3  frage        ██
+  11:13.2  frage        ██
+  11:50.4  frage        ██
+  12:18.9  frage        ██
+  12:29.2  frage        ██
+  12:49.7  frage        ██
+Musik:
+  0:06.0–0:31.2  dm_music_1.mp3 ab 64 s
+  0:31.2–0:50.2  dm_music_3.mp3 ab 91 s
+  0:55.0–1:46.0  dm_music_4.mp3 ab 35 s
+  1:46.0–1:58.0  dm_music_2.mp3 ab 64 s
+  2:02.8–2:32.2  dm_music_3.mp3 ab 81 s
+  2:32.2–3:23.2  dm_music_1.mp3 ab 63 s
+  3:23.2–3:38.7  dm_music_3.mp3 ab 96 s
+  3:43.5–4:14.7  dm_music_2.mp3 ab 48 s
+  4:14.7–5:04.5  dm_music_4.mp3 ab 58 s
+  5:09.3–5:41.5  dm_music_3.mp3 ab 78 s
+  5:41.5–6:13.2  dm_music_1.mp3 ab 64 s
+  6:18.0–7:09.0  dm_music_1.mp3 ab 63 s
+  7:09.0–7:33.6  dm_music_3.mp3 ab 86 s
+  7:38.4–8:10.3  dm_music_2.mp3 ab 48 s
+  8:10.3–8:41.6  dm_music_4.mp3 ab 62 s
+  8:41.6–9:15.4  dm_music_2.mp3 ab 21 s
+  9:20.2–10:11.2  dm_music_4.mp3 ab 58 s
+  10:11.2–10:43.8  dm_music_2.mp3 ab 44 s
+  10:48.6–11:14.5  dm_music_2.mp3 ab 53 s
+  11:14.5–11:51.6  dm_music_4.mp3 ab 58 s
+  11:51.6–12:12.7  dm_music_2.mp3 ab 18 s
+  12:12.7–12:50.9  dm_music_5.mp3 ab 78 s
+  12:50.9–13:04.9  dm_music_2.mp3 ab 29 s
+Lücken ohne neuen Reiz > 22 s: 1
+  8:49.5–9:14.5 (25 s)
+
+ENDKONTROLLE
+OK  Lautheit -15.4 LUFS (Ziel −14…−16)
+FEHLER Spitze -0.4 dBTP (Ziel ≤ −1)
+OK  Stille-Löcher > 2,5 s: 0
+OK  Musik unter Stimme: 15.4 dB (Ziel 12–24)
+OK  Musik ohne Bewegung > 75 s: keine

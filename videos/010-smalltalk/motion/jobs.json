@@ -1,0 +1,289 @@
+[
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Smalltalk ist …",
+   "front": {
+    "icon": "sad",
+    "title": "leeres Gerede?"
+   },
+   "back": {
+    "title": "Worte, die verbinden",
+    "sub": "Malinowski 1923"
+   },
+   "at": 2.0
+  },
+  "len": 5.2,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/94bf5610d26c.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "MEHL U. A. 2010",
+   "title": "Anteil Smalltalk an allen Gesprächen",
+   "unit": " %",
+   "bars": [
+    [
+     "die Glücklichsten",
+     10.2,
+     false
+    ],
+    [
+     "die Unglücklichsten",
+     28.3,
+     true
+    ]
+   ]
+  },
+  "len": 5.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/e5905df2790a.mp4"
+ },
+ {
+  "comp": "stack",
+  "props": {
+   "label": "FORSCHUNGSLAGE",
+   "cards": [
+    [
+     "Mehl u. a.",
+     "2010 · 79 Pers."
+    ],
+    [
+     "Milek u. a.",
+     "2018 · 486 Pers."
+    ]
+   ],
+   "symbol": "?",
+   "question": "Macht Smalltalk unglücklich?"
+  },
+  "len": 5.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/ffdbfa932a97.mp4"
+ },
+ {
+  "comp": "counter",
+  "props": {
+   "label": "KARDAS U. A. 2022",
+   "value": 1800,
+   "suffix": "+ Menschen",
+   "caption": "IN 12 EXPERIMENTEN"
+  },
+  "len": 4.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/91ab9af64e14.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Tiefe Fragen mit Fremden …",
+   "front": {
+    "icon": "sad",
+    "title": "total peinlich?"
+   },
+   "back": {
+    "title": "viel weniger peinlich",
+    "sub": "als erwartet – Kardas u. a. 2022"
+   },
+   "at": 2.0
+  },
+  "len": 5.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/9a816b79178b.mp4"
+ },
+ {
+  "comp": "flow",
+  "props": {
+   "label": "ZWEI GESPRÄCHE",
+   "nodes": [
+    {
+     "icon": "think",
+     "label": "vorher: lieber flach"
+    },
+    {
+     "icon": "person",
+     "label": "2 Gespräche"
+    },
+    {
+     "icon": "happy",
+     "label": "nachher: lieber tief"
+    }
+   ],
+   "packet": "doc"
+  },
+  "len": 6.0,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/37250f55ec96.mp4"
+ },
+ {
+  "comp": "bars",
+  "props": {
+   "label": "KARDAS U. A. 2022",
+   "title": "Erwartung auf Skala 0–10",
+   "unit": "",
+   "bars": [
+    [
+     "eigene Antworten wichtig",
+     7.53,
+     false
+    ],
+    [
+     "Interesse des Gegenübers",
+     6.07,
+     true
+    ]
+   ]
+  },
+  "len": 6.0,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/046f145cd54b.mp4"
+ },
+ {
+  "comp": "flow",
+  "props": {
+   "label": "DER DENKFEHLER",
+   "nodes": [
+    {
+     "icon": "think",
+     "label": "Den langweile ich"
+    },
+    {
+     "icon": "sad",
+     "label": "lieber nichts Tiefes"
+    },
+    {
+     "icon": "person",
+     "label": "Wetter-Gespräch"
+    }
+   ],
+   "packet": "doc"
+  },
+  "len": 6.0,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/0b04b960df34.mp4"
+ },
+ {
+  "comp": "grid",
+  "props": {
+   "label": "EPLEY & SCHROEDER 2014",
+   "n": 60,
+   "icon": "person",
+   "hotN": 28,
+   "value": 46,
+   "suffix": " %",
+   "caption": "GESCHÄTZT: SO VIELE WOLLEN REDEN"
+  },
+  "len": 5.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/260c172991c9.mp4"
+ },
+ {
+  "comp": "phone",
+  "props": {
+   "label": "SCHNITZELJAGD-APP",
+   "app": "MISSION DES TAGES",
+   "messages": [
+    [
+     "Finde jemanden mit Kaffee in der Hand.",
+     false
+    ],
+    [
+     "Oder mit auffälligen Schuhen.",
+     false
+    ],
+    [
+     "Sprich ihn an!",
+     false
+    ],
+    [
+     "Erledigt!",
+     true
+    ]
+   ]
+  },
+  "len": 6.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/fcea71ddb611.mp4"
+ },
+ {
+  "comp": "flip",
+  "props": {
+   "teaser": "Mehr Smalltalk …",
+   "front": {
+    "icon": "sad",
+    "title": "weniger zufrieden?"
+   },
+   "back": {
+    "title": "kein Zusammenhang",
+    "sub": "Milek u. a. 2018"
+   },
+   "at": 1.8
+  },
+  "len": 5.0,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/5889eb45f96a.mp4"
+ },
+ {
+  "comp": "flow",
+  "props": {
+   "label": "SMALLTALK IST DIE TÜR",
+   "nodes": [
+    {
+     "icon": "person",
+     "label": "Wetter"
+    },
+    {
+     "icon": "heart",
+     "label": "kurzer Draht"
+    },
+    {
+     "icon": "happy",
+     "label": "echtes Gespräch"
+    }
+   ],
+   "packet": "doc"
+  },
+  "len": 5.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/e88cec14ecad.mp4"
+ },
+ {
+  "comp": "phone",
+  "props": {
+   "label": "EINE STUFE TIEFER",
+   "app": "CHAT",
+   "messages": [
+    [
+     "Wie war dein Wochenende?",
+     true
+    ],
+    [
+     "Gut.",
+     false
+    ],
+    [
+     "Was war das Schönste daran?",
+     true
+    ],
+    [
+     "Oh! Ich war endlich am See …",
+     false
+    ]
+   ]
+  },
+  "len": 6.4,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/01d814c2e003.mp4"
+ },
+ {
+  "comp": "stack",
+  "props": {
+   "label": "ARON U. A. 1997",
+   "cards": [
+    [
+     "Fragen-Set 1",
+     "leicht"
+    ],
+    [
+     "Fragen-Set 2",
+     "persönlicher"
+    ],
+    [
+     "Fragen-Set 3",
+     "tief"
+    ]
+   ],
+   "symbol": "?",
+   "question": "Näher als nach Smalltalk?"
+  },
+  "len": 5.6,
+  "out": "/home/claude/denkmuster-pipeline/videos/010-smalltalk/motion/5b2d5f76b14b.mp4"
+ }
+]
